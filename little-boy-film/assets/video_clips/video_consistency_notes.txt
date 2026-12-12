@@ -1,0 +1,47 @@
+Video Consistency Notes — Higgsfield.ai
+=======================================
+
+How to Keep Style and Motion Consistent Across Clips in Higgsfield
+-----------------------------------------------------------------
+
+1. UNIFIED PROMPT PREFIX
+   Use the same opening phrase in every clip prompt to lock the visual identity:
+   "1950s atomic-age retro sci-fi, Nevada desert town, 1955, Kodachrome film look, pastel pink, mint, mustard, desert sand, army olive, film grain, halation, vintage home movie aesthetic"
+
+2. CHARACTER CONSISTENCY
+   - The Little Boy: age 8, cream short-sleeve shirt, navy shorts, white socks, black shoes, glassy unblinking eyes, faint fixed smile, waxy plastic skin. Describe identically in every clip he appears in.
+   - Plastic Family: father in army olive uniform, mother in mint house dress with apron, children in matching pastel outfits, all smiling unnaturally wide, frozen, mannequin-like. Keep descriptions identical across clips.
+   - Use the same seed or character reference image in Higgsfield when available.
+
+3. ENVIRONMENT CONSISTENCY
+   - Pastel-pink and mint-green tract homes, desert sand streets, army olive-green trucks and barracks, chrome trim, formica surfaces, atomic-age wallpaper.
+   - Reference the same color palette (see assets/style_frames/color_palette_prompt.txt) in every prompt.
+
+4. LIGHTING AND MOOD CONSISTENCY
+   - Golden hour for daytime scenes, neon dusk for base/climax scenes.
+   - Always include: film grain, Kodachrome look, subtle halation, vignetting, warm honey-gold or violet-orange sky.
+   - Reference assets/style_frames/lighting_mood_prompt.txt for lighting states.
+
+5. CAMERA AND MOTION CONSISTENCY
+   - All clips: smooth, slow camera movement (dolly, pan, or drone push-in). No handheld shake. No fast cuts.
+   - Motion strength: keep low to medium (1-4/10) across all clips to preserve the dreamlike, unhurried pace.
+   - Duration: 6-9 seconds per clip for narrative pacing; 3-5 seconds for style-frame animations.
+   - FPS: 24 throughout. Aspect ratio: 16:9 throughout.
+
+6. NEGATIVE PROMPT CONSISTENCY
+   Apply the same negative constraints to every clip:
+   No modern technology, no smartphones, no contemporary clothing, no realistic human actors with imperfections, no handheld camera shake, no fast motion, no rain or storms, no dystopian grit, no visible film crew, no blue-hour or night (except neon dusk), no oversaturated colors, no clean digital sharpness.
+
+7. HIGGSIELD SPECIFIC TIPS
+   - Use image-to-video with the style-frame keyframes as starting frames for temporal consistency.
+   - Lock the seed across clips in the same scene.
+   - Use the same motion strength and duration settings for clips that should feel like part of the same sequence.
+   - Generate style frames first (assets/style_frames/), then use them as references for video clips (assets/video_clips/).
+
+SUGGESTED SETTINGS SUMMARY:
+---------------------------
+- Duration: 6-9 seconds per narrative clip; 3-5 seconds per style-frame animation
+- FPS: 24
+- Motion strength: Low to medium (1-4/10)
+- Aspect ratio: 16:9
+- Style keyword: 1950s atomic-age retro sci-fi, Kodachrome, desert town, Nevada 1955, plastic family, film grain

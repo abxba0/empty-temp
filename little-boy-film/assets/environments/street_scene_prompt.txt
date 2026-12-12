@@ -1,0 +1,15 @@
+IMAGE PROMPT
+Establishing shot of the town main street, Nevada, 1955. 1955 American cars parked along the curb: chrome bumpers, tailfins, pastel paint, whitewall tires. Period storefronts with neon signs, awnings, display windows, a diner, a general store, a barbershop pole. Vintage street lamps with globe lights lining the wide asphalt street. Plastic family mannequins walking along the sidewalks in matching pastel outfits, smiling, frozen mid-step, uncanny Stepford perfection. Desert town center, mid-century modern commercial buildings, pale stucco, dust blowing across the street. Big sky, harsh overhead sun. 1950s Americana, atomic-age retro sci-fi, Kodachrome photography, cinematic depth of field, sharp detail.
+
+VIDEO PROMPT
+Slow tracking shot moving down the main street, parallel to the sidewalk. Camera travels on a dolly at a strolling pace, passing storefronts and parked 1955 cars. Plastic family figures walking on sidewalks, frozen smiles, perfectly synchronized steps, uncanny stillness. Dust swirling across the asphalt, caught in the sunlight. Harsh midday sun casting short shadows from street lamps and awnings. Warm, slightly faded 1950s color grade, soft atmospheric haze, cinematic motion, 24 fps, creating a surreal, dreamlike small-town feeling.
+
+NEGATIVE PROMPT
+Modern cars, contemporary clothing, smartphones, modern storefronts, glass storefronts, LED signs, people with realistic skin, realistic movement, blinking, talking, night, rain, fog, snow, darkness, crowded busy city, traffic, graffiti, damaged buildings, low resolution, blur, artifacts, extra limbs, deformed faces.
+
+SUGGESTED SETTINGS
+Aspect ratio: 16:9 (cinematic)
+Model: Higgsfield.ai video model (motion-optimized)
+Motion strength: moderate (3/5)
+Camera: slow tracking dolly, 24 fps
+Lighting: bright midday sun, high contrast, short shadows

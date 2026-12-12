@@ -1,0 +1,71 @@
+================================================================================
+  CHARACTER PROMPT: ARMY PERSONNEL — "Little Boy" (Phase 1, Higgsfield.ai)
+================================================================================
+
+CHARACTERS: 1955 US Army soldiers and officers
+SETTING: Nevada desert military base, atomic test site perimeter
+AESTHETIC: 1955 US Army desert base uniforms, military presence, retro sci-fi
+
+--------------------------------------------------------------------------------
+IMAGE GENERATION PROMPT (Midjourney / Flux / Higgsfield image)
+--------------------------------------------------------------------------------
+
+A 1955 US Army soldier standing at attention at a Nevada desert military base,
+atomic-age retro sci-fi setting. The soldier wears a period-accurate 1950s US
+Army olive drab uniform: short-sleeve khaki shirt with collar insignia, tie,
+trousers with web belt, black boots, garrison cap. An officer variant wears
+tunic with shoulder boards, peaked cap, and sunglasses. Skin is smooth matte
+plastic with subtle mannequin seams at neck and wrists, fixed neutral expression
+or slight smile, glassy plastic eyes — consistent with the plastic-family
+aesthetic of the desert town. Background: desert base with canvas tents,
+sandbagged positions, jeeps and military trucks, a tall radio antenna, barbed
+wire fence, a distant mushroom cloud on the horizon under a pale blue sky,
+harsh midday sunlight, long shadows, saturated Kodachrome colors, 35mm film
+grain, retro-futuristic 1950s atomic-age sci-fi, highly detailed, 8k,
+photorealistic, uncanny valley charm.
+
+--ar 3:2 --style raw --v 6
+
+--------------------------------------------------------------------------------
+VIDEO GENERATION PROMPT (Higgsfield text-to-video / image-to-video)
+--------------------------------------------------------------------------------
+
+The soldier stands at attention in the desert base, then performs a slow
+salute: right hand rises crisply to the cap brim, holds, then lowers. The
+camera performs a slow push-in (dolly in) from medium shot to medium close-up.
+The soldier's plastic face remains a fixed neutral expression with subtle
+blinking of glassy eyes. In the background, desert wind ripples canvas tents,
+tumbleweeds roll past sandbags, and a distant mushroom cloud pulses faintly on
+the horizon. Lighting shifts subtly from harsh midday sun toward warmer golden
+hour. Smooth, disciplined, slightly uncanny military motion at 24fps.
+
+Mode: image-to-video (animate the soldier portrait)
+Motion strength: medium (0.5–0.6) for the salute movement
+Camera: slow dolly-in, locked tripod base
+
+--------------------------------------------------------------------------------
+NEGATIVE PROMPT / WHAT TO AVOID
+--------------------------------------------------------------------------------
+
+Real human skin texture, pores, sweat, realistic hair, modern military gear
+(camouflage patterns, body armor, tactical vests, night-vision, modern helmets,
+modern assault rifles), contemporary weapons, sad or emotional expressions,
+realistic eyes with irises and pupils, asymmetry, extra fingers, merged limbs,
+distorted faces, rain, snow, nighttime, neon signs, cyberpunk, futuristic
+technology beyond 1955, sci-fi armor, laser weapons, low resolution, blurry,
+horror aesthetic, blood, violence, live-action drama tone.
+
+--------------------------------------------------------------------------------
+SUGGESTED SETTINGS
+--------------------------------------------------------------------------------
+
+Aspect ratio: 3:2 (portrait) or 16:9 (cinematic)
+Model: Higgsfield image model / Flux.1 [pro] / Midjourney v6
+Video model: Higgsfield text-to-video or image-to-video
+Motion strength: 0.5–0.6 (medium, for salute motion)
+Seed: fixed per soldier/officer (see character_consistency_notes.txt)
+Style reference: 1950s Kodachrome, atomic-age retro sci-fi, plastic mannequin
+Character reference: use army_personnel base image as ref; keep uniform and
+face consistent across shots
+
+================================================================================
