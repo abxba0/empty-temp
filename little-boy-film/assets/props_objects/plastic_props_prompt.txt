@@ -1,0 +1,18 @@
+IMAGE PROMPT
+A hyper-detailed close-up product shot of 1950s plastic family accessories and household items on a mid-century coffee table: plastic figurine family members with frozen uncanny smiles, a plastic cocktail set with atom-shaped stirrers, plastic-wrapped newspaper, plastic glassware with melted sheen. Uncanny plastic texture, glossy yet matte wax-like finish, visible mold seams, imperfect molding lines, subtle seams where arms attach. Super Kodachrome 1955 color palette, pastel pinks, baby blues, butter yellows, creamy whites. Shallow depth of field, macro lens, soft box studio lighting, diffuse 1950s living room ambience, slight atmospheric haze. Atomic-age retro sci-fi aesthetic, Nevada desert town set, smiling plastic families theme. Highly detailed skin-like plastic pores, subsurface scattering on translucent plastic edges, 8k resolution, photorealistic, cinematic product photography.
+
+VIDEO PROMPT
+Slow macro camera push-in (dolly in) across the plastic family accessories on the table. Objects remain static while subtle secondary motion animates the scene: a plastic cocktail stirrer gently sways, a plastic figurine's head tilts imperceptibly with a frozen smile, light glints shift across glossy plastic surfaces as the camera moves. Soft dust motes drift in a sunbeam. Shallow depth of field holds focus on mold seams and plastic texture. 1950s atomic-age color grade, slow cinematic pace, uncanny stillness with slight organic motion. End frame tight on the blank, smiling face of a plastic family member.
+
+NEGATIVE PROMPT
+Realistic human skin, natural fabric textures, wood grain, metal rust, ceramic, glass clarity, motion blur on objects, character animation, talking, blinking, breathing, expressive faces, modern electronics, smartphones, contemporary furniture, warm incandescent glow only, saturated neon, dirty or weathered plastic, cracked surfaces, asymmetrical smiles, distressed textures, low resolution, grainy film stock, blurry focus, tilted angles, handheld camera shake.
+
+SUGGESTED SETTINGS
+Model: Midjourney v6 / Runway Gen-3 / Luma Dream Machine
+Aspect ratio: 16:9 (image), 9:16 or 16:9 (video)
+Stylize: 250 (Midjourney)
+Motion strength: 3-5 (subtle object motion)
+Camera: Macro lens, 85mm-100mm equivalent, slow dolly-in
+Lighting: Soft box, diffuse daylight, subtle haze
+Color grade: Kodachrome 1955, pastel atomic-age palette
+Seed: fixed per prop family for texture consistency

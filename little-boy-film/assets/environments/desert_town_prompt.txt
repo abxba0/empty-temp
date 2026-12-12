@@ -1,0 +1,15 @@
+IMAGE PROMPT
+Establishing shot of the army-built perfect desert town, Nevada, 1955. A mid-century modern suburban development dropped into the Mojave: identical ranch-style homes with flat roofs, wide eaves, large picture windows, pastel stucco walls, carports, and manicured green lawns that look out of place in the desert. Wide, empty asphalt streets laid out in a rigid grid. Pale desert sand, dry scrub brush, distant mesas under a harsh midday sky. Retro-futuristic atomic-age aesthetic, 1950s Americana, clean lines, optimistic postwar propaganda photography. Color palette: pale pink, mint, baby blue, tan, dusty ochre. Cinematic lighting, shot on 35mm film, Kodachrome, shallow depth of field, sharp focus, highly detailed.
+
+VIDEO PROMPT
+Establishing shot of the perfect desert town, slow push-in toward the center of the street. Camera moves forward on a dolly at walking pace, capturing wide streets and identical homes receding into the distance. Hazy desert atmosphere, fine dust motes floating in the sunlit air, heat shimmer rising off the asphalt. Bright, harsh overhead sun casting short, sharp shadows. Gentle breeze stirring the plastic family mannequins on porches. Slow-motion dust devils spiraling in the distance. Warm, slightly faded color grade, retro 1950s documentary feel, cinematic motion, 24 fps.
+
+NEGATIVE PROMPT
+Ruined buildings, decay, destruction, modern architecture, glass skyscrapers, contemporary cars, cell towers, power lines, people with realistic skin, rain, night, fog, snow, overcast, dark moody lighting, cluttered streets, graffiti, damaged roads, broken windows, overgrown vegetation, cyberpunk, dystopian, horror, low resolution, blur, artifacts, extra fingers, deformed faces.
+
+SUGGESTED SETTINGS
+Aspect ratio: 16:9 (cinematic)
+Model: Higgsfield.ai video model (motion-optimized)
+Motion strength: moderate (3-4/5)
+Camera: slow dolly push-in, 24 fps
+Lighting: bright midday sun, high contrast

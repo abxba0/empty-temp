@@ -1,0 +1,73 @@
+================================================================================
+  CHARACTER PROMPT: THE LITTLE BOY — "Little Boy" (Phase 1, Higgsfield.ai)
+================================================================================
+
+CHARACTER: The Little Boy — protagonist
+SETTING: Nevada desert town, 1955, atomic-age retro sci-fi
+AESTHETIC: Smiling plastic-family style, smooth synthetic skin, 1950s clothing
+
+--------------------------------------------------------------------------------
+IMAGE GENERATION PROMPT (Midjourney / Flux / Higgsfield image)
+--------------------------------------------------------------------------------
+
+A close-up portrait of a young boy, approximately 8–10 years old, standing in a
+1955 Nevada desert town, plastic-family mannequin aesthetic. The boy has smooth
+glossy plastic skin with subtle seam lines at the neck and wrists, wide
+cheerful painted smile, perfectly round rosy cheeks, bright plastic eyes with a
+faint glassy reflection. He wears 1950s atomic-age clothing: short-sleeve
+button-up shirt with a geometric rocket-and-atom print in orange, teal, and
+mustard yellow, rolled-up denim jeans, white socks, and red-and-white sneakers.
+His hair is a neat 1950s ducktail cut, molded plastic texture with slight
+shine. Background: pastel-painted desert suburban street, identical tract houses
+with flat roofs, white picket fences, xeriscaped lawns, a towering mushroom
+cloud silhouette on the horizon under a pale blue desert sky, harsh midday
+sunlight, long shadows, warm golden-hour glow, saturated Kodachrome colors,
+slight film grain, cinematic 35mm look, retro-futuristic 1950s atomic-age
+sci-fi, highly detailed, 8k, photorealistic, uncanny valley charm.
+
+--ar 3:4 --style raw --v 6
+
+--------------------------------------------------------------------------------
+VIDEO GENERATION PROMPT (Higgsfield text-to-video / image-to-video)
+--------------------------------------------------------------------------------
+
+The Little Boy stands at the end of a quiet desert street, smiling broadly at
+the camera. His head tilts slightly in a slow, fluid, mannequin-like motion.
+The camera performs a slow push-in (dolly in) from a medium shot to a close-up
+on his face, emphasizing the painted smile and glossy plastic eyes. His plastic
+hair and clothing remain perfectly still while a gentle desert breeze lifts the
+hem of his shirt and stirs tumbleweeds in the background. In the distance, a
+faint mushroom cloud pulses on the horizon. Lighting shifts subtly from harsh
+midday sun to a warmer golden-hour tone as the shot progresses. Smooth, dreamy,
+slightly uncanny movement at 24fps.
+
+Mode: image-to-video (animate the still portrait) or text-to-video
+Motion strength: medium (0.5–0.6)
+Camera: slow dolly-in, slight tilt, locked tripod base
+
+--------------------------------------------------------------------------------
+NEGATIVE PROMPT / WHAT TO AVOID
+--------------------------------------------------------------------------------
+
+Real human skin texture, pores, wrinkles, freckles, natural hair follicles,
+sweat, dirt, grime, realistic fabric weave, torn clothing, modern clothing
+(zippers, logos, hoodies, sneakers with contemporary branding), weapons,
+sad or frowning expressions, open mouths showing teeth, realistic eyes with
+irises and pupils, rain, snow, nighttime, neon signs, cyberpunk elements,
+futuristic technology beyond 1955, low resolution, blurry, distorted hands,
+extra fingers, merged limbs, asymmetrical face, uncanny realistic proportions,
+live-action drama tone, horror aesthetic, blood, violence.
+
+--------------------------------------------------------------------------------
+SUGGESTED SETTINGS
+--------------------------------------------------------------------------------
+
+Aspect ratio: 3:4 (portrait) or 16:9 (cinematic)
+Model: Higgsfield image model / Flux.1 [pro] / Midjourney v6
+Video model: Higgsfield text-to-video or image-to-video
+Motion strength: 0.5 (medium) for subtle mannequin motion
+Seed: fixed per character (see character_consistency_notes.txt)
+Style reference: 1950s Kodachrome, atomic-age retro sci-fi, plastic mannequin
+Character reference: use the_little_boy base image as ref for all shots
+
+================================================================================
