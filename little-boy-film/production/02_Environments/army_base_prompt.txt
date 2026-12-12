@@ -1,0 +1,1 @@
+../../assets/environments/army_base_prompt.txt
