@@ -1,0 +1,7 @@
+output_dir: data/exports
+temp_dir: data/tmp
+higgsfield_api_base: https://api.higgsfield.ai
+default_duration_s: 5
+default_motion_strength: 0.3
+default_fps: 24
+default_resolution: "1920x1080"

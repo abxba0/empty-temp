@@ -1,0 +1,51 @@
+# i2v_batch_config.yaml — Batch image-to-video generation configuration
+# Project: little-boy-film  |  Nevada, 1955 — army-built desert town, plastic families
+# Platform: Higgsfield AI (Soul Cinema / Cinema Studio)
+#
+# Governs production/pipeline/scripts/generate_i2v_runner.py.
+# Stills-first, low-credit discipline: video credits are spent only after the
+# credit gate (production/credit_gate.md) opens — one clip at a time, compared
+# against its animatic counterpart.
+
+version: 1
+project: little-boy-film
+
+# --- Take / selection policy -------------------------------------------------
+# Maximum I2V takes generated per shot. Expect ~10:1 reject:keep for hero shots
+# (research/higgsfield_guide.md §4.5; credit_gate.md Enforcement).
+max_takes_per_shot: 10
+
+# Fraction of takes kept per shot (10 takes * 0.1 = 1 keeper per shot).
+keep_ratio: 0.1
+
+# --- Motion strength by category -------------------------------------------
+# Per-shot motion_directives.yaml values take precedence; these are category
+# defaults used only when a directive omits motion_strength.
+motion_strength_by_category:
+  plastic_family: 0.2   # subtle blinking, head tilts, fabric flutter
+  military: 0.3         # restrained human motion, slow pushes for dread
+  environmental: 0.5    # dust, flags, smoke, atomic flash
+  countdown_graphic: 0.0  # typographic animation done in post; static plate
+
+# --- Durations ---------------------------------------------------------------
+default_duration_s: 5   # fallback when motion_directives.yaml omits duration_s
+clip_duration_min_s: 4
+clip_duration_max_s: 6
+
+# --- Credits -----------------------------------------------------------------
+# credit_budget_per_shot: credit_gate.md lists video I2V clips as "High cost
+# (per clip)" with no published per-clip figure. Higgsfield pricing is not yet
+# confirmed; fill in once the SDK/REST contract and dashboard rates are known.
+credit_budget_per_shot: null
+credit_budget_per_shot_note: "TBD — Higgsfield per-clip video credit cost not published; credit_gate.md classifies video I2V as High cost per clip. One clip at a time."
+
+# --- Output ------------------------------------------------------------------
+# Directory (relative to production/pipeline/) where kept clips are staged.
+output_dir: data/exports/clips/
+clip_filename_pattern: "{shot_id}_take{take_number:02d}.mp4"
+
+# --- Higgsfield client -------------------------------------------------------
+# All generation calls go through little_boy_pipeline.higgsfield.HiggsfieldClient,
+# which is a stub (NotImplementedError) until an SDK or REST contract is confirmed.
+# No real API calls are made until the contract is verified and HIGGSFIELD_API_KEY
+# is set.

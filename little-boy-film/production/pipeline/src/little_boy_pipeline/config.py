@@ -1,0 +1,61 @@
+"""Pipeline configuration loading.
+
+Reads ``config/pipeline.yaml`` and exposes a :class:`PipelineConfig` dataclass whose
+fields mirror the YAML keys. :meth:`PipelineConfig.from_env` overlays the
+``HIGGSFIELD_API_KEY`` environment variable on top of the file-backed config.
+"""
+
+from __future__ import annotations
+
+import os
+from dataclasses import dataclass, field
+from pathlib import Path
+from typing import Optional
+
+import yaml
+
+
+@dataclass
+class PipelineConfig:
+    output_dir: str = "data/exports"
+    temp_dir: str = "data/tmp"
+    higgsfield_api_base: str = "https://api.higgsfield.ai"
+    default_duration_s: int = 5
+    default_motion_strength: float = 0.3
+    default_fps: int = 24
+    default_resolution: str = "1920x1080"
+    higgsfield_api_key: Optional[str] = None
+
+    @classmethod
+    def from_file(cls, path: str | Path | None = None) -> "PipelineConfig":
+        """Load configuration from a YAML file.
+
+        Defaults to ``config/pipeline.yaml`` relative to the pipeline root.
+        Missing or empty files fall back to the dataclass defaults.
+        """
+        if path is None:
+            path = Path(__file__).resolve().parents[2] / "config" / "pipeline.yaml"
+        path = Path(path)
+
+        data: dict = {}
+        if path.exists():
+            with path.open("r", encoding="utf-8") as fh:
+                loaded = yaml.safe_load(fh)
+                if isinstance(loaded, dict):
+                    data = loaded
+
+        return cls(**data)
+
+    @classmethod
+    def from_env(cls) -> "PipelineConfig":
+        """Load from file, then override ``higgsfield_api_key`` from env."""
+        cfg = cls.from_file()
+        api_key = os.getenv("HIGGSFIELD_API_KEY")
+        if api_key:
+            cfg.higgsfield_api_key = api_key
+        return cfg
+
+    @classmethod
+    def load(cls) -> "PipelineConfig":
+        """Convenience alias for :meth:`from_env`."""
+        return cls.from_env()

@@ -1,0 +1,17 @@
+{# style_frame.j2 — Higgsfield style frame / keyframe template
+   "Little Boy" AI film — Nevada, 1955, atomic-age retro sci-fi
+   Variables:
+     frame_name       name of the style frame (e.g. Title card, Family portrait)
+     subject          subject of the frame
+     era              time period (1955)
+     lighting         lighting state (golden hour, harsh desert sun, neon dusk, etc.)
+     palette          color palette
+     camera_movement  camera movement for animation reference
+     style_keywords   style keywords
+     negative_prompt  things to avoid
+#}
+Style frame: {{ frame_name }}. {{ subject }}, {{ era }}.
+{{ lighting }}. {{ palette }}. {{ camera_movement }}. {{ style_keywords }}.
+
+NEGATIVE PROMPT:
+{{ negative_prompt }}

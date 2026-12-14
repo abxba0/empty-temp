@@ -1,0 +1,449 @@
+# prompts.yaml — Prompt template registry for "Little Boy" AI film pipeline
+# Project: little-boy-film  |  Nevada, 1955 — army-built desert town, plastic families
+# Platform: Higgsfield AI (Soul Cinema / Cinema Studio)
+#
+# Each template maps to its .j2 file and carries default variable values keyed by
+# asset ID (CHAR_*, ENV_*, PROP_*, SF_*, SHOT_*). Render with prompts.render().
+#
+# Asset ID naming matches BLUEPRINT.md / film_analysis.md / storyboard_matrix.md:
+#   Characters: CHAR_001 Little Boy, CHAR_002-004 Plastic Family
+#   Environments: ENV_001-006
+#   Props: PROP_001-005
+#   Style frames: SF_001-010
+#   I2V shots: SHOT_001-012 (12-shot bible, film_analysis.md §5)
+
+version: 1
+project: little-boy-film
+template_dir: .
+
+templates:
+  character_portrait: character_portrait.j2
+  environment_establishing: environment_establishing.j2
+  prop_closeup: prop_closeup.j2
+  style_frame: style_frame.j2
+  i2v_shot: i2v_shot.j2
+
+# Shared constants referenced across entries (kept here to avoid duplication).
+constants:
+  style_reference_base: "1950s Kodachrome, atomic-age retro sci-fi, plastic mannequin, pastel tract houses, mushroom cloud on horizon, harsh sunlight, 35mm film grain"
+  negative_prompt_base: "Real human skin texture, pores, wrinkles, freckles, natural hair follicles, sweat, dirt, grime, realistic fabric weave, torn clothing, modern clothing (zippers, logos, hoodies, contemporary sneakers), weapons, sad or frowning expressions, open mouths showing teeth, realistic eyes with irises and pupils, rain, snow, nighttime, neon signs, cyberpunk elements, futuristic technology beyond 1955, low resolution, blurry, distorted hands, extra fingers, merged limbs, asymmetrical face, uncanny realistic proportions, live-action drama tone, horror aesthetic, blood, violence."
+  negative_prompt_video_base: "No modern technology, no smartphones, no contemporary clothing, no realistic human actors with imperfections, no handheld camera shake, no fast motion, no rain or storms, no dystopian grit, no visible film crew, no blue-hour or night (except neon dusk), no oversaturated colors, no clean digital sharpness."
+
+defaults:
+  # ---------------------------------------------------------------------------
+  # character_portrait.j2  — keyed by CHAR_*
+  # ---------------------------------------------------------------------------
+  character_portrait:
+    CHAR_001:
+      character_name: "The Little Boy"
+      role: "protagonist, age 8–10"
+      wardrobe: "short-sleeve button-up shirt with geometric rocket-and-atom print in orange, teal, and mustard yellow, rolled-up denim jeans, white socks, red-and-white sneakers"
+      skin_material: "smooth glossy plastic skin with subtle seam lines at neck and wrists"
+      expression: "wide cheerful painted smile, perfectly round rosy cheeks, bright plastic eyes with a faint glassy reflection"
+      focal_length: 85
+      aperture: "f/2.8"
+      lighting: "harsh midday sunlight, long shadows, warm golden-hour glow"
+      palette: "saturated Kodachrome colors, pastel pink, mint, mustard yellow, desert sand"
+      style_reference: "1950s Kodachrome desert town, pastel tract houses, mushroom cloud on horizon, 35mm film grain, retro-futuristic 1950s atomic-age sci-fi"
+      negative_prompt: "{{ constants.negative_prompt_base }}"
+
+    CHAR_002:
+      character_name: "Plastic Father"
+      role: "father figure, patriarch"
+      wardrobe: "1950s gray fedora, white short-sleeve shirt with narrow tie, khaki trousers, black dress shoes, crew-cut molded plastic hair"
+      skin_material: "smooth glossy plastic skin, visible mold seams at neck, wrists, and waist"
+      expression: "wide fixed cheerful painted smile, bright glassy plastic eyes, rosy painted cheeks"
+      focal_length: 85
+      aperture: "f/2.8"
+      lighting: "harsh midday sunlight, long shadows, slow warm shift toward golden hour"
+      palette: "saturated Kodachrome colors, pastel pink, gray, khaki"
+      style_reference: "{{ constants.style_reference_base }}"
+      negative_prompt: "Real human skin, pores, sweat, natural hair, realistic fabric texture, torn or dirty clothing, modern clothing, zippers, logos, contemporary branding, weapons, sad or frowning expressions, open mouths, realistic eyes with irises and pupils, realistic proportions, asymmetry, extra fingers, merged limbs, distorted faces, rain, snow, nighttime, neon signs, cyberpunk, futuristic tech beyond 1955, low resolution, blurry, horror aesthetic, blood, violence, live-action drama tone."
+
+    CHAR_003:
+      character_name: "Plastic Mother"
+      role: "mother figure, matriarch"
+      wardrobe: "1950s pastel pink dress with cinched waist, white gloves, pearl necklace, molded curled blonde plastic hair, white heels"
+      skin_material: "smooth glossy plastic skin, visible mold seams at neck, wrists, and waist"
+      expression: "wide fixed cheerful painted smile, bright glassy plastic eyes, rosy painted cheeks"
+      focal_length: 85
+      aperture: "f/2.8"
+      lighting: "harsh midday sunlight, long shadows, slow warm shift toward golden hour"
+      palette: "pastel pink, cream, white, saturated Kodachrome colors"
+      style_reference: "{{ constants.style_reference_base }}"
+      negative_prompt: "Real human skin, pores, sweat, natural hair, realistic fabric texture, torn or dirty clothing, modern clothing, zippers, logos, contemporary branding, weapons, sad or frowning expressions, open mouths, realistic eyes with irises and pupils, realistic proportions, asymmetry, extra fingers, merged limbs, distorted faces, rain, snow, nighttime, neon signs, cyberpunk, futuristic tech beyond 1955, low resolution, blurry, horror aesthetic, blood, violence, live-action drama tone."
+
+    CHAR_004:
+      character_name: "Plastic Sister"
+      role: "sister figure, age 6"
+      wardrobe: "matching pastel pink party dress, white socks, Mary Jane shoes, pigtails in molded plastic, holding a plastic teddy bear"
+      skin_material: "smooth glossy plastic skin, visible mold seams at neck, wrists, and waist"
+      expression: "wide fixed cheerful painted smile, bright glassy plastic eyes, rosy painted cheeks"
+      focal_length: 85
+      aperture: "f/2.8"
+      lighting: "harsh midday sunlight, long shadows, slow warm shift toward golden hour"
+      palette: "pastel pink, white, saturated Kodachrome colors"
+      style_reference: "{{ constants.style_reference_base }}"
+      negative_prompt: "Real human skin, pores, sweat, natural hair, realistic fabric texture, torn or dirty clothing, modern clothing, zippers, logos, contemporary branding, weapons, sad or frowning expressions, open mouths, realistic eyes with irises and pupils, realistic proportions, asymmetry, extra fingers, merged limbs, distorted faces, rain, snow, nighttime, neon signs, cyberpunk, futuristic tech beyond 1955, low resolution, blurry, horror aesthetic, blood, violence, live-action drama tone."
+
+  # ---------------------------------------------------------------------------
+  # environment_establishing.j2 — keyed by ENV_*
+  # ---------------------------------------------------------------------------
+  environment_establishing:
+    ENV_001:
+      environment_name: "Army-built perfect desert town"
+      location_type: "Nevada desert town, mid-century modern suburban development"
+      architecture: "identical ranch-style homes with flat roofs, wide eaves, large picture windows, pastel stucco walls, carports, manicured green lawns, wide empty asphalt streets in a rigid grid"
+      era: "1955"
+      lighting: "bright overhead sun, short sharp shadows, warm slightly faded color grade"
+      palette: "pale pink, mint, baby blue, tan, dusty ochre"
+      camera: "35mm film"
+      focal_length: 24
+      aperture: "f/8"
+      style_reference: "retro-futuristic atomic-age aesthetic, 1950s Americana, clean lines, optimistic postwar propaganda photography, Kodachrome"
+      negative_prompt: "Ruined buildings, decay, destruction, modern architecture, glass skyscrapers, contemporary cars, cell towers, power lines, people with realistic skin, rain, night, fog, snow, overcast, dark moody lighting, cluttered streets, graffiti, damaged roads, broken windows, overgrown vegetation, cyberpunk, dystopian, horror, low resolution, blur, artifacts, extra fingers, deformed faces."
+
+    ENV_002:
+      environment_name: "Plastic family home interior"
+      location_type: "1950s suburban Nevada kitchen and living room"
+      architecture: "Formica countertops in cherry red and turquoise, chrome-edged dinette set, retro refrigerator with rounded corners, linoleum floors with geometric patterns, Eames-style lounge chair, sunburst clock on the wall, wood-paneled walls, shag rug, rotary telephone, black-and-white television in a wood console"
+      era: "1950s"
+      lighting: "bright even lighting, 1950s catalog photography aesthetic, soft window light"
+      palette: "cherry red, turquoise, pastel upholstery, wood tones"
+      camera: "35mm film"
+      focal_length: 35
+      aperture: "f/5.6"
+      style_reference: "1950s catalog photography, Kodachrome color, cinematic depth of field"
+      negative_prompt: "Modern furniture, smart devices, flat-screen TVs, computers, contemporary electronics, messy rooms, clutter, dirty dishes, people with realistic skin, realistic movement, blinking, breathing, night, dark lighting, horror, gore, blood, broken items, peeling paint, water damage, low resolution, blur, artifacts, extra limbs, deformed faces."
+
+    ENV_003:
+      environment_name: "Town main street"
+      location_type: "1955 American desert town center, main street"
+      architecture: "period storefronts with neon signs, awnings, display windows, a diner, a general store, a barbershop pole, vintage street lamps with globe lights, mid-century modern commercial buildings, pale stucco"
+      era: "1955"
+      lighting: "harsh overhead sun, short shadows, warm slightly faded 1950s color grade, soft atmospheric haze"
+      palette: "pastel paint, chrome, dust, big sky"
+      camera: "35mm film"
+      focal_length: 28
+      aperture: "f/8"
+      style_reference: "1950s Americana, atomic-age retro sci-fi, Kodachrome photography, cinematic depth of field"
+      negative_prompt: "Modern cars, contemporary clothing, smartphones, modern storefronts, glass storefronts, LED signs, people with realistic skin, realistic movement, blinking, talking, night, rain, fog, snow, darkness, crowded busy city, traffic, graffiti, damaged buildings, low resolution, blur, artifacts, extra limbs, deformed faces."
+
+    ENV_004:
+      environment_name: "1955 U.S. Army installation"
+      location_type: "Nevada desert military base, atomic test site perimeter"
+      architecture: "long low-slung barracks with corrugated metal siding, Quonset-style hangars, canvas tent city, chain-link fences, watchtowers, motor pools with jeeps and trucks, ammunition bunkers half-buried in the sand"
+      era: "1955"
+      lighting: "harsh noon sunlight, stark shadows under eaves and hangar doors, heat haze"
+      palette: "olive drab, khaki, tan, dust gray, faded red-white-blue"
+      camera: "35mm film, documentary photography"
+      focal_length: 35
+      aperture: "f/5.6"
+      style_reference: "atomic-age military aesthetic, utilitarian, functional, postwar Cold War optimism, 35mm film documentary photography"
+      negative_prompt: "Modern military equipment, drones, tanks, helicopters, contemporary weapons, night vision, camouflage patterns (modern digital), ruins, battle damage, burning, smoke, fire, soldiers in combat gear, realistic gore, rain, snow, fog, lush greenery, mountains in foreground, futuristic architecture, low resolution, blur, artifacts, deformed structures."
+
+    ENV_005:
+      environment_name: "Observation bunker"
+      location_type: "underground observation bunker at the atomic test site"
+      architecture: "concrete, sandbags, periscopes, lead glass, instrumentation, chalkboards with yield estimates"
+      era: "1955"
+      lighting: "cool bunker interior, instrument glow, practicals"
+      palette: "concrete gray, charcoal, instrument amber and green"
+      camera: "35mm film"
+      focal_length: 35
+      aperture: "f/5.6"
+      style_reference: "cool bunker interior, instrument glow practicals, atomic-age military"
+      negative_prompt: "Modern equipment, digital screens, flat-screen TVs, computers, bright clean clinical lighting, lush vegetation, futuristic architecture, low resolution, blur, artifacts, deformed structures."
+
+    ENV_006:
+      environment_name: "Open Nevada desert"
+      location_type: "vast empty desert landscape, Mojave"
+      architecture: "dusty desert roads, sagebrush, rocky outcrops, sand dunes, scattered Joshua trees, distant layered mountain ridgelines fading into atmospheric perspective"
+      era: "1955"
+      lighting: "harsh desert sun, high contrast, bright midday sun, warm vintage color grade"
+      palette: "dusty ochre, tan, sage green, pale blue, burnt orange"
+      camera: "35mm film, wide-angle lens"
+      focal_length: 24
+      aperture: "f/8"
+      style_reference: "retro 1950s American West, mid-century road trip aesthetic, 35mm film, cinematic composition"
+      negative_prompt: "Cities, buildings, houses, roads with modern pavement, cars, people, power lines, cell towers, lush forests, rivers, lakes, oceans, rain, snow, fog, night, darkness, modern infrastructure, futuristic elements, low resolution, blur, artifacts, deformed terrain."
+
+  # ---------------------------------------------------------------------------
+  # prop_closeup.j2 — keyed by PROP_*
+  # ---------------------------------------------------------------------------
+  prop_closeup:
+    PROP_001:
+      prop_name: "\"Big day\" countdown object"
+      prop_type: "countdown calendar block flipped to T-minus one, \"A-BOMB TEST TOMORROW\" hand-painted sign, \"GROUND ZERO\" stenciled signage"
+      material: "wood, stenciled paint, cardboard"
+      era: "1955"
+      lighting: "harsh Nevada sun, hard shadows, heat haze, sickly yellow-green atomic accent"
+      focal_length: 100
+      aperture: "f/11"
+      macro: "macro"
+      style_reference: "retro sci-fi atomic-age aesthetic, Kodachrome palette with sickly yellow-green atomic accent"
+      negative_prompt: "Actual mushroom cloud, explosion, fire, radiation glow, nuclear blast imagery, modern Geiger counters with digital displays, modern signage, LED, screens, contemporary fonts, post-1955 design, clean unstenciled signs, lack of dust, indoor soft lighting, overcast, rain, character movement, talking, blinking, motion blur, handheld shake, low resolution, grain, happy resolved ending, celebration, party atmosphere."
+
+    PROP_002:
+      prop_name: "Military signage and equipment"
+      prop_type: "\"RESTRICTED AREA\" and \"AUTHORIZED PERSONNEL ONLY\" stencil signs, field radio, wooden ammo crates, metal jerry can"
+      material: "olive drab canvas, wood, metal, canvas webbing, riveted metal, stenciled lettering"
+      era: "1955"
+      lighting: "harsh midday sun, deep shadows, heat haze"
+      focal_length: 75
+      aperture: "f/8"
+      macro: "macro"
+      style_reference: "1955 military documentary, faded Kodachrome, olive drab and sand"
+      negative_prompt: "Modern military equipment, digital screens, GPS, radios with LCD displays, camouflage patterns post-1960, tactical gear, kevlar, night vision, modern vehicles, drones, clean unstenciled gear, new condition, lack of dust, indoor lighting, soft diffused light, overcast, rain, snow, lush vegetation, character movement, talking, blinking, motion blur, handheld shake, low resolution, grain."
+
+    PROP_003:
+      prop_name: "Atomic-age decor starburst clock"
+      prop_type: "starburst wall clock with gold-tipped sprays, boomerang wall sculpture, atom-model mobile with chrome spheres"
+      material: "chrome, Formica, vinyl, molded plastic, textured ceramic, brass"
+      era: "1950s"
+      lighting: "hard studio lighting with sharp specular highlights, bright 1950s interior daylight"
+      focal_length: 65
+      aperture: "f/5.6"
+      macro: "macro"
+      style_reference: "retro-futuristic 1950s optimism, Kodachrome palette, pastel atomic-age palette (mint, pale pink, turquoise, buttercup yellow)"
+      negative_prompt: "Modern decor, minimalism, Scandinavian design, mid-century modern beyond 1955, wood-heavy rustic, industrial exposed brick, neon signage, LED lighting, smart devices, screens, wires, cables, clutter, asymmetrical composition, motion blur, character movement, talking, blinking, low resolution, grain, handheld shake, dark moody lighting, noir shadows, rain, outdoor weathering, rust, peeling paint."
+
+    PROP_004:
+      prop_name: "Plastic family accessory"
+      prop_type: "plastic figurine family members, plastic cocktail set with atom-shaped stirrers, plastic-wrapped newspaper, plastic glassware"
+      material: "plastic, glossy yet matte wax-like finish, visible mold seams, imperfect molding lines"
+      era: "1950s"
+      lighting: "soft box studio lighting, diffuse 1950s living room ambience, slight atmospheric haze"
+      focal_length: 90
+      aperture: "f/4"
+      macro: "macro"
+      style_reference: "super Kodachrome 1955 color palette, pastel pinks, baby blues, butter yellows, creamy whites, atomic-age retro sci-fi"
+      negative_prompt: "Realistic human skin, natural fabric textures, wood grain, metal rust, ceramic, glass clarity, motion blur on objects, character animation, talking, blinking, breathing, expressive faces, modern electronics, smartphones, contemporary furniture, warm incandescent glow only, saturated neon, dirty or weathered plastic, cracked surfaces, asymmetrical smiles, distressed textures, low resolution, grainy film stock, blurry focus, tilted angles, handheld camera shake."
+
+    PROP_005:
+      prop_name: "1955 era objects"
+      prop_type: "bakelite rotary telephone, black-and-white television with wood cabinet, chrome toaster, percolator, glass milkshake glasses, soda fountain tap handles"
+      material: "chrome, bakelite, wood, glass, porcelain, enamel"
+      era: "1955"
+      lighting: "bright 1950s diner lighting, neon reflections, soft interior fill"
+      focal_length: 65
+      aperture: "f/5.6"
+      macro: "macro"
+      style_reference: "atomic-age optimism, small-town Nevada Americana, Kodachrome palette, warm 1950s Americana palette"
+      negative_prompt: "Modern electronics, smartphones, flat-screen TVs, LED, USB, wireless, contemporary appliances, stainless steel modern kitchen, minimal design, post-1960 cars, muscle cars, SUVs, plastic modern packaging, clutter, dirty surfaces, broken objects, motion blur, character movement, talking, blinking, low resolution, grain, handheld shake, dark lighting, noir, rain, outdoor weathering."
+
+  # ---------------------------------------------------------------------------
+  # style_frame.j2 — keyed by SF_* (film_analysis.md §4 recommended set, 10 frames)
+  # ---------------------------------------------------------------------------
+  style_frame:
+    SF_001:
+      frame_name: "Title card"
+      subject: "\"Little Boy\" in 1950s atomic typography, desert background, mushroom cloud silhouette"
+      era: "1955"
+      lighting: "harsh midday desert sun, long shadows, warm golden highlight roll-off"
+      palette: "desert sand, pastel pink, mint, mustard, army olive"
+      camera_movement: "static title reference, no camera move"
+      style_keywords: "1950s atomic typography, Kodachrome, Technicolor, mid-century modern, atomic-age retro sci-fi, desert town, Nevada 1955"
+      negative_prompt: "No modern technology, no smartphones or laptops, no contemporary fashion, no realistic human actors with imperfections, no gore or violence, no night scenes, no handheld camera shake, no fast motion, no rain or weather effects, no dystopian grit, no visible film crew or equipment."
+
+    SF_002:
+      frame_name: "Town establishing shot"
+      subject: "wide shot of the army-built desert town at high noon, pastel homes, military convoy on Main Street"
+      era: "1955"
+      lighting: "harsh high-noon desert sun, hard shadows, warm highlight roll-off"
+      palette: "pastel pink, mint, baby blue, tan, dusty ochre, army olive convoy"
+      camera_movement: "static wide, 24mm, f/8"
+      style_keywords: "1950s Kodachrome, Technicolor, mid-century modern, atomic-age retro sci-fi, pastel desert palette, 35mm film grain, establishing shot"
+      negative_prompt: "No modern buildings, no skyscrapers, no contemporary vehicles, no smartphones, no realistic pedestrians with natural movement, no handheld camera shake, no fast cuts, no rain or storms, no night scene, no dystopian decay, no graffiti, no visible film crew, no blue-hour lighting, no oversaturated colors."
+
+    SF_003:
+      frame_name: "Family portrait"
+      subject: "the plastic family on the front porch, frozen smiles, pastel clothing, plastic materiality"
+      era: "1955"
+      lighting: "harsh midday sun, warm highlights on waxy skin, deep shadow under brow"
+      palette: "pastel pink, mint, cream, white, saturated Kodachrome"
+      camera_movement: "static tripod, front-on symmetrical family-portrait framing, 85mm, f/2.8"
+      style_keywords: "plastic family, uncanny valley, waxy plastic skin, permanent smile, 1950s retro sci-fi, Kodachrome, mannequin"
+      negative_prompt: "No realistic human actors, no blinking, no breathing, no natural facial expressions, no modern clothing, no smartphones, no contemporary furniture, no gore or violence, no handheld shake, no fast motion, no rain, no night scene, no visible crew or equipment, no oversaturated colors."
+
+    SF_004:
+      frame_name: "Living room dinner"
+      subject: "Formica dining table, rotary phone, test-pattern TV in background, unnerving cheer, plastic family seated"
+      era: "1955"
+      lighting: "practical test-pattern TV glow plus warm overhead interior light, no fill"
+      palette: "pastel pink walls, mint curtains, chrome trim, cherry red and turquoise Formica"
+      camera_movement: "static medium, 35mm, f/5.6"
+      style_keywords: "1950s catalog photography, Formica kitchen, rotary phone, test-pattern TV, Kodachrome, plastic family, uncanny"
+      negative_prompt: "No modern furniture, no smart devices, no flat-screen TVs, no computers, no contemporary electronics, no messy rooms, no clutter, no dirty dishes, no people with realistic skin, no realistic movement, no blinking, no breathing, no night, no dark lighting, no horror, no gore, no blood, no broken items, no peeling paint, no water damage, no low resolution, no blur, no artifacts."
+
+    SF_005:
+      frame_name: "Military close-up"
+      subject: "army officer in olive drab, peaked cap, sunglasses, serious expression; contrast with plastic background"
+      era: "1955"
+      lighting: "harsh olive-drab rim light, high contrast, cool military tone vs warm desert"
+      palette: "olive drab, khaki, tan, dust gray"
+      camera_movement: "static ECU, off-center observational framing, 85mm, f/2.8"
+      style_keywords: "1955 US Army, olive drab, normal human skin, grave expression, atomic-age military, Kodachrome"
+      negative_prompt: "No modern military equipment, no drones, no tanks, no helicopters, no contemporary weapons, no night vision, no modern camouflage, no battle damage, no burning, no smoke, no fire, no combat gear, no realistic gore, no rain, no snow, no fog, no lush greenery, no futuristic architecture, no low resolution, no blur, no artifacts."
+
+    SF_006:
+      frame_name: "Checkpoint / perimeter"
+      subject: "guard tower, barbed wire, \"RESTRICTED AREA\" stencil sign, desert beyond the fence, MPs at checkpoint"
+      era: "1955"
+      lighting: "neon dusk cyan-blue vs warm desert orange, harsh dusk lighting"
+      palette: "army olive, desert sand, dust gray, cyan-blue dusk"
+      camera_movement: "static wide, 35mm, f/5.6"
+      style_keywords: "checkpoint, perimeter, barbed wire, restricted area, atomic-age military, 1950s, Kodachrome"
+      negative_prompt: "No modern military equipment, no drones, no contemporary uniforms, no realistic combat, no gore, no night scene, no handheld shake, no fast motion, no rain, no visible film crew, no oversaturated neon beyond the dusk palette, no dystopian grit."
+
+    SF_007:
+      frame_name: "Observation bunker interior"
+      subject: "scientists with clipboards, lead glass, instrumentation, chalkboards with yield estimates, tension"
+      era: "1955"
+      lighting: "cool bunker interior, instrument glow, practicals"
+      palette: "concrete gray, charcoal, instrument amber and green"
+      camera_movement: "static, subtle handheld-ish shake, 35mm, f/5.6"
+      style_keywords: "observation bunker, concrete, sandbags, lead glass, instrumentation, atomic-age, Kodachrome, tension"
+      negative_prompt: "No modern equipment, no digital screens, no flat screens, no computers, no bright clean clinical lighting, no lush vegetation, no futuristic architecture, no low resolution, no blur, no artifacts."
+
+    SF_008:
+      frame_name: "Distant atomic test"
+      subject: "mushroom cloud on the horizon, flash lighting the desert, families watching, smiles intact"
+      era: "1955"
+      lighting: "atomic flash white key light, blown-out desert highlights, re-lights every face"
+      palette: "flash white, desert sand, pastel silhouettes, sickly yellow-green atomic accent"
+      camera_movement: "static wide, light pulse, slow build, 24mm, f/8"
+      style_keywords: "mushroom cloud, atomic flash, desert test site, Kodachrome, atomic-age retro sci-fi, climax dread"
+      negative_prompt: "No actual explosion, no fire, no radiation glow, no nuclear blast imagery, no modern Geiger counters, no modern signage, no LED, no screens, no contemporary fonts, no post-1955 design, no clean unstenciled signs, no lack of dust, no indoor soft lighting, no overcast, no rain, no character movement, no talking, no blinking, no motion blur, no handheld shake, no low resolution, no grain, no happy resolved ending, no celebration, no party atmosphere."
+
+    SF_009:
+      frame_name: "Countdown graphic"
+      subject: "\"TOMORROW IS THE BIG DAY\" with a ticker or bomb-style countdown"
+      era: "1955"
+      lighting: "countdown-bulb practical light, hard directional shadow, warm interior"
+      palette: "countdown bulb white, warm interior, wood and stencil"
+      camera_movement: "zoom or rack focus, graphic motion done in post, 100mm macro, f/11"
+      style_keywords: "countdown graphic, bomb-style ticker, civil defense, atomic-age, Kodachrome, structural spine"
+      negative_prompt: "No modern digital countdown, no LED displays, no screens, no contemporary fonts, no post-1955 design, no clean unstenciled signs, no low resolution, no blur, no artifacts."
+
+    SF_010:
+      frame_name: "Material close-up"
+      subject: "extreme close-up of plastic skin, hair, smile seam (the uncanny detail)"
+      era: "1955"
+      lighting: "hard directional light, sharp specular highlights on waxy skin"
+      palette: "waxy skin tones, pastel, cream"
+      camera_movement: "static macro, 100mm, f/11"
+      style_keywords: "plastic skin, smile seam, mold seams, uncanny detail, waxy, macro, Kodachrome"
+      negative_prompt: "No realistic human skin, no pores, no wrinkles, no freckles, no natural hair follicles, no sweat, no dirt, no grime, no realistic fabric weave, no low resolution, no blur, no distorted hands, no extra fingers, no merged limbs, no asymmetrical face, no uncanny realistic proportions."
+
+  # ---------------------------------------------------------------------------
+  # i2v_shot.j2 — keyed by SHOT_* (12-shot bible, film_analysis.md §5)
+  # ---------------------------------------------------------------------------
+  i2v_shot:
+    SHOT_001:
+      shot_description: "Wide of desert town, military convoy"
+      camera_move: "Slow drone push-in from high altitude toward town center"
+      motion_strength: 0.2
+      duration_s: 8
+      reference_image: "SF_002 / ENV_001 keyframe"
+      style_reference: "{{ constants.style_reference_base }}"
+      negative_prompt: "{{ constants.negative_prompt_video_base }}"
+
+    SHOT_002:
+      shot_description: "Plastic family waves, frozen smiles on porch"
+      camera_move: "Static tripod, subtle wind in hair and clothes"
+      motion_strength: 0.2
+      duration_s: 6
+      reference_image: "SF_003 / CHAR_002-004 base"
+      style_reference: "{{ constants.style_reference_base }}"
+      negative_prompt: "{{ constants.negative_prompt_video_base }}"
+
+    SHOT_003:
+      shot_description: "Family at dinner table, unnerving cheer"
+      camera_move: "Slow dolly-in, minimal character motion"
+      motion_strength: 0.2
+      duration_s: 6
+      reference_image: "SF_004 / CHAR_001-004 + ENV_002"
+      style_reference: "{{ constants.style_reference_base }}"
+      negative_prompt: "{{ constants.negative_prompt_video_base }}"
+
+    SHOT_004:
+      shot_description: "Military liaison officer, grave expression"
+      camera_move: "Static, slight push-in"
+      motion_strength: 0.3
+      duration_s: 5
+      reference_image: "SF_005 / CHAR_005 base"
+      style_reference: "{{ constants.style_reference_base }}"
+      negative_prompt: "{{ constants.negative_prompt_video_base }}"
+
+    SHOT_005:
+      shot_description: "MP at gate, desert beyond"
+      camera_move: "Static, dust particles in light"
+      motion_strength: 0.2
+      duration_s: 5
+      reference_image: "SF_006 / CHAR_006 + ENV_004"
+      style_reference: "{{ constants.style_reference_base }}"
+      negative_prompt: "{{ constants.negative_prompt_video_base }}"
+
+    SHOT_006:
+      shot_description: "Scientists watching instruments in bunker"
+      camera_move: "Handheld-ish subtle shake, blinking lights"
+      motion_strength: 0.3
+      duration_s: 5
+      reference_image: "SF_007 / CHAR_006 + ENV_005"
+      style_reference: "{{ constants.style_reference_base }}"
+      negative_prompt: "{{ constants.negative_prompt_video_base }}"
+
+    SHOT_007:
+      shot_description: "Living room TV with static / test pattern"
+      camera_move: "Static, slight flicker"
+      motion_strength: 0.1
+      duration_s: 4
+      reference_image: "SF_004 / ENV_002"
+      style_reference: "{{ constants.style_reference_base }}"
+      negative_prompt: "{{ constants.negative_prompt_video_base }}"
+
+    SHOT_008:
+      shot_description: "Condensation-less lemonade glass, plastic hand"
+      camera_move: "Macro, extremely subtle"
+      motion_strength: 0.1
+      duration_s: 4
+      reference_image: "PROP_004 / SF_010"
+      style_reference: "{{ constants.style_reference_base }}"
+      negative_prompt: "{{ constants.negative_prompt_video_base }}"
+
+    SHOT_009:
+      shot_description: "Mushroom cloud flash on desert horizon"
+      camera_move: "Static wide, light pulse, slow build"
+      motion_strength: 0.3
+      duration_s: 5
+      reference_image: "SF_008 / ENV_001 + ENV_006"
+      style_reference: "{{ constants.style_reference_base }}"
+      negative_prompt: "{{ constants.negative_prompt_video_base }}"
+
+    SHOT_010:
+      shot_description: "\"Tomorrow is the big day\" countdown graphic"
+      camera_move: "Zoom or rack focus"
+      motion_strength: 0.3
+      duration_s: 5
+      reference_image: "SF_009 / PROP_001"
+      style_reference: "{{ constants.style_reference_base }}"
+      negative_prompt: "{{ constants.negative_prompt_video_base }}"
+
+    SHOT_011:
+      shot_description: "Family watching the flash, smiles intact"
+      camera_move: "Static, faces lit by atomic flash"
+      motion_strength: 0.2
+      duration_s: 5
+      reference_image: "SF_008 / CHAR_001-004"
+      style_reference: "{{ constants.style_reference_base }}"
+      negative_prompt: "{{ constants.negative_prompt_video_base }}"
+
+    SHOT_012:
+      shot_description: "Fade to pastel white / test pattern end"
+      camera_move: "Dip to white, hold"
+      motion_strength: 0.1
+      duration_s: 4
+      reference_image: "SF_001 title card"
+      style_reference: "{{ constants.style_reference_base }}"
+      negative_prompt: "{{ constants.negative_prompt_video_base }}"
