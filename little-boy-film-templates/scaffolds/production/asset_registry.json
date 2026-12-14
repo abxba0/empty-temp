@@ -1,0 +1,146 @@
+{
+  "$template": "production asset registry (Little Boy ideology, parameterized for any AI video project). Replace every {{variable_name}} placeholder before use.",
+  "project": "{{project_name}}",
+  "project_title": "{{project_title}}",
+  "platform": "{{platform}}",
+  "strategy": "Stills-first, low-credit. Zero video credits until all locked assets approved.",
+  "created": "{{created_date}}",
+  "schema_version": "{{schema_version}}",
+  "statuses": ["draft", "draft_qc_passed", "approved_2k", "registered_as_element", "locked"],
+  "credit_tiers": ["Low", "Med", "High"],
+  "resolutions": {
+    "draft": "{{resolution_draft_label}}",
+    "hero": "{{resolution_hero_label}}"
+  },
+  "assets": [
+    {
+      "id": "{{id}}",
+      "type": "character",
+      "name": "{{name}}",
+      "folder": "{{folder}}",
+      "status": "{{status}}",
+      "credit_tier": "{{credit_tier}}",
+      "prompt_source": "{{prompt_source}}",
+      "resolution_draft": "{{resolution_draft}}",
+      "resolution_hero": "{{resolution_hero}}",
+      "soul_id": {{soul_id}},
+      "qc_checklist_passed": {{qc_checklist_passed}},
+      "notes": "{{notes}}"
+    },
+    {
+      "id": "{{id}}",
+      "type": "character",
+      "name": "{{name}}",
+      "folder": "{{folder}}",
+      "status": "{{status}}",
+      "credit_tier": "{{credit_tier}}",
+      "prompt_source": "{{prompt_source}}",
+      "resolution_draft": "{{resolution_draft}}",
+      "resolution_hero": "{{resolution_hero}}",
+      "soul_id": {{soul_id}},
+      "qc_checklist_passed": {{qc_checklist_passed}},
+      "notes": "{{notes}}"
+    },
+    {
+      "id": "{{id}}",
+      "type": "environment",
+      "name": "{{name}}",
+      "folder": "{{folder}}",
+      "status": "{{status}}",
+      "credit_tier": "{{credit_tier}}",
+      "prompt_source": "{{prompt_source}}",
+      "resolution_draft": "{{resolution_draft}}",
+      "resolution_hero": "{{resolution_hero}}",
+      "soul_id": {{soul_id}},
+      "qc_checklist_passed": {{qc_checklist_passed}},
+      "notes": "{{notes}}"
+    },
+    {
+      "id": "{{id}}",
+      "type": "environment",
+      "name": "{{name}}",
+      "folder": "{{folder}}",
+      "status": "{{status}}",
+      "credit_tier": "{{credit_tier}}",
+      "prompt_source": "{{prompt_source}}",
+      "resolution_draft": "{{resolution_draft}}",
+      "resolution_hero": "{{resolution_hero}}",
+      "soul_id": {{soul_id}},
+      "qc_checklist_passed": {{qc_checklist_passed}},
+      "notes": "{{notes}}"
+    },
+    {
+      "id": "{{id}}",
+      "type": "prop",
+      "name": "{{name}}",
+      "folder": "{{folder}}",
+      "status": "{{status}}",
+      "credit_tier": "{{credit_tier}}",
+      "prompt_source": "{{prompt_source}}",
+      "resolution_draft": "{{resolution_draft}}",
+      "resolution_hero": "{{resolution_hero}}",
+      "soul_id": {{soul_id}},
+      "qc_checklist_passed": {{qc_checklist_passed}},
+      "notes": "{{notes}}"
+    },
+    {
+      "id": "{{id}}",
+      "type": "prop",
+      "name": "{{name}}",
+      "folder": "{{folder}}",
+      "status": "{{status}}",
+      "credit_tier": "{{credit_tier}}",
+      "prompt_source": "{{prompt_source}}",
+      "resolution_draft": "{{resolution_draft}}",
+      "resolution_hero": "{{resolution_hero}}",
+      "soul_id": {{soul_id}},
+      "qc_checklist_passed": {{qc_checklist_passed}},
+      "notes": "{{notes}}"
+    },
+    {
+      "id": "{{id}}",
+      "type": "style_frame",
+      "name": "{{name}}",
+      "folder": "{{folder}}",
+      "status": "{{status}}",
+      "credit_tier": "{{credit_tier}}",
+      "prompt_source": "{{prompt_source}}",
+      "resolution_draft": "{{resolution_draft}}",
+      "resolution_hero": "{{resolution_hero}}",
+      "soul_id": {{soul_id}},
+      "qc_checklist_passed": {{qc_checklist_passed}},
+      "notes": "{{notes}}"
+    },
+    {
+      "id": "{{id}}",
+      "type": "style_frame",
+      "name": "{{name}}",
+      "folder": "{{folder}}",
+      "status": "{{status}}",
+      "credit_tier": "{{credit_tier}}",
+      "prompt_source": "{{prompt_source}}",
+      "resolution_draft": "{{resolution_draft}}",
+      "resolution_hero": "{{resolution_hero}}",
+      "soul_id": {{soul_id}},
+      "qc_checklist_passed": {{qc_checklist_passed}},
+      "notes": "{{notes}}"
+    }
+  ],
+  "summary": {
+    "total_assets": {{total_assets}},
+    "by_type": {
+      "character": {{n_character}},
+      "environment": {{n_environment}},
+      "prop": {{n_prop}},
+      "style_frame": {{n_style_frame}}
+    },
+    "by_status": {
+      "draft": {{n_draft}},
+      "draft_qc_passed": {{n_draft_qc_passed}},
+      "approved_2k": {{n_approved_2k}},
+      "registered_as_element": {{n_registered_as_element}},
+      "locked": {{n_locked}}
+    },
+    "soul_ids_registered": {{soul_ids_registered}}
+  }
+}

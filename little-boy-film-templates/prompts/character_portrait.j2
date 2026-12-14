@@ -1,0 +1,65 @@
+{#==============================================================================#
+  character_portrait.j2 — reusable character portrait prompt template
+  Adapted from the "Little Boy" ideology: Nevada 1955, army-built desert town,
+  smiling plastic families, "tomorrow is the big day." Stills-first, low-credit.
+
+  Render a hero character portrait that locks skin material, smile logic,
+  wardrobe, focal length, and aperture. Plastic family uses waxy_plastic skin
+  with a permanent too-wide painted smile (never reaches the eyes). Real humans
+  (military / scientists) use normal_human skin with a grave expression.
+#==============================================================================#}
+
+{# Rendered variables:
+     {{character_name}}   name of the character (e.g. The Little Boy)
+     {{role}}             narrative role (e.g. Protagonist / title character)
+     {{wardrobe}}         period clothing description (1955 era lock)
+     {{skin_material}}    waxy_plastic | normal_human
+     {{expression}}       permanent_smile | grave | neutral
+     {{focal_length}}     lens choice (e.g. 85mm close-ups)
+     {{aperture}}         f-stop (e.g. f/2.8)
+     {{lighting}}         lighting setup
+     {{palette}}          color palette
+     {{style_reference}}  style keywords / style reference
+     {{negative_prompt}}  what to avoid
+#}
+
+{# -------------------------------------------------------------------------- #
+  EXAMPLE OUTPUT (Little Boy values — CHAR_001 The Little Boy)
+  Rendered with {{character_name}}="The Little Boy", etc.
+# -------------------------------------------------------------------------- #}
+{# A close-up portrait of The Little Boy, protagonist and title character,
+  set in a 1955 army-built desert town, plastic-family mannequin aesthetic.
+  The Little Boy has smooth glossy plastic skin with subtle seam lines at the
+  neck and wrists, a wide cheerful painted smile that does not reach the eyes,
+  perfectly round rosy cheeks, bright plastic eyes with a faint glassy
+  reflection. He wears a short-sleeve button-up shirt with a geometric
+  rocket-and-atom print in orange, teal, and mustard yellow, rolled-up denim
+  jeans, white socks, and red-and-white sneakers. Hair is a neat 1950s ducktail
+  cut, molded plastic texture with slight shine. Background: pastel-painted
+  desert suburban street, identical tract houses with flat roofs, white picket
+  fences, xeriscaped lawns, a towering mushroom cloud silhouette on the horizon
+  under a pale blue desert sky. Harsh midday sunlight, long shadows, warm
+  golden-hour glow, saturated pastel pink, mint, mustard colors, slight film
+  grain, cinematic 85mm look, f/2.8, retro-futuristic 1950s atomic-age sci-fi,
+  1950s Kodachrome, Technicolor, mid-century modern, atomic-age retro sci-fi,
+  pastel desert palette, waxy plastic skin, highly detailed, 8k, photorealistic,
+  uncanny valley charm.
+  --ar 3:4 --style raw --v 6
+  NEGATIVE: real human skin texture, pores, wrinkles, freckles, natural hair
+  follicles, sweat, dirt, grime, realistic fabric weave, torn clothing, modern
+  clothing (zippers, logos, hoodies, sneakers with contemporary branding),
+  weapons, sad or frowning expressions, open mouths showing teeth, realistic
+  eyes with irises and pupils, rain, snow, nighttime, neon signs, cyberpunk
+  elements, futuristic technology beyond 1955, low resolution, blurry,
+  distorted hands, extra fingers, merged limbs, asymmetrical face, uncanny
+  realistic proportions, live-action drama tone, horror aesthetic, blood,
+  violence. #}
+
+{#---------------------------------------------------------------------------#
+  ACTUAL TEMPLATE — render with the variables above.
+#---------------------------------------------------------------------------#}
+A close-up portrait of {{character_name}}, {{role}}, set in a 1955 army-built desert town, plastic-family mannequin aesthetic. {{character_name}} has {{skin_material}} skin with {{expression}}. {{character_name}} wears {{wardrobe}}. Hair is a neat 1950s ducktail cut, molded plastic texture with slight shine. Background: pastel-painted desert suburban street, identical tract houses with flat roofs, white picket fences, xeriscaped lawns, a towering mushroom cloud silhouette on the horizon under a pale blue desert sky. {{lighting}}, saturated {{palette}} colors, slight film grain, cinematic {{focal_length}} look, {{aperture}}, retro-futuristic 1950s atomic-age sci-fi, {{style_reference}}, highly detailed, 8k, photorealistic, uncanny valley charm.
+
+--ar 3:4 --style raw --v 6
+
+Negative prompt: {{negative_prompt}}

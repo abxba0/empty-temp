@@ -1,0 +1,46 @@
+{#==============================================================================#
+  style_frame.j2 — reusable style frame / keyframe prompt template
+  Adapted from the "Little Boy" ideology: Nevada 1955, army-built desert town,
+  smiling plastic families, "tomorrow is the big day." Stills-first, low-credit.
+
+  Render a style frame / keyframe reference that locks palette, lighting,
+  camera movement, and style keywords. Used to composite storyboard keyframes
+  in Cinema Studio Image Mode and to export PNG keyframes for the free animatic.
+#==============================================================================#}
+
+{# Rendered variables:
+     {{frame_name}}      name of the frame (e.g. town_establishing)
+     {{subject}}         subject of the frame
+     {{era}}             era / time period (1955 era lock)
+     {{lighting}}        lighting setup
+     {{palette}}         color palette
+     {{camera_movement}} camera movement directive
+     {{style_keywords}}  style keywords / style reference
+     {{negative_prompt}} what to avoid
+#}
+
+{# -------------------------------------------------------------------------- #
+  EXAMPLE OUTPUT (Little Boy values — SF_001 town_establishing)
+  Rendered with {{frame_name}}="town_establishing", etc.
+# -------------------------------------------------------------------------- #}
+{# A 1950s atomic-age retro sci-fi style frame of an army-built Nevada desert
+  town with a military convoy rolling down Main Street, 1955. Harsh midday
+  desert sun, big sky, hard shadows. Color palette: pastel pink, mint, mustard,
+  desert sand, army olive. Slow drone push-in from high altitude toward town
+  center, ease-in and ease-out. 1950s Kodachrome, Technicolor, mid-century
+  modern, atomic-age retro sci-fi, pastel desert palette, matte finishes,
+  Civil Defense aesthetic, 35mm film grain, Ektachrome look. Static
+  color-grading reference shot, stately unhurried pace, subtle heat haze
+  shimmer over the desert sand.
+  NEGATIVE: modern architecture, flat screens, neon signage, digital artifacts,
+  dark shadows, high-contrast noir lighting, modern neon colors, oversaturated
+  primary colors, blue-hour or night scenes. #}
+
+{#---------------------------------------------------------------------------#
+  ACTUAL TEMPLATE — render with the variables above.
+#---------------------------------------------------------------------------#}
+A {{era}} {{style_keywords}} style frame of {{subject}}. {{lighting}}. Color palette: {{palette}}. {{camera_movement}}, stately unhurried pace, ease-in and ease-out. Highly detailed, sharp focus, cinematic.
+
+--ar 16:9 --style raw --v 6
+
+Negative prompt: {{negative_prompt}}

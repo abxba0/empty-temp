@@ -1,0 +1,56 @@
+{#==============================================================================#
+  environment_establishing.j2 — reusable environment establishing prompt template
+  Adapted from the "Little Boy" ideology: Nevada 1955, army-built desert town,
+  smiling plastic families, "tomorrow is the big day." Stills-first, low-credit.
+
+  Render an environment establishing shot that locks architecture, location
+  type, era, palette, and lighting. The world reads as "too perfect" — a model
+  set dropped into the desert, with desert encroaching at the frame edges.
+#==============================================================================#}
+
+{# Rendered variables:
+     {{environment_name}} name of the environment (e.g. Desert Town)
+     {{location_type}}    type of location (e.g. army-built desert town)
+     {{architecture}}     architecture description (era-appropriate)
+     {{era}}              era / time period (1955 era lock)
+     {{lighting}}         lighting setup
+     {{palette}}          color palette
+     {{camera}}           camera directive (e.g. slow drone push-in)
+     {{focal_length}}     lens choice (e.g. 24mm)
+     {{aperture}}         f-stop (e.g. f/8)
+     {{style_reference}}  style keywords / style reference
+     {{negative_prompt}}  what to avoid
+#}
+
+{# -------------------------------------------------------------------------- #
+  EXAMPLE OUTPUT (Little Boy values — ENV_001 Desert Town)
+  Rendered with {{environment_name}}="Desert Town", etc.
+# -------------------------------------------------------------------------- #}
+{# Establishing shot of the army-built perfect desert town, Nevada, 1955.
+  A mid-century modern suburban development dropped into the Mojave: identical
+  ranch-style homes with flat roofs, wide eaves, large picture windows, pastel
+  stucco walls, carports, and manicured green lawns that look out of place in
+  the desert. Wide, empty asphalt streets laid out in a rigid grid. Pale desert
+  sand, dry scrub brush, distant mesas under a harsh midday sky.
+  Retro-futuristic atomic-age aesthetic, 1950s Americana, clean lines,
+  optimistic postwar propaganda photography. Color palette: pastel pink, mint,
+  baby blue, tan, dusty ochre. Cinematic lighting, shot on 35mm film, Kodachrome,
+  shallow depth of field, sharp focus, highly detailed.
+  Camera: slow drone push-in toward the center of the street, 24mm, f/8.
+  --ar 16:9 --style raw --v 6
+  NEGATIVE: modern buildings, skyscrapers, contemporary vehicles, cell towers,
+  power lines, people with realistic skin, rain, night, fog, snow, overcast,
+  dark moody lighting, cluttered streets, graffiti, damaged roads, broken
+  windows, overgrown vegetation, cyberpunk, dystopian, horror, low resolution,
+  blur, artifacts, extra fingers, deformed faces. #}
+
+{#---------------------------------------------------------------------------#
+  ACTUAL TEMPLATE — render with the variables above.
+#---------------------------------------------------------------------------#}
+Establishing shot of {{environment_name}}, a {{location_type}}, {{era}}, retro-futuristic atomic-age aesthetic. {{architecture}}. {{lighting}}. Color palette: {{palette}}. Cinematic lighting, shot on 35mm film, {{style_reference}}, highly detailed, sharp focus.
+
+Camera: {{camera}}, {{focal_length}}, {{aperture}}.
+
+--ar 16:9 --style raw --v 6
+
+Negative prompt: {{negative_prompt}}

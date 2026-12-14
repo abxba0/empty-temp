@@ -1,0 +1,45 @@
+metadata:
+  # Project name — e.g., Little Boy.
+  project: "{{project_name}}"
+  version: "1.0"
+  # Era / setting (Little Boy example: "Nevada, 1955 — army-built desert town, plastic families").
+  setting: "{{era}}"
+  phase: "Environment anchor still definitions — stills only, zero video credits"
+  scope: "Stills only — zero video credits spent in this phase"
+  sources:
+    - "research/film_analysis.md — Environments"
+    - "storyboard_matrix.md PART A (base elements)"
+    - "production README and mapping docs"
+  status_note: "All environment anchors are draft definitions; no images generated in this phase."
+  # Project-level visual defaults (overridable per environment via visual_signature).
+  # Little Boy examples: pastel desert / mint-peach-pale-yellow-sky-blue / harsh desert sun, big sky /
+  # mid-century modern tract housing + military utilitarian / too-perfect, desert encroaches at edges.
+  palette: "{{palette}}"
+  lighting: "{{lighting}}"
+  architecture: "{{architecture}}"
+  atmosphere: "{{atmosphere}}"
+  # Style reference locked for reuse (Little Boy example: 1950s Kodachrome/Technicolor pastel desert).
+  style_reference: "{{style_reference}}"
+
+environments:
+  # Duplicate this block per environment. Little Boy example environments:
+  #   Desert Town       — establishing shot of the army-built Nevada desert town
+  #   Model Home        — family dinner scene; plastic perfection
+  #   Main Street       — town overview; military convoys roll down the street
+  #   Army Base         — base perimeter; boundary between fake town and real desert
+  #   Observation Bunker— scientists and officers watching the atomic test
+  #   Open Desert       — open Nevada desert surrounding the army-built town
+  - id: "{{environment_id}}"
+    name: "{{name}}"
+    function_in_story: "{{function_in_story}}"
+    visual_signature: "{{visual_signature}}"
+    focal_length: "{{focal_length}}"
+    aperture: "{{aperture}}"
+    palette: "{{palette}}"
+    lighting: "{{lighting}}"
+    architecture: "{{architecture}}"
+    atmosphere: "{{atmosphere}}"
+    anachronism_check: "{{anachronism_check}}"
+    status: "{{status}}"
+    soul_id: "{{soul_id}}"
+    credit_tier: "{{credit_tier}}"

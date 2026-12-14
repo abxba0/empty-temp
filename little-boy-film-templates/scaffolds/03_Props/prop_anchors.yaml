@@ -1,0 +1,38 @@
+metadata:
+  # Project name — e.g., Little Boy.
+  project: "{{project_name}}"
+  version: "1.0"
+  # Era / setting (Little Boy example: "Nevada, 1955 — army-built desert town, plastic families").
+  setting: "{{era}}"
+  phase: "Prop anchor still definitions — stills only, zero video credits"
+  scope: "Stills only — zero video credits spent in this phase"
+  sources:
+    - "research/film_analysis.md — Props / Objects"
+    - "storyboard_matrix.md PART A (base elements)"
+    - "production README and mapping docs"
+  status_note: "All prop anchors are draft definitions; no images generated in this phase."
+  # Project-level material / mood defaults (Little Boy examples: molded waxy plastic, atomic-age graphic,
+  # olive-drab stencil, 1955 era tech; dread_signal flags dread-carrying anchors such as the countdown).
+  material: "{{material}}"
+  dread_signal: "{{dread_signal}}"
+
+props:
+  # Duplicate this block per prop. Little Boy example props:
+  #   Countdown Object   — atomic-age graphic card / bomb-style countdown ticker (dread signal)
+  #   Military Signage   — olive-drab stencil on metal/wood signage
+  #   Starburst Clock    — molded plastic/metal mid-century starburst wall clock
+  #   Plastic Accessory  — molded waxy plastic (doll, toy truck, lemonade glass, picnic basket)
+  #   Era Objects        — 1955 era tech (bakelite rotary phone, B&W TV cabinet, paper, metal, glass)
+  - id: "{{prop_id}}"
+    name: "{{name}}"
+    prop_type: "{{prop_type}}"
+    material: "{{material}}"
+    era: "{{era}}"
+    lighting: "{{lighting}}"
+    focal_length: "{{focal_length}}"
+    aperture: "{{aperture}}"
+    macro: {{macro}}
+    dread_signal: {{dread_signal}}
+    status: "{{status}}"
+    soul_id: "{{soul_id}}"
+    credit_tier: "{{credit_tier}}"

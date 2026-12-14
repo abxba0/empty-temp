@@ -1,0 +1,56 @@
+{#==============================================================================#
+  prop_closeup.j2 — reusable prop close-up prompt template
+  Adapted from the "Little Boy" ideology: Nevada 1955, army-built desert town,
+  smiling plastic families, "tomorrow is the big day." Stills-first, low-credit.
+
+  Render a hero prop close-up that locks material, era, lighting, focal length,
+  aperture, and macro detail. Props hint at "tomorrow is the big day" — countdown
+  objects, military signage, starburst clocks, plastic accessories. Objects are
+  otherwise static, frozen anticipation.
+#==============================================================================#}
+
+{# Rendered variables:
+     {{prop_name}}     name of the prop (e.g. Countdown Object)
+     {{prop_type}}     type of prop (e.g. countdown_object)
+     {{material}}      material description (period-appropriate)
+     {{era}}           era / time period (1955 era lock)
+     {{lighting}}      lighting setup
+     {{focal_length}}  lens choice (e.g. 100mm macro)
+     {{aperture}}      f-stop (e.g. f/11)
+     {{macro}}         true | false — macro close-up
+     {{style_reference}} style keywords / style reference
+     {{negative_prompt}} what to avoid
+#}
+
+{# -------------------------------------------------------------------------- #
+  EXAMPLE OUTPUT (Little Boy values — PROP_001 Countdown Object)
+  Rendered with {{prop_name}}="Countdown Object", etc.
+# -------------------------------------------------------------------------- #}
+{# A close-up product shot of the Countdown Object — objects hinting that
+  "tomorrow is the big day" at the Nevada test site: a wooden countdown calendar
+  block flipped to T-minus one, an "A-BOMB TEST TOMORROW" hand-painted sign, a
+  Geiger counter with clicking dial. Printed atomic-age graphic card /
+  bomb-style countdown ticker, 1955, desert dust, harsh Nevada sun, 1955
+  military-civilian mix, uncanny optimism underlined by dread. Retro sci-fi
+  atomic-age aesthetic, photorealistic product photography, 8k, Kodachrome
+  palette with sickly yellow-green atomic accent.
+  Camera: macro, 100mm, f/11, slow dolly-in. Motion strength: low, subtle
+  tension motion — the countdown calendar page flutters, the Geiger counter
+  needle twitches once.
+  --ar 16:9 --style raw --v 6
+  NEGATIVE: actual mushroom cloud, explosion, fire, radiation glow, nuclear
+  blast imagery, modern Geiger counters with digital displays, modern signage,
+  LED, screens, contemporary fonts, post-1955 design, clean unstenciled signs,
+  lack of dust, indoor soft lighting, overcast, rain, motion blur, low
+  resolution, grain, happy resolved ending, celebration, party atmosphere. #}
+
+{#---------------------------------------------------------------------------#
+  ACTUAL TEMPLATE — render with the variables above.
+#---------------------------------------------------------------------------#}
+A close-up product shot of {{prop_name}}, a {{prop_type}} made of {{material}}, {{era}}, atomic-age retro sci-fi aesthetic. {{lighting}}. {{style_reference}}, photorealistic product photography, highly detailed, 8k, uncanny optimism underlined by dread.
+
+Camera: {% if macro %}macro, {% endif %}{{focal_length}}, {{aperture}}, slow push-in. Motion: subtle tension motion, objects otherwise static, frozen anticipation.
+
+--ar 16:9 --style raw --v 6
+
+Negative prompt: {{negative_prompt}}

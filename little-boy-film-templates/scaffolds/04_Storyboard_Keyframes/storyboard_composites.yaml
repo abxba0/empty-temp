@@ -1,0 +1,112 @@
+# =============================================================================
+# Storyboard Composites Template — parameterized for any AI video project
+# Adapted from the "Little Boy" ideology: composites are stills built from
+# locked Part A elements (characters, environments, props) in image mode —
+# ZERO video credits. Little Boy uses 8 storyboard keyframes.
+#
+# Usage: copy this file, replace every {{variable_name}}, then composite one
+# keyframe per storyboard shot. Concrete Little Boy examples appear as "#"
+# comments. Zero video credits discipline is documented throughout.
+# =============================================================================
+
+project: "{{project_name}}"
+# phase — production phase number
+phase: {{phase}}
+# folder — destination folder for keyframe exports
+folder: "{{folder}}"
+# source — source storyboard document this composites from
+source: "{{source}}"
+# workflow — stills-only composite workflow
+workflow: "{{workflow}}"
+# Little Boy example: "BLUEPRINT Phase 3 Cinema Studio Image Mode — stills only, zero video credits"
+
+composite_workflow:
+  # Step 1 — generate anchor stills on neutral backgrounds
+  step_1: "{{step_1}}"
+  # Little Boy example: "Generate anchor stills on neutral backgrounds (Part A elements CHAR_001-006, ENV_001-005, PROP_001-004)"
+  # Step 2 — save each anchor still as a Soul ID / Element
+  step_2: "{{step_2}}"
+  # Little Boy example: "Save each anchor still as a Soul ID / Element in Higgsfield Cinema Studio"
+  # Step 3 — composite locked Part A elements into storyboard scenes
+  step_3: "{{step_3}}"
+  # Little Boy example: "Composite locked Part A elements into storyboard scenes in Image Mode (frames 1-8)"
+  # Step 4 — set focal length, aperture, blocking per frame
+  step_4: "{{step_4}}"
+  # Step 5 — lock style reference + palette across all frames
+  step_5: "{{step_5}}"
+  # Step 6 — export keyframes as PNG for the animatic
+  step_6: "{{step_6}}"
+  # Little Boy example: "Export keyframes as PNG for the animatic"
+
+style_lock:
+  # {{style_reference}} — emulation target for all keyframes
+  style_reference: "{{style_reference}}"
+  # Little Boy example: "1950s Kodachrome/Technicolor emulation — saturated faded pastels, warm highlight roll-off, deep crunching shadows, 35mm grain, slight chromatic aberration, halation"
+  # {{color_palette}} — color palette applied to every frame
+  color_palette: "{{color_palette}}"
+  # {{era_lock}} — technology / era constraint
+  era_lock: "{{era_lock}}"
+  # {{focal_length_grammar}} — focal-length rules per shot type
+  focal_length_grammar: "{{focal_length_grammar}}"
+  # {{consistency_rule}} — framing / consistency rule
+  consistency_rule: "{{consistency_rule}}"
+
+keyframes:
+  # Per-keyframe entry. Repeat once per storyboard keyframe (Little Boy uses 8).
+  # {{keyframe_id}} — unique keyframe identifier
+  - keyframe_id: "{{keyframe_id}}"
+    # {{shot_id}} — source shot this keyframe represents
+    shot_id: "{{shot_id}}"
+    # {{scene}} — scene name / description
+    scene: "{{scene}}"
+    # {{shot_type}} — shot size / type
+    shot_type: "{{shot_type}}"
+    # {{description}} — one-line visual description of the composite
+    description: "{{description}}"
+    # {{blocking}} — character / element placement within the frame
+    blocking: "{{blocking}}"
+    # {{composited_elements}} — list of Part A element ids composited in
+    composited_elements:
+      - "{{element_1}}"
+      - "{{element_n}}"
+      # Little Boy examples: "ENV_001", "CHAR_001", "PROP_002"
+    # {{lighting}} — lighting for the keyframe
+    lighting: "{{lighting}}"
+    # {{mood}} — emotional mood of the keyframe
+    mood: "{{mood}}"
+    # {{composition_notes}} — composition / framing notes + style frame ref
+    composition_notes: "{{composition_notes}}"
+    # {{focal_length}} — lens focal length
+    focal_length: "{{focal_length}}"
+    # {{aperture}} — f-stop
+    aperture: "{{aperture}}"
+    # {{style_frame_ref}} — source style frame id
+    style_frame_ref: "{{style_frame_ref}}"
+    # {{reference_image_ids}} — registered element ids or null until approved
+    reference_image_ids: {{reference_image_ids}}
+    # {{status}} — compositing status
+    status: "{{status}}"
+    # {{export_format}} — export format for the keyframe
+    export_format: "{{export_format}}"
+    # Little Boy example: "PNG keyframe"
+    # {{zero_video_credits}} — must be true; keyframes are stills, never video
+    zero_video_credits: {{zero_video_credits}}
+
+keyframe_count: {{keyframe_count}}
+# Little Boy example: 8
+
+export_naming_convention: "{{export_naming_convention}}"
+# Little Boy example: "LB_F01_<scene>_<shot type>_<focal>mm.png (e.g. LB_F01_OpeningTown_WS_24mm.png)"
+
+# =============================================================================
+# Zero Video Credits Discipline (documented)
+# =============================================================================
+# - All keyframes are still composites — NO video credits are spent here.
+# - Build the animatic from these PNG keyframes in a free NLE (CapCut /
+#   DaVinci Resolve) using Ken Burns motion to simulate camera moves.
+# - reference_image_ids remain null until the corresponding anchor still is
+#   QC-approved, upscaled to 2K, and registered as a Soul ID / Element.
+# - Only after the animatic approval gate opens (see credit_gate_reminder.md)
+#   may these stills be used as inputs to image-to-video (I2V) generation.
+# - Iterate on the still, never generate video to fix a framing or look problem.
+# =============================================================================

@@ -1,0 +1,113 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Little Boy Film Template Variables",
+  "description": "JSON Schema validating user-provided variables for the Little Boy AI video project templates. Adapted from the Little Boy ideology: Nevada 1955, army-built desert town, smiling plastic families, 'tomorrow is the big day.' Stills-first, low-credit.",
+  "type": "object",
+  "required": [
+    "project_name", "setting", "era", "aesthetic", "palette", "lighting",
+    "style_reference", "target_runtime_s", "clip_duration_s", "aspect_ratio",
+    "fps", "resolution", "credit_tier", "motion_strength_range"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "project_name": {
+      "type": "string",
+      "description": "Name of the AI video project.",
+      "example": "little-boy"
+    },
+    "setting": {
+      "type": "string",
+      "description": "Place and time period of the story.",
+      "example": "Nevada, 1955 — army-built desert town, plastic families"
+    },
+    "era": {
+      "type": "string",
+      "description": "Era lock; 1955 technology only (no flat screens, no modern clothing).",
+      "example": "1955"
+    },
+    "aesthetic": {
+      "type": "string",
+      "description": "Overall visual style / aesthetic description.",
+      "example": "1950s Kodachrome/Technicolor, atomic-age retro sci-fi, pastel desert palette, waxy plastic skin"
+    },
+    "palette": {
+      "type": "array",
+      "description": "Color palette used across the film (pastel desert palette).",
+      "items": {
+        "type": "string"
+      },
+      "minItems": 1,
+      "example": ["pastel pink", "mint", "mustard", "desert sand", "army olive"]
+    },
+    "lighting": {
+      "type": "string",
+      "description": "Key lighting scheme; constant within a scene.",
+      "example": "Harsh midday sun + golden hour 'tomorrow' beat; atomic flash as key light for climax"
+    },
+    "style_reference": {
+      "type": "string",
+      "description": "Style reference / style keywords applied to every template.",
+      "example": "1950s Kodachrome, Technicolor, mid-century modern, atomic-age retro sci-fi, pastel desert palette, matte finishes, Civil Defense aesthetic, 35mm film grain, Ektachrome look"
+    },
+    "target_runtime_s": {
+      "type": "integer",
+      "description": "Target total runtime of the finished film in seconds.",
+      "minimum": 1,
+      "example": 40
+    },
+    "clip_duration_s": {
+      "type": "integer",
+      "description": "Per-clip duration in seconds (Little Boy uses 4-6s clips).",
+      "minimum": 1,
+      "example": 5
+    },
+    "aspect_ratio": {
+      "type": "string",
+      "description": "Output aspect ratio (e.g. 16:9 cinematic, 3:4 portrait).",
+      "example": "16:9"
+    },
+    "fps": {
+      "type": "integer",
+      "description": "Frames per second.",
+      "minimum": 1,
+      "example": 24
+    },
+    "resolution": {
+      "type": "string",
+      "description": "Output resolution (1K draft / 2K hero).",
+      "example": "2K hero"
+    },
+    "credit_tier": {
+      "type": "string",
+      "description": "Credit tier for the asset: Low, Med, or High.",
+      "enum": ["Low", "Med", "High"],
+      "example": "Low"
+    },
+    "motion_strength_range": {
+      "type": "object",
+      "description": "Allowed motion strength range (min/max) for I2V shots.",
+      "required": ["min", "max"],
+      "additionalProperties": false,
+      "properties": {
+        "min": {
+          "type": "number",
+          "description": "Minimum motion strength (0.0-1.0).",
+          "minimum": 0,
+          "maximum": 1,
+          "example": 0.2
+        },
+        "max": {
+          "type": "number",
+          "description": "Maximum motion strength (0.0-1.0).",
+          "minimum": 0,
+          "maximum": 1,
+          "example": 0.6
+        }
+      },
+      "example": {
+        "min": 0.2,
+        "max": 0.6
+      }
+    }
+  }
+}

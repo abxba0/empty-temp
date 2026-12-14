@@ -1,0 +1,99 @@
+# =============================================================================
+# Motion Directives Template — parameterized for any AI video project
+# Adapted from the "Little Boy" ideology: stills-first; zero video credits
+# until all stills pass QC and the free animatic is approved; I2V from locked
+# PNG keyframes in {{storyboard_folder}}. Motion is applied per shot at
+# generation time, one clip at a time.
+#
+# Usage: copy this file, replace every {{variable_name}}, then fill in one
+# motion directive per shot. Concrete Little Boy examples appear as "#"
+# comments. Category motion notes: plastic/low, military/restrained,
+# environmental/higher, countdown/post.
+# =============================================================================
+
+project: "{{project_name}}"
+# phase — production phase number
+phase: {{phase}}
+# folder — destination folder for motion notes
+folder: "{{folder}}"
+# source — source of motion category notes
+source: "{{source}}"
+# constraint — credit discipline rule
+constraint: "{{constraint}}"
+# Little Boy example: "Stills-first; zero video credits until all stills pass QC and the free animatic is approved; I2V from locked PNG keyframes in 04_Storyboard_Keyframes/"
+
+clip_rules:
+  # {{clip_duration_s}} — duration per clip in seconds
+  duration_s: "{{clip_duration_s}}"
+  # Little Boy example: "4-6 seconds per clip"
+  # {{fps}} — output frame rate
+  fps: {{fps}}
+  # Little Boy example: 24
+  # {{aspect_ratio}} — output aspect ratio
+  aspect_ratio: "{{aspect_ratio}}"
+  # Little Boy example: "16:9"
+  # {{credit_rule}} — video generation credit rule
+  credit_rule: "{{credit_rule}}"
+  # Little Boy example: "Video is generated LAST, one clip at a time, only after the animatic gate opens. Expect ~10:1 reject:keep ratio for hero shots."
+
+motion_categories:
+  # {{plastic_category}} — plastic-family / mannequin subjects: low motion
+  {{plastic_category}}: "{{plastic_category_note}}"
+  # Little Boy example: plastic_family: "Low motion strength. Subtle blinking, head tilts, fabric flutter. Never full-body locomotion (breaks the plastic illusion)."
+  # {{military_category}} — military / real-human subjects: restrained motion
+  {{military_category}}: "{{military_category_note}}"
+  # Little Boy example: military: "Normal human motion, but restrained. Slow pushes for dread."
+  # {{environmental_category}} — environmental / atmospheric elements: higher motion
+  {{environmental_category}}: "{{environmental_category_note}}"
+  # Little Boy example: environmental: "Higher motion for dust, flags, smoke, atomic flash."
+  # {{countdown_category}} — countdown / title / graphic motion: done in post
+  {{countdown_category}}: "{{countdown_category_note}}"
+  # Little Boy example: countdown_title: "Graphic motion, typographic animation (done in post rather than generated)."
+
+negative_prompt_default: "{{negative_prompt_default}}"
+# Little Boy example: "morphing, warping, shifting geometry, melting faces, changing proportions, extra limbs, flickering textures, expression changes, anatomy errors"
+
+motion_directives:
+  # Per-shot motion directive. Repeat once per shot.
+  - # {{shot_id}} — unique shot identifier
+    shot_id: "{{shot_id}}"
+    # {{scene}} — scene name
+    scene: "{{scene}}"
+    # {{shot_type}} — shot size / type
+    shot_type: "{{shot_type}}"
+    # {{category}} — motion category (plastic/military/environmental/countdown)
+    category: "{{category}}"
+    # {{motion_directive}} — full motion directive for the shot
+    motion_directive: "{{motion_directive}}"
+    # {{motion_strength}} — motion strength 0.0 (still) to 1.0 (high motion)
+    motion_strength: {{motion_strength}}
+    # {{camera_move}} — camera move type (static, dolly, pan, zoom, handheld)
+    camera_move: "{{camera_move}}"
+    # {{subject_motion}} — subject motion elements
+    subject_motion: "{{subject_motion}}"
+    # Little Boy examples: "dust_particles, flag_flutter, convoy_roll"; "blinking, hair_flutter, fabric_flutter"; "light_pulse, slow_build, flash"
+    # {{duration_s}} — clip duration in seconds
+    duration_s: {{duration_s}}
+    # {{motion_brush_regions}} — motion-brush regions and their motion
+    motion_brush_regions:
+      - "{{region_1}}: {{region_motion_1}}"
+      - "{{region_n}}: {{region_motion_n}}"
+      # Little Boy examples: "sky: static", "town: static", "convoy: forward_drift", "face: static", "hair: upward_drift"
+    # {{negative_prompt}} — shot-specific negative prompt
+    negative_prompt: "{{negative_prompt}}"
+    # {{reference_image_id}} — source still id or null until approved/registered
+    reference_image_id: {{reference_image_id}}
+    # {{expected_takes}} — expected reject:keep ratio
+    expected_takes: "{{expected_takes}}"
+    # Little Boy example: "10:1 reject:keep (hero establishing shot)"
+    # {{post_note}} — optional note for post-handled motion (countdown/graphics)
+    post_note: "{{post_note}}"
+    # Little Boy example: "Graphic motion and typographic animation handled in post; generation only needs the static countdown object plate."
+    # {{status}} — directive status
+    status: "{{status}}"
+
+motion_directive_count: {{motion_directive_count}}
+# Little Boy example: 12
+
+soul_id_note: "{{soul_id_note}}"
+# Little Boy example: "reference_image_id is null for all shots until the corresponding storyboard keyframe PNG is approved, upscaled to 2K, and registered as a Soul ID / Element in Higgsfield Cinema Studio."

@@ -1,0 +1,13 @@
+{{shot_id}},{{scene}},{{shot_type}},{{status}},{{animatic_duration_s}},{{clip_path}},{{take_number}},{{video_credits_spent}},{{qc_passed}},{{approved_for_video}},{{final_master_path}}
+SH_001,Opening Establishing,WS,storyboarded,6,,0,0,false,false,
+SH_002,Porch,MS,storyboarded,5,,0,0,false,false,
+SH_003,Dinner Table,MS,storyboarded,5,,0,0,false,false,
+SH_004,Officer Close-up,ECU,storyboarded,4,,0,0,false,false,
+SH_005,Checkpoint / Main Street,WS,storyboarded,5,,0,0,false,false,
+SH_006,Observation Bunker,MS,storyboarded,5,,0,0,false,false,
+SH_007,TV Test Pattern,ECU,storyboarded,3,,0,0,false,false,
+SH_008,Lemonade Close-up,ECU,storyboarded,4,,0,0,false,false,
+SH_009,Horizon Atomic Flash,WS,storyboarded,3,,0,0,false,false,
+SH_010,Countdown Graphic,ECU,storyboarded,4,,0,0,false,false,
+SH_011,Family Reaction,MS,storyboarded,4,,0,0,false,false,
+SH_012,End Fade to White,WS,storyboarded,3,,0,0,false,false,

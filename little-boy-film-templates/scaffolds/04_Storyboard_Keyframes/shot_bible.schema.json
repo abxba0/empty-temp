@@ -1,0 +1,107 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Shot Bible Template Schema",
+  "description": "JSON Schema validating the shot_bible.yaml template structure for any AI video project. Adapted from the Little Boy shot bible. All {{placeholder}} values resolve to the typed values declared here after template substitution.",
+  "type": "object",
+  "required": ["metadata", "style_reference", "shots", "consistency_rules"],
+  "additionalProperties": false,
+  "properties": {
+    "metadata": {
+      "type": "object",
+      "required": ["project", "version", "setting", "hook", "aesthetic", "target_runtime_s", "clip_duration_s"],
+      "additionalProperties": true,
+      "properties": {
+        "project": { "type": "string", "minLength": 1, "description": "{{project_name}} — project slug" },
+        "version": { "type": "string", "minLength": 1, "description": "pipeline iteration, e.g. \"1.0\"" },
+        "setting": { "type": "string", "minLength": 1, "description": "{{setting}} — time, place, world premise" },
+        "hook": { "type": "string", "minLength": 1, "description": "{{hook}} — one-sentence emotional premise" },
+        "aesthetic": { "type": "string", "minLength": 1, "description": "{{aesthetic}} — film stock, era, texture, material logic" },
+        "target_runtime_s": { "type": "integer", "minimum": 1, "description": "{{target_runtime_s}} — total target runtime in seconds" },
+        "clip_duration_s": { "type": "integer", "minimum": 1, "maximum": 10, "description": "{{clip_duration_s}} — default per-clip duration in seconds" },
+        "note": { "type": "string", "description": "{{duration_note}} — duration-planning note" }
+      }
+    },
+    "style_reference": {
+      "type": "object",
+      "required": ["keywords", "palette", "lighting", "era_lock"],
+      "additionalProperties": false,
+      "properties": {
+        "keywords": {
+          "type": "array",
+          "items": { "type": "string", "minLength": 1 },
+          "minItems": 1,
+          "description": "{{style_keywords}} — generation / style-frame keywords"
+        },
+        "palette": {
+          "type": "array",
+          "items": { "type": "string", "minLength": 1 },
+          "minItems": 1,
+          "description": "{{palette}} — color palette swatches"
+        },
+        "lighting": { "type": "string", "minLength": 1, "description": "{{lighting}} — key lighting description" },
+        "era_lock": { "type": "string", "minLength": 1, "description": "{{era_lock}} — technology / era constraint" }
+      }
+    },
+    "shots": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": [
+          "shot_id", "scene", "shot_type", "description", "camera", "focal_length",
+          "aperture", "lighting", "characters", "environment", "props",
+          "motion_strength", "duration_s", "style_frame_ref", "reference_image",
+          "prompt", "negative_prompt", "seed", "status", "qc_passed"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "shot_id": { "type": ["integer", "string"], "description": "{{shot_id}} — unique shot identifier" },
+          "scene": { "type": "integer", "minimum": 1, "description": "{{scene}} — scene number" },
+          "shot_type": { "type": "string", "minLength": 1, "description": "{{shot_type}} — shot size/type" },
+          "description": { "type": "string", "minLength": 1, "description": "{{description}} — visual description" },
+          "camera": { "type": "string", "minLength": 1, "description": "{{camera}} — camera setup and move" },
+          "focal_length": { "type": ["string", "null"], "description": "{{focal_length}} — lens focal length" },
+          "aperture": { "type": ["string", "null"], "description": "{{aperture}} — f-stop" },
+          "lighting": { "type": "string", "minLength": 1, "description": "{{lighting}} — shot lighting" },
+          "characters": {
+            "type": "array",
+            "items": { "type": "string" },
+            "description": "{{characters}} — list of characters"
+          },
+          "environment": { "type": ["string", "null"], "description": "{{environment}} — environment anchor id/name" },
+          "props": {
+            "type": "array",
+            "items": { "type": "string" },
+            "description": "{{props}} — list of props"
+          },
+          "motion_strength": { "type": "number", "minimum": 0, "maximum": 1, "description": "{{motion_strength}} — 0.0 still to 1.0 high motion" },
+          "duration_s": { "type": "integer", "minimum": 1, "description": "{{duration_s}} — clip duration in seconds" },
+          "style_frame_ref": { "type": "string", "minLength": 1, "description": "{{style_frame_ref}} — reference style frame id" },
+          "reference_image": { "type": ["string", "null"], "description": "{{reference_image}} — source still id or null" },
+          "prompt": { "type": "string", "minLength": 1, "description": "{{prompt}} — full I2V / image generation prompt" },
+          "negative_prompt": { "type": "string", "minLength": 1, "description": "{{negative_prompt}} — negative generation prompt" },
+          "seed": { "type": ["integer", "null"], "description": "{{seed}} — generation seed" },
+          "status": {
+            "type": "string",
+            "minLength": 1,
+            "description": "{{status}} — production status (e.g. storyboarded, animatic_approved, video_generated, edited, final)"
+          },
+          "qc_passed": { "type": "boolean", "description": "{{qc_passed}} — whether the shot's still passed QC" }
+        }
+      }
+    },
+    "consistency_rules": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["element", "rule"],
+        "additionalProperties": false,
+        "properties": {
+          "element": { "type": "string", "minLength": 1, "description": "visual element name" },
+          "rule": { "type": "string", "minLength": 1, "description": "consistency rule for the element" }
+        }
+      }
+    }
+  }
+}

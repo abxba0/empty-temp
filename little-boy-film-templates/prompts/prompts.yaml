@@ -1,0 +1,326 @@
+#==============================================================================#
+#   prompts.yaml — template registry for the Little Boy film templates
+#   Adapted from the "Little Boy" ideology: Nevada 1955, army-built desert town,
+#   smiling plastic families, "tomorrow is the big day." Stills-first, low-credit.
+
+#   Maps each Jinja2 template under prompts/ to default variable values, keyed by
+#   asset ID (CHAR_XXX, ENV_XXX, PROP_XXX, SF_XXX, SHOT_XXX). Includes a shared
+#   {{constants}} block (style_reference_base, negative_prompt bases) that
+#   templates and asset entries can reference.
+
+#   Conventions:
+#     - Skin material: waxy_plastic (plastic family) | normal_human (military /
+#       scientists). Never mixed within a single character.
+#     - Smile logic: permanent too-wide painted smile (plastic family only),
+#       never reaches the eyes. Military characters never smile.
+#     - Era lock: 1955 technology only — no flat screens, no modern clothing.
+#     - Palette: pastel desert (pink/mint/mustard/sand) + army olive for military.
+#     - Lighting: harsh midday sun + golden-hour "tomorrow" beat; atomic flash as
+#       key light for the climax. Constant within a scene.
+#     - Credit tier: Low / Med / High.
+#==============================================================================#
+
+constants:
+  style_reference_base: "1950s Kodachrome, Technicolor, mid-century modern, atomic-age retro sci-fi, pastel desert palette, matte finishes, Civil Defense aesthetic, 35mm film grain, Ektachrome look"
+  negative_prompt_base: "morphing, extra limbs, modern clothing, anachronisms, digital artifacts, flat screens, neon signage, modern vehicles, low resolution, blurry"
+  negative_prompt_plastic_skin: "natural skin, wrinkles, pores, sweating, realistic skin texture, realistic eyes with irises and pupils"
+  negative_prompt_era: "flat screens, modern computers, digital displays, smartphones, contemporary clothing, post-1955 design, cyberpunk, dystopian decay"
+  negative_prompt_smile: "sad or frowning expressions, open mouths showing teeth, smiles reaching the eyes, asynchronous blinking"
+  era: "1955"
+  palette:
+    - "pastel pink"
+    - "mint"
+    - "mustard"
+    - "desert sand"
+    - "army olive"
+  lighting_base: "harsh midday desert sun, big sky, hard shadows, warm golden-hour glow"
+  camera_base: "35mm film"
+
+templates:
+  character_portrait:
+    file: "character_portrait.j2"
+    asset_id_prefix: "CHAR"
+    description: "Hero character portrait still; locks skin material, smile logic, wardrobe, focal length, aperture."
+    defaults:
+      role: "Protagonist"
+      skin_material: "waxy_plastic"
+      expression: "permanent_smile"
+      focal_length: "85mm close-ups"
+      aperture: "f/2.8"
+      lighting: "harsh midday desert sun, warm golden-hour glow"
+      palette: "pastel pink, mint, mustard, desert sand"
+      style_reference: "{{constants.style_reference_base}}"
+      negative_prompt: "{{constants.negative_prompt_base}}, {{constants.negative_prompt_plastic_skin}}, {{constants.negative_prompt_era}}, {{constants.negative_prompt_smile}}"
+
+  environment_establishing:
+    file: "environment_establishing.j2"
+    asset_id_prefix: "ENV"
+    description: "Environment establishing still; locks architecture, location type, era, palette, lighting."
+    defaults:
+      location_type: "army-built desert town"
+      architecture: "identical mid-century modern tract homes, flat roofs, white picket fences, Quonset huts, guard tower"
+      era: "{{constants.era}}"
+      lighting: "{{constants.lighting_base}}"
+      palette: "pastel pink, mint, mustard, desert sand, army olive"
+      camera: "slow drone push-in or static wide"
+      focal_length: "24mm"
+      aperture: "f/8"
+      style_reference: "{{constants.style_reference_base}}"
+      negative_prompt: "{{constants.negative_prompt_base}}, {{constants.negative_prompt_era}}, ruined buildings, decay, destruction, modern architecture, glass skyscrapers"
+
+  prop_closeup:
+    file: "prop_closeup.j2"
+    asset_id_prefix: "PROP"
+    description: "Hero prop close-up still; locks material, era, lighting, macro detail."
+    defaults:
+      prop_type: "atomic_decor"
+      era: "{{constants.era}}"
+      lighting: "harsh midday sun macro highlight"
+      focal_length: "100mm"
+      aperture: "f/11"
+      macro: true
+      style_reference: "{{constants.style_reference_base}}"
+      negative_prompt: "{{constants.negative_prompt_base}}, {{constants.negative_prompt_era}}, condensation, wet glass, natural skin, modern straws, plastic-wrap reflections, motion blur, digital displays"
+
+  style_frame:
+    file: "style_frame.j2"
+    asset_id_prefix: "SF"
+    description: "Style frame / keyframe reference; locks palette, lighting, camera movement, style keywords."
+    defaults:
+      era: "{{constants.era}}"
+      lighting: "{{constants.lighting_base}}"
+      palette: "pastel pink, mint, mustard, desert sand, army olive"
+      camera_movement: "slow dolly-in, ease-in/ease-out"
+      style_keywords: "{{constants.style_reference_base}}"
+      negative_prompt: "{{constants.negative_prompt_base}}, {{constants.negative_prompt_era}}, dark shadows, high-contrast noir lighting, modern neon colors, oversaturated primary colors"
+
+  i2v_shot:
+    file: "i2v_shot.j2"
+    asset_id_prefix: "SHOT"
+    description: "Image-to-video shot; locks camera move, motion strength, duration, reference image."
+    defaults:
+      camera_move: "slow push-in, locked tripod base"
+      motion_strength: 0.4
+      duration_s: 5
+      reference_image: "anchor still (Soul ID)"
+      style_reference: "{{constants.style_reference_base}}"
+      negative_prompt: "{{constants.negative_prompt_base}}, {{constants.negative_prompt_era}}, handheld shake, fast cuts, rain, night scene"
+
+assets:
+  #---------------------------------------------------------------------------#
+  # CHAR — characters (character_portrait.j2)
+  #---------------------------------------------------------------------------#
+  CHAR_001:
+    template: "character_portrait"
+    credit_tier: "Low"
+    status: "draft"
+    character_name: "The Little Boy"
+    role: "Protagonist; title character; emotional center of the film"
+    wardrobe: "short-sleeve button-up shirt with a geometric rocket-and-atom print in orange, teal, and mustard yellow, rolled-up denim jeans, white socks, red-and-white sneakers"
+    skin_material: "waxy_plastic"
+    expression: "permanent_smile"
+    focal_length: "85mm close-ups; 35-50mm mediums"
+    aperture: "f/2.8"
+    lighting: "harsh midday desert sun, long shadows, warm golden-hour glow"
+    palette: "pastel pink, mint, mustard"
+    style_reference: "{{constants.style_reference_base}}"
+    negative_prompt: "{{constants.negative_prompt_base}}, {{constants.negative_prompt_plastic_skin}}, {{constants.negative_prompt_era}}, {{constants.negative_prompt_smile}}, weapons, rain, snow, nighttime, neon signs"
+
+  CHAR_002:
+    template: "character_portrait"
+    credit_tier: "Low"
+    status: "draft"
+    character_name: "Patriarch (Father)"
+    role: "Plastic family head; cheerful authority"
+    wardrobe: "mid-century suit, narrow tie, gray fedora, khaki trousers, black dress shoes"
+    skin_material: "waxy_plastic"
+    expression: "permanent_smile"
+    focal_length: "35-50mm mediums; 85mm close-ups"
+    aperture: "f/2.8"
+    lighting: "harsh midday desert sun, warm highlight roll-off on waxy skin"
+    palette: "pastel suit attire"
+    style_reference: "{{constants.style_reference_base}}"
+    negative_prompt: "{{constants.negative_prompt_base}}, {{constants.negative_prompt_plastic_skin}}, {{constants.negative_prompt_era}}, {{constants.negative_prompt_smile}}"
+
+  CHAR_005:
+    template: "character_portrait"
+    credit_tier: "Low"
+    status: "draft"
+    character_name: "Army Officer"
+    role: "Military liaison; 'real' human contrast; injects dread"
+    wardrobe: "olive-drab uniform, peaked cap, sunglasses, crisp creases"
+    skin_material: "normal_human"
+    expression: "grave"
+    focal_length: "85mm close-ups; 35-50mm mediums"
+    aperture: "f/2.8"
+    lighting: "harsh midday sun, hard shadows, olive-drab rim light"
+    palette: "army olive"
+    style_reference: "{{constants.style_reference_base}}"
+    negative_prompt: "{{constants.negative_prompt_base}}, {{constants.negative_prompt_era}}, waxy skin, plastic skin, smiling, pastel uniform, modern eyewear"
+
+  #---------------------------------------------------------------------------#
+  # ENV — environments (environment_establishing.j2)
+  #---------------------------------------------------------------------------#
+  ENV_001:
+    template: "environment_establishing"
+    credit_tier: "Med"
+    status: "draft"
+    environment_name: "Desert Town"
+    location_type: "army-built Nevada desert town"
+    architecture: "identical pastel ranch homes with flat roofs, wide eaves, large picture windows, white picket fences, Quonset huts, guard tower at the perimeter"
+    era: "{{constants.era}}"
+    lighting: "harsh midday desert sun, big sky, hard shadows"
+    palette: "pastel pink, mint, mustard, desert sand"
+    camera: "slow drone push-in or static wide"
+    focal_length: "24mm"
+    aperture: "f/8"
+    style_reference: "{{constants.style_reference_base}}"
+    negative_prompt: "{{constants.negative_prompt_base}}, {{constants.negative_prompt_era}}, ruined buildings, decay, destruction, modern architecture, glass skyscrapers, contemporary cars, cell towers"
+
+  ENV_002:
+    template: "environment_establishing"
+    credit_tier: "Low"
+    status: "draft"
+    environment_name: "Model Home Interior"
+    location_type: "1955 model home living room / kitchen"
+    architecture: "mid-century modern tract home interior — Formica table, rotary phone, black-and-white TV with test pattern in the background"
+    era: "{{constants.era}}"
+    lighting: "warm interior pastel glow — practical test-pattern TV glow plus warm overhead interior light, no fill"
+    palette: "pastel pink, mint, mustard; Formica table surface; pastel furniture"
+    camera: "static tripod, slight dolly-in"
+    focal_length: "35mm"
+    aperture: "f/5.6"
+    style_reference: "{{constants.style_reference_base}}"
+    negative_prompt: "{{constants.negative_prompt_base}}, {{constants.negative_prompt_era}}, flat screens, modern appliances, condensation, crumbs, messy table"
+
+  ENV_004:
+    template: "environment_establishing"
+    credit_tier: "Med"
+    status: "draft"
+    environment_name: "Army Base Perimeter"
+    location_type: "military base checkpoint perimeter"
+    architecture: "guard tower, barbed wire, 'RESTRICTED AREA' sign, olive-drab military structures, fence line"
+    era: "{{constants.era}}"
+    lighting: "harsh midday sun, dust particles in light"
+    palette: "desert sand, army olive"
+    camera: "static, dust particles in light"
+    focal_length: "35mm"
+    aperture: "f/8"
+    style_reference: "{{constants.style_reference_base}}"
+    negative_prompt: "{{constants.negative_prompt_base}}, {{constants.negative_prompt_era}}, plastic skin, smiling guards, modern weapons, flat screens, digital watches"
+
+  #---------------------------------------------------------------------------#
+  # PROP — props (prop_closeup.j2)
+  #---------------------------------------------------------------------------#
+  PROP_001:
+    template: "prop_closeup"
+    credit_tier: "Low"
+    status: "draft"
+    prop_name: "Countdown Object"
+    prop_type: "countdown_object"
+    material: "printed atomic-age graphic card / bomb-style countdown ticker"
+    era: "{{constants.era}}"
+    lighting: "neutral studio pastel"
+    focal_length: "100mm"
+    aperture: "f/11"
+    macro: true
+    style_reference: "{{constants.style_reference_base}}"
+    negative_prompt: "{{constants.negative_prompt_base}}, {{constants.negative_prompt_era}}, condensation, wet glass, natural skin, modern straws, plastic-wrap reflections, motion blur, digital displays"
+
+  PROP_002:
+    template: "prop_closeup"
+    credit_tier: "Low"
+    status: "draft"
+    prop_name: "Military Signage"
+    prop_type: "military_signage"
+    material: "olive-drab stencil on metal/wood signage"
+    era: "{{constants.era}}"
+    lighting: "harsh midday sun / dusk; army olive rim light"
+    focal_length: "35mm"
+    aperture: "f/5.6"
+    macro: false
+    style_reference: "{{constants.style_reference_base}}"
+    negative_prompt: "{{constants.negative_prompt_base}}, {{constants.negative_prompt_era}}, modern signage, LED, screens, contemporary fonts, clean unstenciled signs, lack of dust"
+
+  PROP_003:
+    template: "prop_closeup"
+    credit_tier: "Low"
+    status: "draft"
+    prop_name: "Starburst Clock"
+    prop_type: "atomic_decor"
+    material: "molded plastic/metal mid-century starburst wall clock"
+    era: "{{constants.era}}"
+    lighting: "warm interior practical pastel light"
+    focal_length: "50mm"
+    aperture: "f/5.6"
+    macro: false
+    style_reference: "{{constants.style_reference_base}}"
+    negative_prompt: "{{constants.negative_prompt_base}}, {{constants.negative_prompt_era}}, digital clock, LED display, modern electronics, neon"
+
+  #---------------------------------------------------------------------------#
+  # SF — style frames (style_frame.j2)
+  #---------------------------------------------------------------------------#
+  SF_001:
+    template: "style_frame"
+    credit_tier: "Low"
+    status: "draft"
+    frame_name: "town_establishing"
+    subject: "army-built Nevada desert town with a military convoy rolling down Main Street"
+    era: "{{constants.era}}"
+    lighting: "harsh midday desert sun, big sky, hard shadows"
+    palette: "pastel pink, mint, mustard, desert sand, army olive"
+    camera_movement: "slow drone push-in from high altitude toward town center"
+    style_keywords: "{{constants.style_reference_base}}"
+    negative_prompt: "{{constants.negative_prompt_base}}, {{constants.negative_prompt_era}}, modern architecture, flat screens, neon signage, digital artifacts, oversaturated colors"
+
+  SF_002:
+    template: "style_frame"
+    credit_tier: "Low"
+    status: "draft"
+    frame_name: "family_portrait"
+    subject: "plastic family on a front porch, frozen too-wide smiles, waving"
+    era: "{{constants.era}}"
+    lighting: "harsh midday sun, warm highlight roll-off on waxy skin"
+    palette: "pastel pink, mint, mustard"
+    camera_movement: "slow lateral tracking shot (truck left to right), locked tripod height"
+    style_keywords: "{{constants.style_reference_base}}, uncanny stillness, plastic mannequin"
+    negative_prompt: "{{constants.negative_prompt_base}}, {{constants.negative_prompt_plastic_skin}}, {{constants.negative_prompt_smile}}, natural skin, wrinkles, pores, asymmetrical smiles, full-body locomotion"
+
+  #---------------------------------------------------------------------------#
+  # SHOT — i2v shots (i2v_shot.j2)
+  #---------------------------------------------------------------------------#
+  SHOT_001:
+    template: "i2v_shot"
+    credit_tier: "Med"
+    status: "storyboarded"
+    shot_description: "wide of the army-built Nevada desert town, an olive-drab military convoy rolling down Main Street, desert encroaching at frame edges"
+    camera_move: "slow drone push-in from high altitude, starting wide over the desert and moving toward the town center"
+    motion_strength: 0.4
+    duration_s: 6
+    reference_image: "ENV_001 Desert Town anchor still (Soul ID)"
+    style_reference: "{{constants.style_reference_base}}"
+    negative_prompt: "{{constants.negative_prompt_base}}, {{constants.negative_prompt_era}}, modern buildings, skyscrapers, contemporary vehicles, realistic pedestrians with natural movement, handheld camera shake, fast cuts, rain, storms, night scene, dystopian decay"
+
+  SHOT_002:
+    template: "i2v_shot"
+    credit_tier: "Low"
+    status: "storyboarded"
+    shot_description: "plastic family on the front porch waving with frozen too-wide smiles, subtle mannequin motion"
+    camera_move: "slow lateral tracking shot (truck left to right), static tripod height"
+    motion_strength: 0.25
+    duration_s: 5
+    reference_image: "SF_002 family_portrait style frame"
+    style_reference: "{{constants.style_reference_base}}"
+    negative_prompt: "{{constants.negative_prompt_base}}, {{constants.negative_prompt_plastic_skin}}, {{constants.negative_prompt_smile}}, natural skin, wrinkles, asynchronous blinking, full-body locomotion, flat screens"
+
+  SHOT_009:
+    template: "i2v_shot"
+    credit_tier: "High"
+    status: "storyboarded"
+    shot_description: "wide of the desert horizon, mushroom cloud flash on the distant atomic test site, light pulse across the desert floor, slow build"
+    camera_move: "static wide, light pulse, slow build"
+    motion_strength: 0.6
+    duration_s: 6
+    reference_image: "ENV_001 Desert Town anchor still (Soul ID)"
+    style_reference: "{{constants.style_reference_base}}"
+    negative_prompt: "{{constants.negative_prompt_base}}, {{constants.negative_prompt_era}}, modern structures, digital compositing look, CGI mushroom cloud, flat screens"

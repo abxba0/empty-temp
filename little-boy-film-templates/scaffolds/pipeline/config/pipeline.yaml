@@ -1,0 +1,9 @@
+# {{project_title}} pipeline default configuration.
+# Replace every {{variable_name}} placeholder for your project.
+output_dir: {{output_dir}}
+temp_dir: {{temp_dir}}
+higgsfield_api_base: {{higgsfield_api_base}}
+default_duration_s: {{default_duration_s}}
+default_motion_strength: {{default_motion_strength}}
+default_fps: {{default_fps}}
+default_resolution: "{{default_resolution}}"

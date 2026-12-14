@@ -1,0 +1,208 @@
+#==============================================================================#
+#   rendered_shots.yaml — all shots pre-rendered through i2v_shot.j2
+#   Adapted from the "Little Boy" ideology: Nevada 1955, army-built desert town,
+#   smiling plastic families, "tomorrow is the big day." Stills-first, low-credit.
+
+#   Each entry shows the fully rendered image-to-video prompt string produced by
+#   rendering i2v_shot.j2 with the shot's variables. All {{ }} placeholders have
+#   been substituted with Little Boy values. Use these rendered prompts to drive
+#   I2V generation, one clip at a time, only after the animatic is approved.
+
+#   Note: planned clip durations sum to ~56 s against a 40 s target; trim to
+#   ~4 s cuts or drop shots in the edit.
+#==============================================================================#
+
+metadata:
+  project: "little-boy"
+  version: "1.0"
+  template: "i2v_shot.j2"
+  setting: "Nevada, 1955 — army-built desert town, plastic families"
+  target_runtime_s: 40
+  clip_duration_s: 5
+  fps: 24
+  aspect_ratio: "16:9"
+
+style_reference: "1950s Kodachrome, Technicolor, mid-century modern, atomic-age retro sci-fi, pastel desert palette, matte finishes, Civil Defense aesthetic, 35mm film grain, Ektachrome look"
+
+negative_prompt_base: "morphing, extra limbs, modern clothing, anachronisms, digital artifacts, flat screens, neon signage, modern vehicles, low resolution, blurry"
+
+shots:
+  - shot_id: SHOT_001
+    scene: 1
+    shot_type: "Establishing"
+    credit_tier: "Med"
+    status: "storyboarded"
+    qc_passed: false
+    rendered_prompt: |
+      Image-to-video: wide of the army-built Nevada desert town, an olive-drab military convoy rolling down Main Street, desert encroaching at frame edges.
+      Camera: slow drone push-in from high altitude, starting wide over the desert and moving toward the town center.
+      Motion strength: 0.4.
+      Duration: 6s.
+      Reference image: ENV_001 Desert Town anchor still (Soul ID).
+      Style: 1950s Kodachrome, Technicolor, mid-century modern, atomic-age retro sci-fi, pastel desert palette, matte finishes, Civil Defense aesthetic, 35mm film grain, Ektachrome look.
+      Negative: morphing, extra limbs, modern clothing, anachronisms, digital artifacts, flat screens, neon signage, modern vehicles, low resolution, blurry, flat screens, modern computers, digital displays, smartphones, contemporary clothing, post-1955 design, cyberpunk, dystopian decay, modern buildings, skyscrapers, contemporary vehicles, realistic pedestrians with natural movement, handheld camera shake, fast cuts, rain, storms, night scene, dystopian decay.
+
+  - shot_id: SHOT_002
+    scene: 1
+    shot_type: "Porch"
+    credit_tier: "Low"
+    status: "storyboarded"
+    qc_passed: false
+    rendered_prompt: |
+      Image-to-video: plastic family on the front porch waving with frozen too-wide smiles, subtle mannequin motion, Patriarch, Matriarch, Son (Little Boy) and Daughter.
+      Camera: slow lateral tracking shot (truck left to right), static tripod height.
+      Motion strength: 0.25.
+      Duration: 5s.
+      Reference image: SF_002 family_portrait style frame.
+      Style: 1950s Kodachrome, Technicolor, mid-century modern, atomic-age retro sci-fi, pastel desert palette, matte finishes, Civil Defense aesthetic, 35mm film grain, Ektachrome look.
+      Negative: morphing, extra limbs, modern clothing, anachronisms, digital artifacts, flat screens, neon signage, modern vehicles, low resolution, blurry, natural skin, wrinkles, pores, sweating, realistic skin texture, realistic eyes with irises and pupils, sad or frowning expressions, open mouths showing teeth, smiles reaching the eyes, asynchronous blinking, natural skin, wrinkles, asynchronous blinking, full-body locomotion, flat screens.
+
+  - shot_id: SHOT_003
+    scene: 1
+    shot_type: "Dinner"
+    credit_tier: "Low"
+    status: "storyboarded"
+    qc_passed: false
+    rendered_prompt: |
+      Image-to-video: plastic family at the dinner table in a model home living room, unnerving cheer, permanent painted smiles, too-wide eyes, Formica table, rotary-dial telephone, black-and-white TV with test pattern in the background.
+      Camera: slow dolly-in, minimal character motion, subtle synchronized blinking only.
+      Motion strength: 0.3.
+      Duration: 5s.
+      Reference image: ENV_002 Model Home Interior anchor still (Soul ID).
+      Style: 1950s Kodachrome, Technicolor, mid-century modern, atomic-age retro sci-fi, pastel desert palette, matte finishes, Civil Defense aesthetic, 35mm film grain, Ektachrome look.
+      Negative: morphing, extra limbs, modern clothing, anachronisms, digital artifacts, flat screens, neon signage, modern vehicles, low resolution, blurry, natural skin, wrinkles, pores, sweating, realistic skin texture, realistic eyes with irises and pupils, sad or frowning expressions, open mouths showing teeth, smiles reaching the eyes, asynchronous blinking, crumbs, condensation, messy table, flat screens.
+
+  - shot_id: SHOT_004
+    scene: 1
+    shot_type: "Officer close-up"
+    credit_tier: "Low"
+    status: "storyboarded"
+    qc_passed: false
+    rendered_prompt: |
+      Image-to-video: close-up of the Army officer, olive-drab uniform, peaked cap, sunglasses, grave expression, normal human skin contrasting with the plastic world.
+      Camera: static, slight push-in.
+      Motion strength: 0.35.
+      Duration: 4s.
+      Reference image: CHAR_005 Army Officer anchor still (Soul ID).
+      Style: 1950s Kodachrome, Technicolor, mid-century modern, atomic-age retro sci-fi, pastel desert palette, matte finishes, Civil Defense aesthetic, 35mm film grain, Ektachrome look.
+      Negative: morphing, extra limbs, modern clothing, anachronisms, digital artifacts, flat screens, neon signage, modern vehicles, low resolution, blurry, flat screens, modern computers, digital displays, smartphones, contemporary clothing, post-1955 design, cyberpunk, dystopian decay, waxy skin, plastic skin, smiling, pastel uniform, modern eyewear.
+
+  - shot_id: SHOT_005
+    scene: 1
+    shot_type: "Checkpoint"
+    credit_tier: "Low"
+    status: "storyboarded"
+    qc_passed: false
+    rendered_prompt: |
+      Image-to-video: an MP at the base checkpoint gate, helmet, rifle, olive-drab uniform, guard tower and barbed wire, 'RESTRICTED AREA' sign, desert beyond the fence.
+      Camera: static, dust particles in light.
+      Motion strength: 0.4.
+      Duration: 4s.
+      Reference image: ENV_004 Army Base Perimeter anchor still (Soul ID).
+      Style: 1950s Kodachrome, Technicolor, mid-century modern, atomic-age retro sci-fi, pastel desert palette, matte finishes, Civil Defense aesthetic, 35mm film grain, Ektachrome look.
+      Negative: morphing, extra limbs, modern clothing, anachronisms, digital artifacts, flat screens, neon signage, modern vehicles, low resolution, blurry, flat screens, modern computers, digital displays, smartphones, contemporary clothing, post-1955 design, cyberpunk, dystopian decay, plastic skin, smiling guards, modern weapons, flat screens, digital watches.
+
+  - shot_id: SHOT_006
+    scene: 1
+    shot_type: "Bunker"
+    credit_tier: "Low"
+    status: "storyboarded"
+    qc_passed: false
+    rendered_prompt: |
+      Image-to-video: inside the observation bunker, scientists and officers watching instruments, clipboards, slide rules, Geiger counters, lead glass, chalkboards with yield estimates, concrete and sandbags.
+      Camera: handheld-ish subtle camera shake, blinking instrument lights.
+      Motion strength: 0.45.
+      Duration: 5s.
+      Reference image: ENV_005 Observation Bunker anchor still (Soul ID).
+      Style: 1950s Kodachrome, Technicolor, mid-century modern, atomic-age retro sci-fi, matte finishes, Civil Defense aesthetic, 35mm film grain, Ektachrome look.
+      Negative: morphing, extra limbs, modern clothing, anachronisms, digital artifacts, flat screens, neon signage, modern vehicles, low resolution, blurry, flat screens, modern computers, digital displays, smartphones, contemporary clothing, post-1955 design, cyberpunk, dystopian decay, flat screens, modern computers, digital displays, plastic skin, smiling scientists.
+
+  - shot_id: SHOT_007
+    scene: 1
+    shot_type: "TV test pattern"
+    credit_tier: "Low"
+    status: "storyboarded"
+    qc_passed: false
+    rendered_prompt: |
+      Image-to-video: the living room television, black-and-white TV with test pattern and static, slight flicker, Formica table and rotary phone in the background.
+      Camera: static, slight flicker.
+      Motion strength: 0.2.
+      Duration: 4s.
+      Reference image: ENV_002 Model Home Interior anchor still (Soul ID).
+      Style: 1950s Kodachrome, Technicolor, mid-century modern, atomic-age retro sci-fi, pastel desert palette, matte finishes, Civil Defense aesthetic, 35mm film grain, Ektachrome look.
+      Negative: morphing, extra limbs, modern clothing, anachronisms, digital artifacts, flat screens, neon signage, modern vehicles, low resolution, blurry, flat screens, modern computers, digital displays, smartphones, contemporary clothing, post-1955 design, cyberpunk, dystopian decay, modern TV, flat screen, color broadcast, streaming interface, plastic skin.
+
+  - shot_id: SHOT_008
+    scene: 1
+    shot_type: "Lemonade close-up"
+    credit_tier: "Low"
+    status: "storyboarded"
+    qc_passed: false
+    rendered_prompt: |
+      Image-to-video: macro close-up, condensation-less tall lemonade glass with straw, plastic hand holding it, waxy molded plastic skin and smile seam detail, extremely subtle motion.
+      Camera: macro, extremely subtle.
+      Motion strength: 0.15.
+      Duration: 4s.
+      Reference image: PROP_004 Plastic Accessory anchor still (Soul ID).
+      Style: 1950s Kodachrome, Technicolor, mid-century modern, atomic-age retro sci-fi, pastel desert palette, matte finishes, Civil Defense aesthetic, 35mm film grain, Ektachrome look.
+      Negative: morphing, extra limbs, modern clothing, anachronisms, digital artifacts, flat screens, neon signage, modern vehicles, low resolution, blurry, flat screens, modern computers, digital displays, smartphones, contemporary clothing, post-1955 design, cyberpunk, dystopian decay, condensation, wet glass, natural skin, modern straws, plastic-wrap reflections, motion blur, digital displays.
+
+  - shot_id: SHOT_009
+    scene: 1
+    shot_type: "Horizon"
+    credit_tier: "High"
+    status: "storyboarded"
+    qc_passed: false
+    rendered_prompt: |
+      Image-to-video: wide of the desert horizon, mushroom cloud flash on the distant atomic test site, light pulse across the desert floor, slow build, families frozen watching in the distance.
+      Camera: static wide, light pulse, slow build.
+      Motion strength: 0.6.
+      Duration: 6s.
+      Reference image: ENV_001 Desert Town anchor still (Soul ID).
+      Style: 1950s Kodachrome, Technicolor, mid-century modern, atomic-age retro sci-fi, pastel desert palette, matte finishes, Civil Defense aesthetic, 35mm film grain, Ektachrome look.
+      Negative: morphing, extra limbs, modern clothing, anachronisms, digital artifacts, flat screens, neon signage, modern vehicles, low resolution, blurry, flat screens, modern computers, digital displays, smartphones, contemporary clothing, post-1955 design, cyberpunk, dystopian decay, modern structures, digital compositing look, CGI mushroom cloud, flat screens.
+
+  - shot_id: SHOT_010
+    scene: 1
+    shot_type: "Countdown"
+    credit_tier: "Med"
+    status: "storyboarded"
+    qc_passed: false
+    rendered_prompt: |
+      Image-to-video: the countdown graphic, 'TOMORROW IS THE BIG DAY' in 1950s atomic typography with a bomb-style countdown ticker, desert background, mushroom cloud silhouette, atom motifs on bunting.
+      Camera: zoom or rack focus.
+      Motion strength: 0.5.
+      Duration: 4s.
+      Reference image: PROP_001 Countdown Object anchor still (Soul ID).
+      Style: 1950s Kodachrome, Technicolor, mid-century modern, atomic-age retro sci-fi, pastel desert palette, matte finishes, Civil Defense aesthetic, 35mm film grain, Ektachrome look.
+      Negative: morphing, extra limbs, modern clothing, anachronisms, digital artifacts, flat screens, neon signage, modern vehicles, low resolution, blurry, flat screens, modern computers, digital displays, smartphones, contemporary clothing, post-1955 design, cyberpunk, dystopian decay, modern typography, flat design, 3D render, digital countdown, LCD, LED.
+
+  - shot_id: SHOT_011
+    scene: 1
+    shot_type: "Reaction"
+    credit_tier: "Low"
+    status: "storyboarded"
+    qc_passed: false
+    rendered_prompt: |
+      Image-to-video: the plastic family watching the atomic flash, Patriarch, Matriarch, Son (Little Boy) and Daughter faces lit by the flash as key light, permanent smiles intact, too-wide eyes, waxy plastic skin.
+      Camera: static, faces lit by atomic flash.
+      Motion strength: 0.3.
+      Duration: 5s.
+      Reference image: SF_002 family_portrait style frame.
+      Style: 1950s Kodachrome, Technicolor, mid-century modern, atomic-age retro sci-fi, pastel desert palette, matte finishes, Civil Defense aesthetic, 35mm film grain, Ektachrome look.
+      Negative: morphing, extra limbs, modern clothing, anachronisms, digital artifacts, flat screens, neon signage, modern vehicles, low resolution, blurry, natural skin, wrinkles, pores, sweating, realistic skin texture, realistic eyes with irises and pupils, sad or frowning expressions, open mouths showing teeth, smiles reaching the eyes, asynchronous blinking, blinking, flat screens.
+
+  - shot_id: SHOT_012
+    scene: 1
+    shot_type: "End"
+    credit_tier: "Low"
+    status: "storyboarded"
+    qc_passed: false
+    rendered_prompt: |
+      Image-to-video: end card, fade to pastel white, TV test pattern holds.
+      Camera: dip to white, hold.
+      Motion strength: 0.2.
+      Duration: 4s.
+      Reference image: SF_001 town_establishing style frame.
+      Style: 1950s Kodachrome, Technicolor, mid-century modern, atomic-age retro sci-fi, pastel desert palette, matte finishes, Civil Defense aesthetic, 35mm film grain, Ektachrome look.
+      Negative: morphing, extra limbs, modern clothing, anachronisms, digital artifacts, flat screens, neon signage, modern vehicles, low resolution, blurry, flat screens, modern computers, digital displays, smartphones, contemporary clothing, post-1955 design, cyberpunk, dystopian decay, modern graphics, digital glitch, chromatic aberration artifacts, flat screens.

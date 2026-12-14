@@ -1,0 +1,51 @@
+{#==============================================================================#
+  i2v_shot.j2 — reusable image-to-video shot prompt template
+  Adapted from the "Little Boy" ideology: Nevada 1955, army-built desert town,
+  smiling plastic families, "tomorrow is the big day." Stills-first, low-credit.
+
+  Render an image-to-video shot directive. The anchor still (Soul ID / reference
+  image) is locked first, then animated via image-to-video, one clip at a time,
+  only after the animatic is approved. Motion is camera-led with plastic
+  stillness — slow push-ins, static tripod shots, minimal atomic-age motion.
+#==============================================================================#}
+
+{# Rendered variables:
+     {{shot_description}} what happens in the shot
+     {{camera_move}}      camera movement directive
+     {{motion_strength}}  motion strength (0.0-1.0)
+     {{duration_s}}       clip duration in seconds
+     {{reference_image}}  anchor still / Soul ID to animate
+     {{style_reference}}  style keywords / style reference
+     {{negative_prompt}}  what to avoid
+#}
+
+{# -------------------------------------------------------------------------- #
+  EXAMPLE OUTPUT (Little Boy values — SHOT_001, Desert Town establishing)
+  Rendered with {{shot_description}}="wide of the army-built Nevada desert
+  town, an olive-drab military convoy rolling down Main Street", etc.
+# -------------------------------------------------------------------------- #}
+{# Image-to-video: wide of the army-built Nevada desert town, an olive-drab
+  military convoy rolling down Main Street, desert encroaching at frame edges.
+  Camera: slow drone push-in from high altitude, starting wide over the desert
+  and moving toward the town center. Motion strength: 0.4. Duration: 6s.
+  Reference image: ENV_001 Desert Town anchor still (Soul ID).
+  Style: 1950s Kodachrome, Technicolor, mid-century modern, atomic-age retro
+  sci-fi, pastel desert palette, matte finishes, Civil Defense aesthetic,
+  35mm film grain, Ektachrome look.
+  Negative: morphing, extra limbs, modern clothing, anachronisms, digital
+  artifacts, flat screens, neon signage, modern vehicles, low resolution,
+  blurry, modern buildings, skyscrapers, contemporary vehicles, realistic
+  pedestrians with natural movement, handheld camera shake, fast cuts, rain,
+  storms, night scene, dystopian decay. #}
+
+{#---------------------------------------------------------------------------#
+  ACTUAL TEMPLATE — render with the variables above.
+#---------------------------------------------------------------------------#}
+Image-to-video: {{shot_description}}.
+Camera: {{camera_move}}.
+Motion strength: {{motion_strength}}.
+Duration: {{duration_s}}s.
+Reference image: {{reference_image}}.
+Style: {{style_reference}}.
+
+Negative: {{negative_prompt}}

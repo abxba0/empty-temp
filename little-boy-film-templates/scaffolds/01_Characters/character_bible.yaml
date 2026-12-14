@@ -1,0 +1,166 @@
+# =============================================================================
+# CHARACTER BIBLE TEMPLATE — {{project_name}}
+# =============================================================================
+# Instantiate this file for any AI video project by replacing every {{variable}}
+# with a concrete value. Example values from "Little Boy" are shown as comments
+# (#) so you can see how to fill in each field. Do not commit real project
+# values into this template file.
+#
+# Variable naming convention: {{camelCase}} or {{snake_case}}
+# =============================================================================
+
+# -----------------------------------------------------------------------------
+# Project-level globals (applied to every character unless overridden)
+# -----------------------------------------------------------------------------
+project:
+  # Name of the AI video project (used in file naming, credits, Soul ID registry)
+  project_name: "{{project_name}}"
+  # Diegetic setting where the story takes place
+  setting: "{{setting}}"
+  # Historical era the visual language is locked to
+  era: "{{era}}"
+  # Overall aesthetic descriptor (drives prompt style words)
+  aesthetic: "{{aesthetic}}"
+  # Dominant color palette (hex or descriptive swatches)
+  palette: "{{palette}}"
+  # Lighting setup used across all shots
+  lighting: "{{lighting}}"
+  # Style reference film, photographer, or lookbook (prompt anchor)
+  style_reference: "{{style_reference}}"
+
+  # Example (Little Boy):
+  #   project_name: "little-boy"
+  #   setting: "a retro-futurist suburban home"
+  #   era: "1950s Americana"
+  #   aesthetic: "Kodachrome pastel surrealism"
+  #   palette: "pink, cream, mustard, sage, baby blue"
+  #   lighting: "soft volumetric window light, no harsh shadows"
+  #   style_reference: "1950s Sears catalog photography, Douglas Sirk melodrama"
+
+# -----------------------------------------------------------------------------
+# material_logic — shared vs individual character rules
+# -----------------------------------------------------------------------------
+# Shared rules apply to every character in the project and keep the cast
+# visually coherent (same skin material, same smile logic, same palette,
+# same lighting, same era lock, same seed+reference pairing).
+# Individual rules are per-character overrides (wardrobe, role, focal length,
+# aperture, expression, consistency_rule, soul_id, status, credit_tier).
+#
+# material_logic:
+#   shared:
+#     skin_material: "{{skin_material}}"          # e.g. waxy, matte plastic, porcelain — shared across the cast
+#     expression: "{{expression}}"                # e.g. permanent smile, deadpan, neutral — shared across the cast
+#     palette: "{{palette}}"                      # inherited from project.palette
+#     lighting: "{{lighting}}"                    # inherited from project.lighting
+#     era: "{{era}}"                              # inherited from project.era
+#     consistency_rule: "{{consistency_rule}}"    # e.g. seed+reference pairing — shared across the cast
+#   individual:
+#     wardrobe: "{{wardrobe}}"                    # per-character clothing
+#     focal_length: "{{focal_length}}"            # per-character lens choice
+#     aperture: "{{aperture}}"                    # per-character depth of field
+#     performance_notes: "{{performance_notes}}"  # per-character acting direction
+#     soul_id: "{{soul_id}}"                      # per-character Soul ID registry entry
+#     status: "{{status}}"                        # e.g. concept, rigged, approved, locked
+#     credit_tier: "{{credit_tier}}"              # e.g. lead, supporting, extra
+
+# Example (Little Boy material_logic):
+#   material_logic:
+#     shared:
+#       skin_material: "waxy matte plastic"
+#       expression: "permanent smile"
+#       palette: "pink, cream, mustard, sage, baby blue"
+#       lighting: "soft volumetric window light, no harsh shadows"
+#       era: "1950s Americana"
+#       consistency_rule: "seed+reference pairing"
+#     individual:
+#       wardrobe: "per-character"
+#       focal_length: "per-character"
+#       aperture: "per-character"
+#       performance_notes: "per-character"
+#       soul_id: "per-character"
+#       status: "per-character"
+#       credit_tier: "per-character"
+
+# -----------------------------------------------------------------------------
+# Characters — one entry per character. Repeat this block for each character.
+# -----------------------------------------------------------------------------
+characters:
+  # {{character_id}} — unique slug for this character (used in file paths & Soul ID)
+  - character_id: "{{character_id}}"
+    # Display name of the character
+    character_name: "{{character_name}}"
+    # Story role (e.g. protagonist, patriarch, matriarch, antagonist)
+    role: "{{role}}"
+    # Wardrobe / costume description
+    wardrobe: "{{wardrobe}}"
+    # Skin material texture (shared rule unless overridden)
+    skin_material: "{{skin_material}}"
+    # Facial expression / smile behavior (shared rule unless overridden)
+    expression: "{{expression}}"
+    # Focal length / lens choice for this character
+    focal_length: "{{focal_length}}"
+    # Aperture / depth of field for this character
+    aperture: "{{aperture}}"
+    # Acting / performance direction notes
+    performance_notes: "{{performance_notes}}"
+    # Consistency rule applied to this character
+    consistency_rule: "{{consistency_rule}}"
+    # Soul ID registry entry
+    soul_id: "{{soul_id}}"
+    # Production status (concept, rigged, approved, locked)
+    status: "{{status}}"
+    # Credit tier (lead, supporting, extra)
+    credit_tier: "{{credit_tier}}"
+
+  # Example (Little Boy — Father):
+  #   character_id: "father"
+  #   character_name: "Father"
+  #   role: "patriarch"
+  #   wardrobe: "grey suit, white shirt, thin tie"
+  #   skin_material: "waxy matte plastic"
+  #   expression: "permanent smile"
+  #   focal_length: "50mm"
+  #   aperture: "f/8"
+  #   performance_notes: "stiff, doll-like posture; no blinking"
+  #   consistency_rule: "seed+reference pairing with father_reference.png"
+  #   soul_id: "soul-father-001"
+  #   status: "locked"
+  #   credit_tier: "lead"
+
+  # Example (Little Boy — Mother):
+  #   character_id: "mother"
+  #   character_name: "Mother"
+  #   role: "matriarch"
+  #   wardrobe: "pink house dress, pearl necklace"
+  #   skin_material: "waxy matte plastic"
+  #   expression: "permanent smile"
+  #   focal_length: "85mm"
+  #   aperture: "f/4"
+  #   performance_notes: "gentle, smiling, slightly tilted head"
+  #   consistency_rule: "seed+reference pairing with mother_reference.png"
+  #   soul_id: "soul-mother-002"
+  #   status: "locked"
+  #   credit_tier: "lead"
+
+  # Example (Little Boy — Son):
+  #   character_id: "son"
+  #   character_name: "Son"
+  #   role: "protagonist"
+  #   wardrobe: "short-sleeve shirt, shorts, socks"
+  #   skin_material: "waxy matte plastic"
+  #   expression: "permanent smile"
+  #   focal_length: "35mm"
+  #   aperture: "f/5.6"
+  #   performance_notes: "wide-eyed, plastic-body movement"
+  #   consistency_rule: "seed+reference pairing with son_reference.png"
+  #   soul_id: "soul-son-003"
+  #   status: "locked"
+  #   credit_tier: "lead"
+
+# -----------------------------------------------------------------------------
+# How to instantiate:
+#   1. Copy this file into your project's scaffolds/01_Characters/ folder.
+#   2. Replace every {{variable}} with a real value.
+#   3. Duplicate the `characters` list entry for each additional character.
+#   4. Keep the material_logic section in sync with project globals.
+# =============================================================================
