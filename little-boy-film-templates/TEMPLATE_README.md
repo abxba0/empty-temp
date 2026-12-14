@@ -30,19 +30,26 @@ The "Little Boy" ideology (reverse-engineered from the reference film "Little Bo
 little-boy-film-templates/
 ├── TEMPLATE_README.md          # this file — full documentation
 ├── director_plan_output.md     # example: fully instantiated director's plan (Little Boy)
-├── scaffolds/                  # COPY this folder to start a new project
-│   ├── questionnaire.md        # Step 2 — project questionnaire (variables you must answer)
-│   ├── director_plan.template.md  # Step 3 — director's plan template with {{variables}}
-│   ├── shot_bible.template.yaml    # shot-by-shot schema
-│   ├── motion_notes.template.md    # I2V motion directives per shot
-│   ├── sound_cues.template.md      # sound cue sheet
-│   └── credit_gate.template.md     # 3-gate credit discipline checklist
-├── pipeline/                   # Step 4 — pipeline runner (dry-run first)
-│   ├── generate_i2v_runner.py    # credit-gated I2V CLI
-│   ├── assemble_edit.py          # edit + sound mix assembly CLI
-│   └── config/                   # pipeline.yaml, prompts/, i2v_batch_config.yaml
-└── higgsfield/                 # Step 5 — platform execution notes
-    └── execution_runbook.md
+├── variables.schema.json       # JSON schema validating user-provided variables
+├── prompts/                    # Jinja2 prompt template library
+│   ├── character_portrait.j2
+│   ├── environment_establishing.j2
+│   ├── prop_closeup.j2
+│   ├── style_frame.j2
+│   ├── i2v_shot.j2
+│   ├── prompts.yaml            # template registry + constants block
+│   └── rendered_shots.yaml     # 12 pre-rendered Little Boy shots
+├── questionnaire/              # Step 2 — follow-up questions + prompt parser
+│   ├── followup_questions.md   # 7 sections: Setting & Era, Characters, Style Bible, Runtime Target, Camera Grammar, Sound Mood, Credit Discipline
+│   └── initial_prompt_parser.md # natural-language → template-variable mapping
+└── scaffolds/                  # COPY this folder to start a new project
+    ├── 01_Characters/          # character_bible.yaml, character_consistency_rules.md, character_reference_sheets.md, soul_id_mapping.md
+    ├── 02_Environments/        # environment_anchors.yaml, anchor_qc_gate.md
+    ├── 03_Props/               # prop_anchors.yaml, anchor_registration_plan.md
+    ├── 04_Storyboard_Keyframes/# shot_bible.yaml, shot_bible.schema.json, storyboard_composites.yaml, animatic_instructions.md
+    ├── 05_Video_Motion_Notes/  # motion_directives.yaml, sound_cue_sheet.md, credit_gate_reminder.md
+    ├── production/             # asset_registry.json, shot_status.csv, qc_checklist.md, credit_gate.md
+    └── pipeline/               # pyproject.toml, config/, src/, scripts/, assemble_edit.py
 ```
 
 **Rule:** `scaffolds/` is the only part you copy into a new project. Everything under `little-boy-film-templates/` other than `scaffolds/` is reference/documentation and stays here.
@@ -61,7 +68,7 @@ cp -r little-boy-film-templates/scaffolds/ my-film/
 
 ### Step 2 — Answer the questionnaire
 
-Open `my-film/scaffolds/questionnaire.md` and answer every prompt. Each answer becomes a variable used in Step 3. Example variables:
+Open `my-film/questionnaire/followup_questions.md` and answer every prompt (7 sections). Each answer becomes a variable used in Step 3. Example variables:
 
 | Variable | Meaning | Little Boy example |
 |----------|---------|-------------------|
@@ -76,20 +83,20 @@ Open `my-film/scaffolds/questionnaire.md` and answer every prompt. Each answer b
 
 ### Step 3 — Instantiate templates with your variables
 
-Replace every `{{variable_name}}` in `director_plan.template.md`, `shot_bible.template.yaml`, `motion_notes.template.md`, and `sound_cues.template.md` with your answered values. See the Variable Substitution Guide below. The result is your project's `director_plan.md` (the locked creative + bible document).
+Replace every `{{variable_name}}` in the template files under `scaffolds/` — `scaffolds/04_Storyboard_Keyframes/shot_bible.yaml`, `scaffolds/05_Video_Motion_Notes/motion_directives.yaml`, `scaffolds/05_Video_Motion_Notes/sound_cue_sheet.md` — with your answered values. See the Variable Substitution Guide below. See `director_plan_output.md` for a fully instantiated example director's plan (Little Boy). The result is your project's locked creative + bible document.
 
 ### Step 4 — Run the pipeline (dry-run first)
 
 From your project folder:
 
 ```
-python pipeline/generate_i2v_runner.py --dry-run   # plan only; no API calls, no credits spent
+python scaffolds/pipeline/scripts/generate_i2v_runner.py --dry-run   # plan only; no API calls, no credits spent
 ```
 
 Review the planned jobs. Confirm every shot references a locked Soul ID / Element and passes the credit gate. Then run for real, one shot at a time:
 
 ```
-python pipeline/generate_i2v_runner.py --no-dry-run --shot SH_001
+python scaffolds/pipeline/scripts/generate_i2v_runner.py --no-dry-run --shot SH_001
 ```
 
 The runner enforces the credit gate: only `qc_passed=true && approved_for_video=true` shots are processed.
