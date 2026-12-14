@@ -27,28 +27,33 @@ The core philosophy (from "Little Boy," a Nevada 1955 atomic-age short):
 ## 2. Folder layout
 
 ```
-/workspace/app/
-├── README.md                      # Project overview + quick start
-├── AGENT.md                       # This file — human-readable guide
-├── little-boy-film/               # EXISTING: reference blueprint for "Little Boy" (untouched)
-│   ├── BLUEPRINT.md               # Master plan (Phases 1-4 complete)
-│   ├── research/                  # film_analysis, higgsfield_guide, phase autopsies
-│   └── production/                # Characters, Environments, Props, Storyboard, Motion Notes
-├── little-boy-film-templates/     # NEW: reusable template system for ANY story
-│   ├── TEMPLATE_README.md         # Full template documentation (5 steps)
-│   ├── director_plan_output.md    # Example: fully instantiated director's plan (Little Boy)
-│   ├── variables.schema.json      # Schema validating your project variables
-│   ├── prompts/                   # Jinja2 prompt templates (.j2) + registry (prompts.yaml)
-│   ├── questionnaire/             # Follow-up questions + prompt parser
-│   └── scaffolds/                 # COPY this to start a new project
-│       ├── 01_Characters/         # character_bible.yaml, consistency rules, Soul ID mapping
-│       ├── 02_Environments/       # environment_anchors.yaml, QC gate
-│       ├── 03_Props/              # prop_anchors.yaml, registration plan
-│       ├── 04_Storyboard_Keyframes/# shot_bible.yaml, storyboard composites, animatic instructions
-│       ├── 05_Video_Motion_Notes/ # motion_directives.yaml, sound_cue_sheet.md, credit gate reminder
-│       ├── production/            # asset_registry.json, shot_status.csv, qc_checklist.md, credit_gate.md
-│       └── pipeline/              # Python tooling: I2V runner, assemble_edit.py, color grade, sound mix
-└── /artifacts/                    # External artifacts (AI video landscape report, etc.)
+ /workspace/app/
+ ├── README.md                      # Project overview + quick start
+ ├── AGENT.md                       # This file — human-readable guide
+ ├── template/                      # REUSABLE TEMPLATE SYSTEM for ANY story (NEW)
+ │   ├── TEMPLATE_README.md         # Full template documentation (5 steps)
+ │   ├── director_plan_output.md    # Example: fully instantiated director's plan (Little Boy)
+ │   ├── variables.schema.json      # Schema validating your project variables
+ │   ├── prompts/                   # Jinja2 prompt templates (.j2) + registry (prompts.yaml)
+ │   ├── questionnaire/             # Follow-up questions + prompt parser
+ │   ├── agent/                     # cross_category_analyzer.md — same-category prompt diff agent
+ │   └── scaffolds/                 # COPY this to start a new project
+ │       ├── 01_Characters/         # character_bible.yaml, consistency rules, Soul ID mapping
+ │       ├── 02_Environments/       # environment_anchors.yaml, QC gate
+ │       ├── 03_Props/              # prop_anchors.yaml, registration plan
+ │       ├── 04_Storyboard_Keyframes/# shot_bible.yaml, storyboard composites, animatic instructions
+ │       ├── 05_Video_Motion_Notes/ # motion_directives.yaml, sound_cue_sheet.md, credit gate reminder
+ │       ├── production/            # asset_registry.json, shot_status.csv, qc_checklist.md, credit_gate.md
+ │       └── pipeline/              # Python tooling: I2V runner, assemble_edit.py, color grade, sound mix
+ ├── benhamin-f2f6b3e0/             # Researched project folder (Nevada 1955, concrete)
+ ├── anime-production/              # Researched project folder ([YEAR]/[LOCATION] placeholders)
+ ├── decretum/                      # Researched project folder ([PLACE]/[YEAR] placeholders)
+ ├── little-boy-film/               # EXISTING: reference blueprint for "Little Boy" (untouched)
+ │   ├── BLUEPRINT.md               # Master plan (Phases 1-4 complete)
+ │   ├── research/                  # film_analysis, higgsfield_guide, phase autopsies
+ │   └── production/                # Characters, Environments, Props, Storyboard, Motion Notes
+ ├── seven-days/                    # Researched project folder (placeholder-only scaffolds)
+ └── /artifacts/                    # External artifacts (AI video landscape report, etc.)
 ```
 
 ---
@@ -58,10 +63,10 @@ The core philosophy (from "Little Boy," a Nevada 1955 atomic-age short):
 ### Step 1 — Copy the scaffolds to your new project
 
 ```bash
-cp -r /workspace/app/little-boy-film-templates/scaffolds/ /path/to/your-new-project/
+cp -r /workspace/app/template/scaffolds/ /path/to/your-new-project/
 ```
 
-Treat `little-boy-film-templates/` as the master template. Don't modify it. Work inside your copied project folder.
+Treat `template/` as the master template. Don't modify it. Work inside your copied project folder.
 
 ### Step 2 — Answer the questionnaire
 
@@ -162,7 +167,7 @@ Your story can be anything — sci-fi, horror, period drama, commercial, music v
 | Can edit (your project) | Must NOT edit (reference only) |
 |-------------------------|-------------------------------|
 | Your copied `scaffolds/` folder | `/workspace/app/little-boy-film/` (existing blueprint) |
-| Your instantiated `director_plan.md` | `/workspace/app/little-boy-film-templates/` (master templates) |
+| Your instantiated `director_plan.md` | `/workspace/app/template/` (master templates) |
 | Your shot status CSV / asset registry | `/workspace/app/README.md` |
 | Your generated clips / final master | `/artifacts/` |
 
@@ -190,6 +195,26 @@ Your story can be anything — sci-fi, horror, period drama, commercial, music v
 
 - **Higgsfield MCP:** https://higgsfield.ai/mcp  
   Model Context Protocol server for Higgsfield. Enables AI agents to interact directly with Higgsfield platform resources (Soul IDs / Elements, image-to-video generation, style references, shot management) through a standardized MCP interface.
+
+---
+
+## Cross-Analyzed Project Folders
+
+Five project folders were reverse-engineered and cross-analyzed to distill the canonical `template/`:
+
+| Folder | Setting | Status |
+|--------|---------|--------|
+| `benhamin-f2f6b3e0/` | Nevada 1955 (concrete) | Complete blueprint, 64 files |
+| `anime-production/` | `[LOCATION]`, `[YEAR]` placeholders | Complete blueprint, 64 files |
+| `decretum/` | `[PLACE]`, `[YEAR]` placeholders | Complete blueprint, 55 files |
+| `little-boy-film/` | Nevada 1955 (concrete) | Reference blueprint, 63 files |
+| `seven-days/` | `[LOCATION]`, `[YEAR]` placeholders | Scaffold only, 70 files |
+
+All five share an identical subfolder structure (`assets/` / `production/` / `research/`), byte-for-byte identical Jinja2 templates, and the same stills-first, low-credit ideology. The cross-analysis surfaced a canonical variable superset (10 shared constants + ~30 story-specific placeholders across 5 `.j2` templates) and identified inconsistencies (e.g. `negative_prompt_video_base` missing in little-boy-film, diverging `style_reference_base` wording, `focal_length`/`aperture` type inconsistencies) that `template/` resolves.
+
+### Cross-Category Analyzer Agent
+
+`template/agent/cross_category_analyzer.md` is a reusable agent specification that diffs same-category prompts (character_portrait.j2, i2v_shot.j2, character_bible.yaml, sound_cue_sheet.md, etc.) across multiple project folders, surfaces the canonical template variable superset, flags inconsistencies, and recommends questionnaire updates. Run it whenever you add a new project folder to keep `template/` canonical.
 
 ---
 

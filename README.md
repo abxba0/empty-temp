@@ -20,40 +20,51 @@ A reusable AI video production template system adapted from the "Little Boy" ide
 
 | Path | Contents | Status |
 |------|----------|--------|
+| `template/` | REUSABLE template system for any story: scaffolds to copy, questionnaires, prompts, director plan example, cross-category analyzer agent | Editable / copy-and-use |
 | `little-boy-film/` | Existing blueprint and research documentation: assets, production pipeline, research notes | Reference only — untouched |
-| `little-boy-film-templates/` | NEW reusable template system for any story: `scaffolds/` to copy, questionnaires, prompts, director plan example | Editable / copy-and-use |
+| `benhamin-f2f6b3e0/` | Researched project folder (Nevada 1955, concrete) | Reference only — untouched |
+| `anime-production/` | Researched project folder ([LOCATION]/[YEAR] placeholders) | Reference only — untouched |
+| `decretum/` | Researched project folder ([PLACE]/[YEAR] placeholders) | Reference only — untouched |
+| `seven-days/` | Researched project folder (placeholder-only scaffolds) | Reference only — untouched |
+| Repository root | 2 files (`README.md`, `AGENT.md`) | — |
 
 ## File Counts
 
 | Location | Files |
 |----------|-------|
+| `template/` | 53 files (prompts, questionnaire, scaffolds, agent, docs) |
 | `little-boy-film/` | 95 files (assets, production, research) |
-| `little-boy-film-templates/` | 46 files (prompts, questionnaire, scaffolds) |
-| Repository root | 1 file (`README.md`) |
-| **Total** | **142 files** |
+| `benhamin-f2f6b3e0/` | 64 files |
+| `anime-production/` | 64 files |
+| `decretum/` | 55 files |
+| `seven-days/` | 70 files |
+| Repository root | 2 files (`README.md`, `AGENT.md`) |
+| **Total** | **399 files** |
 
 ## Key Directories
+
+`template/` (template system — copy `scaffolds/` to start a new project)
+- `TEMPLATE_README.md` — full template documentation (5 steps)
+- `director_plan_output.md` — example fully instantiated director's plan (Little Boy)
+- `variables.schema.json` — JSON schema validating user-provided variables
+- `prompts/` — Jinja2 template library (`character_portrait.j2`, `environment_establishing.j2`, `prop_closeup.j2`, `style_frame.j2`, `i2v_shot.j2`, `prompts.yaml`, `rendered_shots.yaml`)
+- `questionnaire/` — `initial_prompt_parser.md`, `followup_questions.md`
+- `agent/cross_category_analyzer.md` — same-category prompt diff agent across projects
+- `scaffolds/` — `01_Characters`, `02_Environments`, `03_Props`, `04_Storyboard_Keyframes`, `05_Video_Motion_Notes`, `production`, `pipeline`
 
 `little-boy-film/` (reference — do not modify)
 - `assets/characters`, `assets/environments`, `assets/props_objects`, `assets/style_frames`, `assets/video_clips`
 - `production/01_Characters` … `production/05_Video_Motion_Notes`, `production/pipeline`
 - `research/`
 
-`little-boy-film-templates/` (template system — copy `scaffolds/` to start a new project)
-- `prompts/` — Jinja2 template library (`character_portrait.j2`, `environment_establishing.j2`, `prop_closeup.j2`, `style_frame.j2`, `i2v_shot.j2`, `prompts.yaml`, `rendered_shots.yaml`)
-- `questionnaire/` — `initial_prompt_parser.md`, `followup_questions.md`
-- `scaffolds/` — `01_Characters`, `02_Environments`, `03_Props`, `04_Storyboard_Keyframes`, `05_Video_Motion_Notes`, `production`, `pipeline`
-- `director_plan_output.md` — example fully instantiated director's plan (Little Boy)
-- `variables.schema.json` — JSON schema validating user-provided variables
-
 ## Quick Start
 
 ### 1. Copy the scaffolds folder
 
-Copy `scaffolds/` into a new project directory. Treat `little-boy-film-templates/` as the master template; do not modify it.
+Copy `scaffolds/` into a new project directory. Treat `template/` as the master template; do not modify it.
 
 ```bash
-cp -r little-boy-film-templates/scaffolds/ my-film/
+cp -r template/scaffolds/ my-film/
 ```
 
 ### 2. Answer the questionnaire
@@ -62,7 +73,7 @@ Open `my-film/questionnaire/followup_questions.md` and answer every prompt (7 se
 
 ### 3. Instantiate templates with your variables
 
-Replace every `{{variable_name}}` in the template files under `scaffolds/` — `scaffolds/04_Storyboard_Keyframes/shot_bible.yaml`, `scaffolds/05_Video_Motion_Notes/motion_directives.yaml`, `scaffolds/05_Video_Motion_Notes/sound_cue_sheet.md` — with your answered values. See `director_plan_output.md` for a fully instantiated example director's plan (Little Boy). The result is your project's locked creative + bible document.
+Replace every `{{variable_name}}` in the template files under `scaffolds/` — `scaffolds/04_Storyboard_Keyframes/shot_bible.yaml`, `scaffolds/05_Video_Motion_Notes/motion_directives.yaml`, `scaffolds/05_Video_Motion_Notes/sound_cue_sheet.md` — with your answered values. See `template/director_plan_output.md` for a fully instantiated example director's plan (Little Boy). The result is your project's locked creative + bible document.
 
 ### 4. Dry-run the pipeline
 
@@ -99,4 +110,4 @@ Once gates 1–3 pass, register each approved still as a Soul ID / Element, set 
 ## Rules
 
 - `little-boy-film/` is reference only. Do not edit, move, or delete anything under it.
-- `scaffolds/` is the only part of `little-boy-film-templates/` you copy into a new project.
+- `template/` is the master template. Do not edit it directly; copy `template/scaffolds/` into your new project and work there.
