@@ -1,0 +1,33 @@
+{#==============================================================================#
+  prop_closeup.j2 — reusable prop close-up prompt template
+  Adapted from the "Little Boy" ideology: stills-first, low-credit, style lock.
+
+  Render a hero prop close-up that locks material, era, lighting, focal length,
+  aperture, and macro detail. Props hint at the story hook — countdown objects,
+  military signage, starburst clocks, plastic accessories. Objects are
+  otherwise static, frozen anticipation.
+#==============================================================================#}
+
+{# Rendered variables:
+     {{prop_name}}     name of the prop (e.g. Countdown Object)
+     {{prop_type}}     type of prop (e.g. countdown_object)
+     {{material}}      material description (period-appropriate)
+     {{era}}           era / time period
+     {{lighting}}      lighting setup
+     {{focal_length}}  lens choice (e.g. 100mm macro)
+     {{aperture}}      f-stop (e.g. f/11)
+     {{macro}}         true | false — macro close-up
+     {{style_reference}} style keywords / style reference
+     {{negative_prompt}} what to avoid
+#}
+
+{#---------------------------------------------------------------------------#
+  ACTUAL TEMPLATE — render with the variables above.
+#---------------------------------------------------------------------------#}
+A close-up product shot of {{prop_name}}, a {{prop_type}} made of {{material}}, {{era}}, atomic-age retro sci-fi aesthetic. {{lighting}}. {{style_reference}}, photorealistic product photography, highly detailed, 8k, uncanny optimism underlined by dread.
+
+Camera: {% if macro %}macro, {% endif %}{{focal_length}}, {{aperture}}, slow push-in. Motion: subtle tension motion, objects otherwise static, frozen anticipation.
+
+--ar 16:9 --style raw --v 6
+
+Negative prompt: {{negative_prompt}}

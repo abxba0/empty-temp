@@ -1,0 +1,26 @@
+# Pipeline config — {{project_name}}
+
+# Higgsfield platform settings
+platform: "higgsfield"
+studio: "Cinema Studio"
+mode: "image-to-video"  # I2V only, never T2V for recurring characters
+
+# Credit gate
+credit_gate_enabled: true
+dry_run_default: true
+
+# Shot bible
+shot_bible_path: "production/shot_status.csv"
+asset_registry_path: "production/asset_registry.json"
+
+# Output
+export_path: "data/exports/final_master.mp4"
+fps: {{fps}}
+aspect_ratio: "{{aspect_ratio}}"
+resolution: "{{resolution}}"
+
+# Style reference
+style_reference: "{{style_reference}}"
+palette: {{palette}}
+lighting: "{{lighting}}"
+era: "{{era}}"

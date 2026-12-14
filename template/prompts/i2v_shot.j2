@@ -1,0 +1,32 @@
+{#==============================================================================#
+  i2v_shot.j2 — reusable image-to-video shot prompt template
+  Adapted from the "Little Boy" ideology: stills-first, low-credit, camera-led
+  motion with plastic stillness.
+
+  Render an image-to-video shot directive. The anchor still (Soul ID / reference
+  image) is locked first, then animated via image-to-video, one clip at a time,
+  only after the animatic is approved. Motion is camera-led with plastic
+  stillness — slow push-ins, static tripod shots, minimal atomic-age motion.
+#==============================================================================#}
+
+{# Rendered variables:
+     {{shot_description}} what happens in the shot
+     {{camera_move}}      camera movement directive
+     {{motion_strength}}  motion strength (0.0-1.0)
+     {{duration_s}}       clip duration in seconds
+     {{reference_image}}  anchor still / Soul ID to animate
+     {{style_reference}}  style keywords / style reference
+     {{negative_prompt}}  what to avoid
+#}
+
+{#---------------------------------------------------------------------------#
+  ACTUAL TEMPLATE — render with the variables above.
+#---------------------------------------------------------------------------#}
+Image-to-video: {{shot_description}}.
+Camera: {{camera_move}}.
+Motion strength: {{motion_strength}}.
+Duration: {{duration_s}}s.
+Reference image: {{reference_image}}.
+Style: {{style_reference}}.
+
+Negative: {{negative_prompt}}

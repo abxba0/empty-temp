@@ -1,0 +1,69 @@
+# Environment Anchors — {{project_name}}
+
+Template for environment anchor documentation. One entry per environment.
+Environment anchors lock architecture, location type, era, palette, and
+lighting so every establishing shot reads from the same locked world.
+
+Variable naming convention: {{camelCase}} or {{snake_case}}
+
+---
+
+environments:
+  # {{env_id}} — unique slug for this environment
+  - env_id: "{{env_id}}"
+    environment_name: "{{environment_name}}"
+    location_type: "{{location_type}}"
+    function_in_story: "{{function_in_story}}"
+    visual_signature: "{{visual_signature}}"
+    architecture: "{{architecture}}"
+    era: "{{era}}"
+    lighting: "{{lighting}}"
+    palette: "{{palette}}"
+    focal_length: "{{focal_length}}"
+    aperture: "{{aperture}}"
+    atmosphere: "{{atmosphere}}"
+    anachronism_check: "{{anachronism_check}}"
+    status: "{{status}}"
+    soul_id: "{{soul_id}}"
+    credit_tier: "{{credit_tier}}"
+
+  # Example (Little Boy — Desert Town):
+  #   env_id: "ENV_001"
+  #   environment_name: "Desert Town"
+  #   location_type: "army-built Nevada desert town"
+  #   function_in_story: "establishing shot, Main Street, town center"
+  #   visual_signature: "identical pastel ranch homes, white picket fences, desert encroaching"
+  #   architecture: "mid-century modern tract homes, flat roofs, Quonset huts, guard tower"
+  #   era: "1955"
+  #   lighting: "harsh midday desert sun, big sky, hard shadows"
+  #   palette: "pastel pink, mint, mustard, desert sand"
+  #   focal_length: "24mm"
+  #   aperture: "f/8"
+  #   atmosphere: "too-perfect model town dropped into the desert"
+  #   anachronism_check: "no flat screens, no modern clothing, no post-1955 tech"
+  #   status: "draft"
+  #   soul_id: "soul-ENV_001-001"
+  #   credit_tier: "Med"
+
+---
+
+## Anchor QC Gate
+
+Before registering an environment as a Soul ID / Element:
+
+- [ ] All architecture references {{era}} (no post-{{era}} buildings)
+- [ ] Palette matches project.palette (no drift)
+- [ ] Lighting matches {{lighting}} (constant direction/temperature)
+- [ ] Focal length matches {{focal_length}} (24-28mm for wides)
+- [ ] Aperture matches {{aperture}} (f/8 for wides)
+- [ ] Generated at 1K draft, QC-passed at 100% zoom
+- [ ] Upscaled to 2K hero, registered as {{soul_id}}
+
+---
+
+## Instantiation checklist
+
+- [ ] Replace all {{variables}} with project values
+- [ ] Duplicate the `environments` list entry for each additional environment
+- [ ] Confirm each environment passes the Anchor QC Gate
+- [ ] Confirm each environment has a unique {{soul_id}}

@@ -1,0 +1,31 @@
+{#==============================================================================#
+  environment_establishing.j2 — reusable environment establishing prompt template
+  Adapted from the "Little Boy" ideology: stills-first, low-credit, style lock.
+
+  Render an environment establishing shot that locks architecture, location
+  type, era, palette, and lighting. The world reads as "too perfect" — a model
+  set dropped into the desert, with desert encroaching at the frame edges.
+#==============================================================================#}
+
+{# Rendered variables:
+     {{environment_name}} name of the environment (e.g. Desert Town)
+     {{location_type}}    type of location (e.g. army-built desert town)
+     {{architecture}}     architecture description (era-appropriate)
+     {{era}}              era / time period
+     {{lighting}}         lighting setup
+     {{palette}}          color palette
+     {{camera}}           camera directive (e.g. slow drone push-in)
+     {{focal_length}}     lens choice (e.g. 24mm)
+     {{aperture}}         f-stop (e.g. f/8)
+     {{style_reference}}  style keywords / style reference
+     {{negative_prompt}}  what to avoid
+#}
+
+{#---------------------------------------------------------------------------#
+  ACTUAL TEMPLATE — render with the variables above.
+#---------------------------------------------------------------------------#}
+Establishing shot of {{environment_name}}, a {{location_type}}, {{era}}, retro-futuristic atomic-age aesthetic. {{architecture}}. {{lighting}}. Color palette: {{palette}}. Cinematic lighting, shot on {{camera}}, {{focal_length}}, {{aperture}}, {{style_reference}}, highly detailed, sharp focus.
+
+--ar 16:9 --style raw --v 6
+
+Negative prompt: {{negative_prompt}}

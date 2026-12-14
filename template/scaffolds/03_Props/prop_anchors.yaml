@@ -1,0 +1,64 @@
+# Prop Anchors — {{project_name}}
+
+Template for prop anchor documentation. One entry per prop. Prop anchors lock
+material, era, lighting, focal length, aperture, and macro detail so every
+prop close-up reads from the same locked object.
+
+Variable naming convention: {{camelCase}} or {{snake_case}}
+
+---
+
+props:
+  # {{prop_id}} — unique slug for this prop
+  - prop_id: "{{prop_id}}"
+    prop_name: "{{prop_name}}"
+    prop_type: "{{prop_type}}"
+    material: "{{material}}"
+    era: "{{era}}"
+    lighting: "{{lighting}}"
+    focal_length: "{{focal_length}}"
+    aperture: "{{aperture}}"
+    macro: {{macro}}
+    dread_signal: "{{dread_signal}}"
+    status: "{{status}}"
+    soul_id: "{{soul_id}}"
+    credit_tier: "{{credit_tier}}"
+
+  # Example (Little Boy — Countdown Object):
+  #   prop_id: "PROP_001"
+  #   prop_name: "Countdown Object"
+  #   prop_type: "countdown_object"
+  #   material: "printed atomic-age graphic card / bomb-style countdown ticker"
+  #   era: "1955"
+  #   lighting: "neutral studio pastel"
+  #   focal_length: "100mm"
+  #   aperture: "f/11"
+  #   macro: true
+  #   dread_signal: "countdown to the atomic test"
+  #   status: "draft"
+  #   soul_id: "soul-PROP_001-001"
+  #   credit_tier: "Low"
+
+---
+
+## Anchor Registration Plan
+
+Before registering a prop as a Soul ID / Element:
+
+- [ ] Material matches {{material}} (period-appropriate)
+- [ ] Era matches {{era}} (no post-{{era}} design)
+- [ ] Lighting matches {{lighting}} (constant within scene)
+- [ ] Macro setting matches {{macro}} (true for detail shots)
+- [ ] Focal length matches {{focal_length}} (100mm for macro props)
+- [ ] Aperture matches {{aperture}} (f/11 for macro props)
+- [ ] Generated at 1K draft, QC-passed at 100% zoom
+- [ ] Upscaled to 2K hero, registered as {{soul_id}}
+
+---
+
+## Instantiation checklist
+
+- [ ] Replace all {{variables}} with project values
+- [ ] Duplicate the `props` list entry for each additional prop
+- [ ] Confirm each prop passes QC before registration
+- [ ] Confirm each prop has a unique {{soul_id}}

@@ -1,0 +1,63 @@
+{
+  "project": "{{project_name}}",
+  "version": "1.0",
+  "setting": "{{setting}}",
+  "assets": {
+    "CHAR_001": {
+      "template": "character_portrait",
+      "credit_tier": "Low",
+      "status": "draft",
+      "soul_id": null,
+      "character_name": "{{hero_character}}",
+      "role": "Protagonist",
+      "wardrobe": "{{wardrobe}}",
+      "skin_material": "{{skin_material}}",
+      "expression": "{{expression}}",
+      "focal_length": "{{focal_length}}",
+      "aperture": "{{aperture}}",
+      "lighting": "{{lighting}}",
+      "palette": "{{palette}}",
+      "style_reference": "{{style_reference}}",
+      "negative_prompt": "{{negative_prompt}}"
+    },
+    "ENV_001": {
+      "template": "environment_establishing",
+      "credit_tier": "Med",
+      "status": "draft",
+      "soul_id": null,
+      "environment_name": "Desert Town",
+      "location_type": "{{location_type}}",
+      "architecture": "{{architecture}}",
+      "era": "{{era}}",
+      "lighting": "{{lighting}}",
+      "palette": "{{palette}}",
+      "camera": "{{camera}}",
+      "focal_length": "{{focal_length}}",
+      "aperture": "{{aperture}}",
+      "style_reference": "{{style_reference}}",
+      "negative_prompt": "{{negative_prompt}}"
+    },
+    "PROP_001": {
+      "template": "prop_closeup",
+      "credit_tier": "Low",
+      "status": "draft",
+      "soul_id": null,
+      "prop_name": "Countdown Object",
+      "prop_type": "countdown_object",
+      "material": "{{material}}",
+      "era": "{{era}}",
+      "lighting": "{{lighting}}",
+      "focal_length": "{{focal_length}}",
+      "aperture": "{{aperture}}",
+      "macro": true,
+      "style_reference": "{{style_reference}}",
+      "negative_prompt": "{{negative_prompt}}"
+    }
+  },
+  "credit_gate": {
+    "gate_a_mvp_stills_qc": false,
+    "gate_b_animatic_approved": false,
+    "gate_c_soul_ids_registered": false,
+    "gate_open": false
+  }
+}

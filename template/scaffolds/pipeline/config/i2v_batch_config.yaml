@@ -1,0 +1,8 @@
+# I2V batch config — {{project_name}}
+
+max_takes_per_shot: 10
+keep_ratio: 0.1
+credit_budget_per_shot: null  # TBD — Higgsfield per-clip cost not yet published
+dry_run: true
+one_shot_at_a_time: true
+credit_gate_enforced: true

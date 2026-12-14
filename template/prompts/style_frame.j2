@@ -1,0 +1,28 @@
+{#==============================================================================#
+  style_frame.j2 — reusable style frame / keyframe prompt template
+  Adapted from the "Little Boy" ideology: stills-first, low-credit, style lock.
+
+  Render a style frame / keyframe reference that locks palette, lighting,
+  camera movement, and style keywords. Used to composite storyboard keyframes
+  in Cinema Studio Image Mode and to export PNG keyframes for the free animatic.
+#==============================================================================#}
+
+{# Rendered variables:
+     {{frame_name}}      name of the frame (e.g. town_establishing)
+     {{subject}}         subject of the frame
+     {{era}}             era / time period
+     {{lighting}}        lighting setup
+     {{palette}}         color palette
+     {{camera_movement}} camera movement directive
+     {{style_keywords}}  style keywords / style reference
+     {{negative_prompt}} what to avoid
+#}
+
+{#---------------------------------------------------------------------------#
+  ACTUAL TEMPLATE — render with the variables above.
+#---------------------------------------------------------------------------#}
+A {{era}} {{style_keywords}} style frame of {{subject}}. {{lighting}}. Color palette: {{palette}}. {{camera_movement}}, stately unhurried pace, ease-in and ease-out. Highly detailed, sharp focus, cinematic.
+
+--ar 16:9 --style raw --v 6
+
+Negative prompt: {{negative_prompt}}

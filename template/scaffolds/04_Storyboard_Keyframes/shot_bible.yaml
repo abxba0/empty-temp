@@ -1,0 +1,127 @@
+# =============================================================================
+# Shot Bible Template — parameterized for any AI video project
+# Adapted from the "Little Boy" ideology: stills-first, zero video credits
+# until the animatic is approved, era-locked aesthetic, plastic-vs-real human
+# contrast, and a fixed shot count (Little Boy uses 12 shots).
+#
+# Usage: copy this file into a project's storyboard folder, replace every
+# {{variable_name}} with project values, then fill in shots and consistency
+# rules. Concrete Little Boy examples appear as "#" comments for reference.
+# This file is a template — {{placeholders}} are not valid parsed YAML until
+# substituted.
+# =============================================================================
+
+metadata:
+  # {{project_name}} — short slug used in file naming, gate docs, and exports
+  project: "{{project_name}}"
+  # version — pipeline iteration, e.g. "1.0"
+  version: "1.0"
+  # {{setting}} — time, place, and world premise in one line
+  setting: "{{setting}}"
+  # {{hook}} — one-sentence emotional premise / logline
+  hook: "{{hook}}"
+  # {{aesthetic}} — film stock, era, texture, and material logic
+  aesthetic: "{{aesthetic}}"
+  # {{target_runtime_s}} — total target runtime in seconds
+  target_runtime_s: {{target_runtime_s}}
+  # {{clip_duration_s}} — default per-clip duration in seconds
+  clip_duration_s: {{clip_duration_s}}
+  # {{duration_note}} — duration-planning note
+  note: "{{duration_note}}"
+
+style_reference:
+  # {{style_keywords}} — generation / style-frame keywords used across prompts
+  keywords:
+    - "{{style_keyword_1}}"
+    - "{{style_keyword_2}}"
+    - "{{style_keyword_n}}"
+  # {{palette}} — color palette swatches (town/family vs. military vs. climax)
+  palette:
+    - "{{palette_1}}"
+    - "{{palette_2}}"
+    - "{{palette_n}}"
+  # {{lighting}} — key lighting description for the whole film
+  lighting: "{{lighting}}"
+  # {{era_lock}} — technology / era constraint, e.g. "1955 technology only"
+  era_lock: "{{era_lock}}"
+
+shots:
+  # Per-shot entry. Repeat this block once per shot (Little Boy uses 12 shots).
+  # {{shot_id}} — unique shot identifier (integer or slug)
+  - shot_id: {{shot_id}}
+    # {{scene}} — scene number the shot belongs to
+    scene: {{scene}}
+    # {{shot_type}} — shot size / type, e.g. Establishing, ECU, MS, WS
+    shot_type: "{{shot_type}}"
+    # {{description}} — one-line visual description of the shot
+    description: "{{description}}"
+    # {{camera}} — camera setup and move
+    camera: "{{camera}}"
+    # {{focal_length}} — lens focal length (null for graphics / title cards)
+    focal_length: {{focal_length}}
+    # {{aperture}} — f-stop (null for graphics / title cards)
+    aperture: {{aperture}}
+    # {{lighting}} — lighting setup for the shot
+    lighting: "{{lighting}}"
+    # {{characters}} — list of characters present in the shot
+    characters:
+      - "{{character_1}}"
+      - "{{character_n}}"
+    # {{environment}} — environment anchor id or name
+    environment: {{environment}}
+    # {{props}} — list of props in the shot
+    props:
+      - "{{prop_1}}"
+      - "{{prop_n}}"
+    # {{motion_strength}} — motion strength 0.0 (still) to 1.0 (high motion)
+    motion_strength: {{motion_strength}}
+    # {{duration_s}} — clip duration in seconds
+    duration_s: {{duration_s}}
+    # {{style_frame_ref}} — reference style frame id
+    style_frame_ref: "{{style_frame_ref}}"
+    # {{reference_image}} — source still id or null until approved/registered
+    reference_image: {{reference_image}}
+    # {{prompt}} — full image-to-video / image generation prompt
+    prompt: |
+      {{prompt}}
+    # {{negative_prompt}} — negative generation prompt
+    negative_prompt: |
+      {{negative_prompt}}
+    # {{seed}} — generation seed (integer or null)
+    seed: {{seed}}
+    # {{status}} — production status
+    status: "{{status}}"
+    # {{qc_passed}} — whether the shot's still passed QC
+    qc_passed: {{qc_passed}}
+
+consistency_rules:
+  # Consistency rules section — one entry per visual element that must remain
+  # consistent across the whole film. Add as many rules as needed.
+  - element: "{{element_1}}"
+    rule: "{{rule_1}}"
+  - element: "{{element_2}}"
+    rule: "{{rule_2}}"
+  - element: "{{element_3}}"
+    rule: "{{rule_3}}"
+  - element: "{{element_4}}"
+    rule: "{{rule_4}}"
+  - element: "{{element_5}}"
+    rule: "{{rule_5}}"
+
+# ---------------------------------------------------------------------------
+# Little Boy 12-shot example (as comments, for reference only).
+# Concrete values from the Little Boy production shot_bible.yaml.
+# ---------------------------------------------------------------------------
+# 1  | scene 1 | Establishing | Wide of desert town, military convoy | 24mm | f/8 | 0.4 | 6s | storyboarded
+# 2  | scene 1 | Porch        | Plastic family waves, frozen smiles   | 35mm | f/5.6 | 0.25 | 5s | storyboarded
+# 3  | scene 1 | Dinner       | Family at table, unnerving cheer      | 35mm | f/5.6 | 0.3 | 5s | storyboarded
+# 4  | scene 1 | Officer CU   | Military liaison, grave expression    | 85mm | f/2.8 | 0.35 | 4s | storyboarded
+# 5  | scene 1 | Checkpoint   | MP at gate, desert beyond             | 35mm | f/8 | 0.4 | 4s | storyboarded
+# 6  | scene 1 | Bunker       | Scientists watching instruments       | 35mm | f/5.6 | 0.45 | 5s | storyboarded
+# 7  | scene 1 | TV test pattern | Living room TV with static            | 50mm | f/5.6 | 0.2 | 4s | storyboarded
+# 8  | scene 1 | Lemonade CU  | Condensation-less glass, plastic hand | 100mm| f/11 | 0.15 | 4s | storyboarded
+# 9  | scene 1 | Horizon      | Mushroom cloud flash on desert        | 24mm | f/8 | 0.6 | 6s | storyboarded
+# 10 | scene 1 | Countdown    | "Tomorrow is the big day" graphic     | null | null | 0.5 | 4s | storyboarded
+# 11 | scene 1 | Reaction     | Family watching the flash, smiles intact | 50mm | f/4 | 0.3 | 5s | storyboarded
+# 12 | scene 1 | End          | Fade to pastel white / test pattern   | null | null | 0.2 | 4s | storyboarded
+# ---------------------------------------------------------------------------

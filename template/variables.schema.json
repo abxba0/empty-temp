@@ -1,0 +1,151 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Reusable AI Video Template Variables",
+  "description": "JSON Schema validating user-provided variables for the reusable AI video template system. Distilled from cross-analysis of benhamin-f2f6b3e0, anime-production, decretum, little-boy-film, and seven-days. Stills-first, low-credit. The `project` field is a free string (not a const) so the schema works for any project.",
+  "type": "object",
+  "required": [
+    "project_name", "setting", "era", "aesthetic", "palette", "lighting",
+    "style_reference", "target_runtime_s", "clip_duration_s", "aspect_ratio",
+    "fps", "resolution", "credit_tier", "motion_strength_range", "hook"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "project_name": {
+      "type": "string",
+      "description": "Name of the AI video project (used in file naming, credits, Soul ID registry).",
+      "example": "little-boy"
+    },
+    "setting": {
+      "type": "string",
+      "description": "Place and time period of the story.",
+      "example": "Nevada, 1955 — army-built desert town, plastic families"
+    },
+    "era": {
+      "type": "string",
+      "description": "Era lock; period technology only (no flat screens, no modern clothing).",
+      "example": "1955"
+    },
+    "aesthetic": {
+      "type": "string",
+      "description": "Overall visual style / aesthetic description.",
+      "example": "1950s Kodachrome/Technicolor, atomic-age retro sci-fi, pastel desert palette, waxy plastic skin"
+    },
+    "hook": {
+      "type": "string",
+      "description": "Story hook / dramatic irony (the countdown beat that drives the film).",
+      "example": "Tomorrow is the big day — an atomic test"
+    },
+    "palette": {
+      "type": "array",
+      "description": "Color palette used across the film (pastel desert palette).",
+      "items": {
+        "type": "string"
+      },
+      "minItems": 1,
+      "example": ["pastel pink", "mint", "mustard", "desert sand", "army olive"]
+    },
+    "lighting": {
+      "type": "string",
+      "description": "Key lighting scheme; constant within a scene.",
+      "example": "Harsh midday sun + golden hour 'tomorrow' beat; atomic flash as key light for climax"
+    },
+    "style_reference": {
+      "type": "string",
+      "description": "Style reference / style keywords applied to every template.",
+      "example": "1950s Kodachrome, Technicolor, mid-century modern, atomic-age retro sci-fi, pastel desert palette, matte finishes, Civil Defense aesthetic, 35mm film grain, Ektachrome look"
+    },
+    "target_runtime_s": {
+      "type": "integer",
+      "description": "Target total runtime of the finished film in seconds.",
+      "minimum": 1,
+      "example": 40
+    },
+    "clip_duration_s": {
+      "type": "integer",
+      "description": "Per-clip duration in seconds (Little Boy uses 4-6s clips).",
+      "minimum": 1,
+      "maximum": 10,
+      "example": 5
+    },
+    "aspect_ratio": {
+      "type": "string",
+      "description": "Output aspect ratio (e.g. 16:9 cinematic, 3:4 portrait).",
+      "example": "16:9"
+    },
+    "fps": {
+      "type": "integer",
+      "description": "Frames per second.",
+      "minimum": 1,
+      "example": 24
+    },
+    "resolution": {
+      "type": "string",
+      "description": "Output resolution (1K draft / 2K hero).",
+      "example": "2K hero"
+    },
+    "credit_tier": {
+      "type": "string",
+      "description": "Credit tier for the asset: Low, Med, or High.",
+      "enum": ["Low", "Med", "High"],
+      "example": "Low"
+    },
+    "motion_strength_range": {
+      "type": "object",
+      "description": "Allowed motion strength range (min/max) for I2V shots.",
+      "required": ["min", "max"],
+      "additionalProperties": false,
+      "properties": {
+        "min": {
+          "type": "number",
+          "description": "Minimum motion strength (0.0-1.0).",
+          "minimum": 0,
+          "maximum": 1,
+          "example": 0.2
+        },
+        "max": {
+          "type": "number",
+          "description": "Maximum motion strength (0.0-1.0).",
+          "minimum": 0,
+          "maximum": 1,
+          "example": 0.6
+        }
+      },
+      "example": {
+        "min": 0.2,
+        "max": 0.6
+      }
+    },
+    "wardrobe": {
+      "type": "string",
+      "description": "Period clothing description for the hero character.",
+      "example": "short-sleeve button-up shirt with a geometric rocket-and-atom print"
+    },
+    "skin_material": {
+      "type": "string",
+      "description": "Skin material: waxy_plastic (plastic family) or normal_human (military/scientists).",
+      "enum": ["waxy_plastic", "normal_human"],
+      "example": "waxy_plastic"
+    },
+    "expression": {
+      "type": "string",
+      "description": "Facial expression: permanent_smile (plastic family) or grave (military/scientists).",
+      "enum": ["permanent_smile", "grave", "neutral"],
+      "example": "permanent_smile"
+    },
+    "focal_length": {
+      "type": "string",
+      "description": "Lens focal length for the hero character portrait.",
+      "example": "85mm close-ups; 35-50mm mediums"
+    },
+    "aperture": {
+      "type": "string",
+      "description": "f-stop for the hero character portrait.",
+      "example": "f/2.8"
+    },
+    "negative_prompt": {
+      "type": "string",
+      "description": "Things to exclude from generation.",
+      "example": "modern clothing, flat screens, anime, CGI"
+    }
+  }
+}

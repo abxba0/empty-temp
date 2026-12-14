@@ -1,0 +1,33 @@
+{#==============================================================================#
+  character_portrait.j2 — reusable character portrait prompt template
+  Adapted from the "Little Boy" ideology: stills-first, low-credit, character
+  consistency, style lock.
+
+  Render a hero character portrait that locks skin material, smile logic,
+  wardrobe, focal length, and aperture. Plastic family uses waxy_plastic skin
+  with a permanent too-wide painted smile (never reaches the eyes). Real humans
+  (military / scientists) use normal_human skin with a grave expression.
+#==============================================================================#}
+
+{# Rendered variables:
+     {{character_name}}   name of the character (e.g. The Little Boy)
+     {{role}}             narrative role (e.g. Protagonist / title character)
+     {{wardrobe}}         period clothing description (era lock)
+     {{skin_material}}    waxy_plastic | normal_human
+     {{expression}}       permanent_smile | grave | neutral
+     {{focal_length}}     lens choice (e.g. 85mm close-ups)
+     {{aperture}}         f-stop (e.g. f/2.8)
+     {{lighting}}         lighting setup
+     {{palette}}          color palette
+     {{style_reference}}  style keywords / style reference
+     {{negative_prompt}}  what to avoid
+#}
+
+{# -------------------------------------------------------------------------- #
+  ACTUAL TEMPLATE — render with the variables above.
+#---------------------------------------------------------------------------#}
+A close-up portrait of {{character_name}}, {{role}}, wearing {{wardrobe}}, {{skin_material}} skin, {{expression}}. Background: {{lighting}}, saturated {{palette}} colors, slight film grain, cinematic {{focal_length}} look, {{aperture}}, retro-futuristic {{era}} {{aesthetic}}, {{style_reference}}, highly detailed, 8k, photorealistic, uncanny valley charm.
+
+--ar 3:4 --style raw --v 6
+
+Negative prompt: {{negative_prompt}}

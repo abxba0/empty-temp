@@ -1,0 +1,50 @@
+# Storyboard Composites — {{project_name}}
+
+Template for storyboard composite documentation. Lists each keyframe with
+blocking, composited elements, lighting, mood, and style frame reference.
+
+Variable naming convention: {{camelCase}} or {{snake_case}}
+
+---
+
+composites:
+  # {{kf_id}} — unique keyframe identifier
+  - kf_id: "{{kf_id}}"
+    shot_id: "{{shot_id}}"
+    scene: {{scene}}
+    shot_type: "{{shot_type}}"
+    description: "{{description}}"
+    focal_length: {{focal_length}}
+    aperture: {{aperture}}
+    lighting: "{{lighting}}"
+    mood: "{{mood}}"
+    composited_elements: "{{composited_elements}}"
+    style_frame_ref: "{{style_frame_ref}}"
+    blocking: "{{blocking}}"
+    zero_video_credits: true
+    status: "{{status}}"
+
+  # Example (Little Boy — KF_001):
+  #   kf_id: "KF_001"
+  #   shot_id: "SH_001"
+  #   scene: 1
+  #   shot_type: "Establishing"
+  #   description: "Wide of desert town, military convoy"
+  #   focal_length: "24mm"
+  #   aperture: "f/8"
+  #   lighting: "Harsh midday desert sun"
+  #   mood: "Dread beneath cheer"
+  #   composited_elements: "ENV_001 Desert Town + military convoy"
+  #   style_frame_ref: "SF_001"
+  #   blocking: "Convoy center frame, desert at edges"
+  #   zero_video_credits: true
+  #   status: "composited"
+
+---
+
+## Instantiation checklist
+
+- [ ] Replace all {{variables}} with project values
+- [ ] Duplicate the composite block for each keyframe
+- [ ] All composited elements reference locked Soul IDs / Elements
+- [ ] Zero video credits used for composites
