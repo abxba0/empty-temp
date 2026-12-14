@@ -183,4 +183,14 @@ Your story can be anything — sci-fi, horror, period drama, commercial, music v
 
 ---
 
+## Higgsfield Skills & MCP
+
+- **Higgsfield Skills:** https://github.com/higgsfield-ai/skills/  
+  Community-contributed skills and templates for Higgsfield AI workflows. Relevant for extending the reusable template system with additional project types, prompt libraries, and production patterns.
+
+- **Higgsfield MCP:** https://higgsfield.ai/mcp  
+  Model Context Protocol server for Higgsfield. Enables AI agents to interact directly with Higgsfield platform resources (Soul IDs / Elements, image-to-video generation, style references, shot management) through a standardized MCP interface.
+
+---
+
 *End of guide. Provide your initial story prompt to begin.*
