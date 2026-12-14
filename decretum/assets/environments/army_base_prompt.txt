@@ -1,0 +1,15 @@
+IMAGE PROMPT
+Establishing shot of a [YEAR] U.S. Army installation in the [PLACE] desert. Military base structures: long low-slung barracks with corrugated metal siding, Quonset-style hangars, canvas tent city, chain-link fences, watchtowers, motor pools with jeeps and trucks parked in neat rows, ammunition bunkers half-buried in the sand. Desert barracks with sandbags, sand-colored uniforms hanging on clotheslines, military vehicles, coiled barbed wire, American flags on flagpoles. Dusty earth, sparse desert scrub, distant mountain ridgeline under a pale blue sky. Atomic-age military aesthetic, utilitarian, functional, postwar Cold War optimism. Color palette: olive drab, khaki, tan, dust gray, faded red-white-blue. Shot on 35mm film, documentary photography, sharp detail, cinematic composition.
+
+VIDEO PROMPT
+Establishing shot of the army base, slow pan left to right across the barracks and hangars. Camera travels on a tracking dolly parallel to the rows of buildings. Fine desert dust kicked up by a gentle wind, swirling around tent flaps and vehicle tires. Harsh noon sunlight creating stark shadows under eaves and hangar doors. Occasional military truck engine idling in the distance, exhaust plume drifting. Heat haze rising from the metal roofs. Slight camera drift, handheld documentary feel, 24 fps, warm vintage color grade.
+
+NEGATIVE PROMPT
+Modern military equipment, drones, tanks, helicopters, contemporary weapons, night vision, camouflage patterns (modern digital), ruins, battle damage, burning, smoke, fire, soldiers in combat gear, realistic gore, rain, snow, fog, lush greenery, mountains in foreground, futuristic architecture, low resolution, blur, artifacts, deformed structures.
+
+SUGGESTED SETTINGS
+Aspect ratio: 16:9 (cinematic)
+Model: Higgsfield.ai video model (motion-optimized)
+Motion strength: moderate-low (2-3/5)
+Camera: slow tracking pan, 24 fps
+Lighting: harsh midday sun, high contrast shadows

@@ -1,0 +1,1 @@
+../../assets/characters/character_consistency_notes.txt

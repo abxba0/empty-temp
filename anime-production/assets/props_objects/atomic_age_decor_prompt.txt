@@ -1,0 +1,18 @@
+IMAGE PROMPT
+A close-up product shot of [YEAR]s atomic-age decor arranged on a Formica tabletop: a starburst clock with gold-tipped sprays and pastel face, boomerang-shaped wall sculpture, atom-model mobile with chrome spheres, Eames-style molded plywood side table, pastel ceramic lamp with atomic glaze. Colors: mint green, pale pink, turquoise, buttercup yellow, avocado, charcoal gray, brass. Materials: chrome, Formica, vinyl, molded plastic, textured ceramic. Hard studio lighting with sharp specular highlights, shallow depth of field, macro detail on starburst clock numerals and boomerang edges. Retro-futuristic [YEAR]s optimism, [LOCATION] atomic desert town interior, cinematic product photography, 8k, highly detailed, Kodachrome palette.
+
+VIDEO PROMPT
+Slow camera push-in (dolly) toward the starburst clock and boomerang decor. Secondary motion: the atom-model mobile rotates very slowly on its axis, chrome spheres catching shifting light, dust motes floating in a sunbeam, specular reflections drifting across chrome surfaces as the camera moves. Objects otherwise static, frozen in [YEAR]s perfection. Shallow depth of field racks slightly from boomerang to clock face. Slow cinematic pace, atomic-age color grade, unreal stillness.
+
+NEGATIVE PROMPT
+Modern decor, minimalism, Scandinavian design, mid-century modern beyond [YEAR], wood-heavy rustic, industrial exposed brick, neon signage, LED lighting, smart devices, screens, wires, cables, clutter, asymmetrical composition, motion blur, character movement, talking, blinking, low resolution, grain, handheld shake, dark moody lighting, noir shadows, rain, outdoor weathering, rust, peeling paint.
+
+SUGGESTED SETTINGS
+Model: Midjourney v6 / Runway Gen-3 / Luma Dream Machine
+Aspect ratio: 16:9 (image), 16:9 or 9:16 (video)
+Stylize: 300 (Midjourney)
+Motion strength: 2-4 (very slow object motion)
+Camera: Macro, 50mm-85mm equivalent, slow dolly-in
+Lighting: Hard studio specular, bright [YEAR]s interior daylight
+Color grade: Kodachrome [YEAR], pastel atomic-age palette
+Seed: fixed per decor set for color consistency

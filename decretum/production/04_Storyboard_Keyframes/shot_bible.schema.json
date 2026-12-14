@@ -1,0 +1,102 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Decretum Shot Bible",
+  "description": "Structured shot bible for the Decretum AI video production pipeline (Higgsfield AI). Source of truth: research/film_analysis.md Sections 4-6.",
+  "type": "object",
+  "required": ["metadata", "style_reference", "shots", "consistency_rules"],
+  "additionalProperties": false,
+  "properties": {
+    "metadata": {
+      "type": "object",
+      "required": ["project", "version", "setting", "hook", "aesthetic", "target_runtime_s", "clip_duration_s"],
+      "additionalProperties": true,
+      "properties": {
+        "project": { "type": "string", "const": "decretum" },
+        "version": { "type": "string" },
+        "setting": { "type": "string" },
+        "hook": { "type": "string" },
+        "aesthetic": { "type": "string" },
+        "target_runtime_s": { "type": "integer", "minimum": 1 },
+        "clip_duration_s": { "type": "integer", "minimum": 1, "maximum": 10 }
+      }
+    },
+    "style_reference": {
+      "type": "object",
+      "required": ["keywords", "palette", "lighting", "era_lock"],
+      "additionalProperties": false,
+      "properties": {
+        "keywords": {
+          "type": "array",
+          "items": { "type": "string" },
+          "minItems": 1
+        },
+        "palette": {
+          "type": "array",
+          "items": { "type": "string" },
+          "minItems": 1
+        },
+        "lighting": { "type": "string" },
+        "era_lock": { "type": "string" }
+      }
+    },
+    "shots": {
+      "type": "array",
+      "minItems": 12,
+      "maxItems": 12,
+      "items": {
+        "type": "object",
+        "required": [
+          "shot_id", "scene", "shot_type", "description", "camera", "focal_length",
+          "aperture", "lighting", "characters", "environment", "props",
+          "motion_strength", "duration_s", "style_frame_ref", "reference_image",
+          "prompt", "negative_prompt", "seed", "status", "qc_passed"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "shot_id": { "type": "integer", "minimum": 1, "maximum": 12 },
+          "scene": { "type": "integer", "minimum": 1 },
+          "shot_type": { "type": "string", "minLength": 1 },
+          "description": { "type": "string", "minLength": 1 },
+          "camera": { "type": "string", "minLength": 1 },
+          "focal_length": { "type": ["string", "null"] },
+          "aperture": { "type": ["string", "null"] },
+          "lighting": { "type": "string", "minLength": 1 },
+          "characters": {
+            "type": "array",
+            "items": { "type": "string" }
+          },
+          "environment": { "type": ["string", "null"] },
+          "props": {
+            "type": "array",
+            "items": { "type": "string" }
+          },
+          "motion_strength": { "type": "number", "minimum": 0, "maximum": 1 },
+          "duration_s": { "type": "integer", "minimum": 4, "maximum": 6 },
+          "style_frame_ref": { "type": "string", "minLength": 1 },
+          "reference_image": { "type": ["string", "null"] },
+          "prompt": { "type": "string", "minLength": 1 },
+          "negative_prompt": { "type": "string", "minLength": 1 },
+          "seed": { "type": ["integer", "null"] },
+          "status": {
+            "type": "string",
+            "enum": ["storyboarded", "animatic_approved", "video_generated", "edited", "final"]
+          },
+          "qc_passed": { "type": "boolean" }
+        }
+      }
+    },
+    "consistency_rules": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["element", "rule"],
+        "additionalProperties": false,
+        "properties": {
+          "element": { "type": "string", "minLength": 1 },
+          "rule": { "type": "string", "minLength": 1 }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{# i2v_shot.j2 — Higgsfield image-to-video shot template
+   "Benhamin" AI film — [SETTING: LOCATION, YEAR], atomic-age retro sci-fi
+   Variables:
+     shot_description description of the shot content
+     camera_move      camera movement (slow drone push-in, static tripod, slow dolly-in, etc.)
+     motion_strength  motion strength (0.0-1.0, low for plastic figures)
+     duration_s       clip duration in seconds
+     reference_image  input frame / keyframe / Soul ID reference
+     style_reference  style reference image / description
+     negative_prompt  things to avoid
+#}
+{{ shot_description }}. {{ camera_move }}. Motion strength: {{ motion_strength }}. Duration: {{ duration_s }}s.
+Reference image: {{ reference_image }}. {{ style_reference }}.
+
+NEGATIVE PROMPT:
+{{ negative_prompt }}

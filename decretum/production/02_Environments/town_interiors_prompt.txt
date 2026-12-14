@@ -1,0 +1,1 @@
+../../assets/environments/town_interiors_prompt.txt

@@ -1,0 +1,102 @@
+metadata:
+  project: "anime-production"
+  version: "1.0"
+  setting: "[LOCATION], [YEAR] — army-built desert town, plastic families"
+  phase: "Wave 2 Sub-task 2 — environment anchor still definitions"
+  scope: "Stills only — zero video credits spent in this phase"
+  sources:
+    - "research/film_analysis.md §2 Environments (§2.1 The Desert Town, §2.2 Key Locations)"
+    - "production/04_Storyboard_Keyframes/storyboard_matrix.md PART A (base elements ENV_001–ENV_006)"
+    - "production/02_Environments/README.md and ENVIRONMENT_MAPPING.md"
+  status_note: "All environment anchors are draft definitions; no images generated in this phase."
+
+environments:
+  - id: ENV_001
+    name: "[Setting] Town"
+    function_in_story: "Establishing shot of the army-built desert town — the fake world, '[placeholder hook]'"
+    visual_signature: "Radial/grid suburban plan dropped into the desert; identical pastel ranch homes, white picket fences, manicured lawns, Quonset huts, guard towers, barbed wire at the perimeter; desert encroaching at frame edges; harsh midday sun, big sky, hard shadows"
+    focal_length: "24mm"
+    aperture: "f/8"
+    lighting: "Harsh desert sun, big sky, hard shadows, warm highlight roll-off"
+    palette: "Pastel desert — mint, peach, pale yellow, sky blue; sand and ochre for the surrounding desert"
+    architecture: "Mid-century modern tract housing + military utilitarian (Quonset huts, guard towers); identical ranch-style homes, white picket fences, radial/grid plan"
+    atmosphere: "Too perfect — no dust on the lawns, no cracked paint; the desert encroaches at the edges of frame (tumbleweeds beyond the fence)"
+    anachronism_check: "[YEAR] era lock — [YEAR] technology only; no flat screens, modern clothing, contemporary signage, or modern vehicles"
+    status: "draft"
+    soul_id: null
+    credit_tier: "Med"
+
+  - id: ENV_002
+    name: "Model Home Interior"
+    function_in_story: "Family dinner scene; plastic perfection — the model home kitchen/living room where the plastic family eats"
+    visual_signature: "Pastel furniture, Formica table, rotary phone, black-and-white TV with test pattern in the background; no condensation, no crumbs; plastic perfection; warm interior pastel glow"
+    focal_length: "35mm"
+    aperture: "f/5.6"
+    lighting: "Warm interior pastel glow — practical test-pattern TV glow plus warm overhead interior light, no fill"
+    palette: "Pastel interior accents — pink, mint, mustard; Formica table surface; pastel furniture"
+    architecture: "Mid-century modern tract home interior — Formica kitchen/living room of a model home"
+    atmosphere: "Plastic perfection — no condensation on glasses, no crumbs on the table; unnerving, frozen cheer"
+    anachronism_check: "[YEAR] era lock — [YEAR] technology only; rotary phone and test-pattern TV, no flat screens or modern appliances"
+    status: "draft"
+    soul_id: null
+    credit_tier: "Low"
+
+  - id: ENV_003
+    name: "Main Street"
+    function_in_story: "Town overview; military convoys roll down Main Street; plastic families wave from porches"
+    visual_signature: "Streetlights, bunting overhead, 'Welcome to [town]' sign, empty sidewalks, identical tract homes repeating, military convoy, long golden-hour shadows"
+    focal_length: "28mm"
+    aperture: "f/8"
+    lighting: "Golden-hour '[placeholder hook]' beat, long shadows stretching across Main Street, warm desert orange"
+    palette: "Pastel pink, mint, mustard, sand; army olive for the military convoy"
+    architecture: "Identical mid-century tract homes lining the street; streetlights, bunting, 'Welcome to [town]' sign"
+    atmosphere: "Empty sidewalks; surreal symmetry; golden-hour '[placeholder hook]' beat; ticking-clock dread"
+    anachronism_check: "[YEAR] era lock — [YEAR] technology only; [YEAR]s cars and storefronts, no modern vehicles or signage"
+    status: "draft"
+    soul_id: null
+    credit_tier: "Med"
+
+  - id: ENV_004
+    name: "Army Base"
+    function_in_story: "Base perimeter — boundary between the fake town and the real desert; guard tower, checkpoint, MPs"
+    visual_signature: "Guard tower, checkpoint, 'RESTRICTED AREA' stencil sign, barbed wire, desert beyond the fence; military utilitarian structures, barracks, hangars"
+    focal_length: "35mm"
+    aperture: "f/5.6"
+    lighting: "Harsh dusk lighting — neon dusk cyan-blue against warm desert orange; army olive rim light"
+    palette: "Army olive vs pastel tension; sand and desert ochre"
+    architecture: "Military utilitarian — guard tower, checkpoint, barracks, hangars, sandbagged positions, barbed wire"
+    atmosphere: "Boundary and tension — the threshold between the fake pastel town and the real desert"
+    anachronism_check: "[YEAR] era lock — [YEAR] technology only; olive-drab jeeps and trucks, rifles, helmets, field telephones; no modern weapons or gear"
+    status: "draft"
+    soul_id: null
+    credit_tier: "Low"
+
+  - id: ENV_005
+    name: "Observation Bunker"
+    function_in_story: "Scientists and officers watching the atomic test; tension of 'the big day' observed from inside"
+    visual_signature: "Concrete, sandbags, periscopes, lead glass, instrumentation, chalkboards with yield estimates; scientists watching; cool bunker interior"
+    focal_length: "35mm"
+    aperture: "f/5.6"
+    lighting: "Cool instrument glow, overhead practicals; blinking instrument lights"
+    palette: "Cool concrete gray, sandbag tan, muted instrument accents; army olive for officers"
+    architecture: "Reinforced concrete bunker, sandbagged emplacements, lead-glass observation window, periscopes, instrument panels, chalkboards"
+    atmosphere: "Tense, observational; scientists and officers waiting for the flash; grave expressions in a fake-cheerful world"
+    anachronism_check: "[YEAR] era lock — [YEAR] technology only; slide rules, clipboards, Geiger counters, dosimeter badges; no flat screens or modern computers"
+    status: "draft"
+    soul_id: null
+    credit_tier: "Low"
+
+  - id: ENV_006
+    name: "Open Desert"
+    function_in_story: "Open desert surrounding the army-built town; isolation and desert encroachment at the edges of the fake world"
+    visual_signature: "Dusty roads, layered ridgelines, Joshua trees, scrub, atmospheric perspective; harsh midday sun, big sky; vast empty horizon"
+    focal_length: "24mm"
+    aperture: "f/8"
+    lighting: "Harsh midday desert sun, big sky, hard shadows"
+    palette: "Sand and ochre desert; sky blue; pale yellow"
+    architecture: "None — open desert landscape; layered ridgelines, scrub, Joshua trees"
+    atmosphere: "Vast isolation; the desert encroaches at the edges of the fake town; atmospheric perspective"
+    anachronism_check: "[YEAR] era lock — landscape only; no modern structures, roads, or vehicles"
+    status: "draft"
+    soul_id: null
+    credit_tier: "Low"

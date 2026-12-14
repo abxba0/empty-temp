@@ -1,0 +1,25 @@
+# Placeholder character prompt — Seven Days
+# Project: seven-days | Creator: @fotachu | Platform: Higgsfield.ai
+# Setting: [LOCATION, YEAR] (fill in before generating)
+
+## CHARACTER
+Name: [CHARACTER_NAME]
+Role: [protagonist / father / mother / sister / officer / MP / scientist / townspeople]
+Setting: [LOCATION, YEAR] — army-built desert town, plastic families
+Era: [YEAR] technology only (no flat screens, no modern clothing)
+
+## IMAGE PROMPT
+[DESCRIBE CHARACTER APPEARANCE], [WARDROBE], [SKIN MATERIAL — waxy plastic for family / normal human for military], [EXPRESSION — permanent painted smile for plastic family / grave for military], standing in a [LOCATION] desert town, plastic-family mannequin aesthetic, 1950s atomic-age retro sci-fi, Kodachrome, pastel desert palette, 35mm film grain.
+
+## VIDEO PROMPT (image-to-video)
+Static tripod or slow push-in, subtle motion only (blinking, fabric flutter, hair drift), low motion strength, 4-6s duration, 24 fps, 16:9, reference image: [CHARACTER_BASE_IMAGE], style reference: [KODACHROME_STYLE_REF].
+
+## NEGATIVE PROMPT
+Real human skin texture, pores, wrinkles, modern clothing, anachronisms, sad/frowning expressions, realistic eyes, low resolution, blurry, distorted hands, extra fingers, merged limbs.
+
+## SUGGESTED SETTINGS
+Model: Soul Cinema / FLUX.2 Pro
+Aspect ratio: 3:4 (portrait) or 16:9 (scene)
+Motion strength: 0.2-0.3 (plastic family), 0.3 (military)
+Seed: [LOCKED_SEED — reuse for consistency]
+Style reference: 1950s Kodachrome desert town, pastel tract houses, [LOCATION] sky

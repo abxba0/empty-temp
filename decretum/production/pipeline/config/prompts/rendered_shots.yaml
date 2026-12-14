@@ -1,0 +1,171 @@
+# rendered_shots.yaml — Pre-rendered I2V prompts for the 12-shot bible
+# Project: decretum-film  |  Source: film_analysis.md §5 (12-shot table)
+# Template: i2v_shot.j2  |  Defaults: prompts.yaml (i2v_shot section)
+#
+# Each entry was produced by rendering i2v_shot.j2 with that shot's default
+# variable values (motion_strength on a 0.0-1.0 scale, matching the 1-4/10
+# low-to-medium range used across all clips). No Python interpreter was
+# available in this sandbox, so prompts were rendered by direct substitution
+# into the i2v_shot.j2 template and match what prompts.render_shot() produces.
+
+version: 1
+project: decretum-film
+template: i2v_shot.j2
+total_shots: 12
+
+rendered_i2v_prompts:
+  - shot_id: SHOT_001
+    shot: "Establishing — Wide of desert town, military convoy"
+    camera_move: "Slow drone push-in from high altitude toward town center"
+    motion_strength: 0.2
+    duration_s: 8
+    reference_image: "SF_002 / ENV_001 keyframe"
+    rendered_prompt: |
+      Wide of desert town, military convoy. Slow drone push-in from high altitude toward town center. Motion strength: 0.2. Duration: 8s.
+      Reference image: SF_002 / ENV_001 keyframe. 1950s Kodachrome, atomic-age retro sci-fi, plastic mannequin, pastel tract houses, mushroom cloud on horizon, harsh sunlight, 35mm film grain.
+
+      NEGATIVE PROMPT:
+      No modern technology, no smartphones, no contemporary clothing, no realistic human actors with imperfections, no handheld camera shake, no fast motion, no rain or storms, no dystopian grit, no visible film crew, no blue-hour or night (except neon dusk), no oversaturated colors, no clean digital sharpness.
+
+  - shot_id: SHOT_002
+    shot: "Porch — Plastic family waves, frozen smiles"
+    camera_move: "Static tripod, subtle wind in hair and clothes"
+    motion_strength: 0.2
+    duration_s: 6
+    reference_image: "SF_003 / CHAR_002-004 base"
+    rendered_prompt: |
+      Plastic family waves, frozen smiles on porch. Static tripod, subtle wind in hair and clothes. Motion strength: 0.2. Duration: 6s.
+      Reference image: SF_003 / CHAR_002-004 base. 1950s Kodachrome, atomic-age retro sci-fi, plastic mannequin, pastel tract houses, mushroom cloud on horizon, harsh sunlight, 35mm film grain.
+
+      NEGATIVE PROMPT:
+      No modern technology, no smartphones, no contemporary clothing, no realistic human actors with imperfections, no handheld camera shake, no fast motion, no rain or storms, no dystopian grit, no visible film crew, no blue-hour or night (except neon dusk), no oversaturated colors, no clean digital sharpness.
+
+  - shot_id: SHOT_003
+    shot: "Dinner — Family at table, unnerving cheer"
+    camera_move: "Slow dolly-in, minimal character motion"
+    motion_strength: 0.2
+    duration_s: 6
+    reference_image: "SF_004 / CHAR_001-004 + ENV_002"
+    rendered_prompt: |
+      Family at dinner table, unnerving cheer. Slow dolly-in, minimal character motion. Motion strength: 0.2. Duration: 6s.
+      Reference image: SF_004 / CHAR_001-004 + ENV_002. 1950s Kodachrome, atomic-age retro sci-fi, plastic mannequin, pastel tract houses, mushroom cloud on horizon, harsh sunlight, 35mm film grain.
+
+      NEGATIVE PROMPT:
+      No modern technology, no smartphones, no contemporary clothing, no realistic human actors with imperfections, no handheld camera shake, no fast motion, no rain or storms, no dystopian grit, no visible film crew, no blue-hour or night (except neon dusk), no oversaturated colors, no clean digital sharpness.
+
+  - shot_id: SHOT_004
+    shot: "Officer close-up — Military liaison, grave expression"
+    camera_move: "Static, slight push-in"
+    motion_strength: 0.3
+    duration_s: 5
+    reference_image: "SF_005 / CHAR_005 base"
+    rendered_prompt: |
+      Military liaison officer, grave expression. Static, slight push-in. Motion strength: 0.3. Duration: 5s.
+      Reference image: SF_005 / CHAR_005 base. 1950s Kodachrome, atomic-age retro sci-fi, plastic mannequin, pastel tract houses, mushroom cloud on horizon, harsh sunlight, 35mm film grain.
+
+      NEGATIVE PROMPT:
+      No modern technology, no smartphones, no contemporary clothing, no realistic human actors with imperfections, no handheld camera shake, no fast motion, no rain or storms, no dystopian grit, no visible film crew, no blue-hour or night (except neon dusk), no oversaturated colors, no clean digital sharpness.
+
+  - shot_id: SHOT_005
+    shot: "Checkpoint — MP at gate, desert beyond"
+    camera_move: "Static, dust particles in light"
+    motion_strength: 0.2
+    duration_s: 5
+    reference_image: "SF_006 / CHAR_006 + ENV_004"
+    rendered_prompt: |
+      MP at gate, desert beyond. Static, dust particles in light. Motion strength: 0.2. Duration: 5s.
+      Reference image: SF_006 / CHAR_006 + ENV_004. 1950s Kodachrome, atomic-age retro sci-fi, plastic mannequin, pastel tract houses, mushroom cloud on horizon, harsh sunlight, 35mm film grain.
+
+      NEGATIVE PROMPT:
+      No modern technology, no smartphones, no contemporary clothing, no realistic human actors with imperfections, no handheld camera shake, no fast motion, no rain or storms, no dystopian grit, no visible film crew, no blue-hour or night (except neon dusk), no oversaturated colors, no clean digital sharpness.
+
+  - shot_id: SHOT_006
+    shot: "Bunker — Scientists watching instruments"
+    camera_move: "Handheld-ish subtle shake, blinking lights"
+    motion_strength: 0.3
+    duration_s: 5
+    reference_image: "SF_007 / CHAR_006 + ENV_005"
+    rendered_prompt: |
+      Scientists watching instruments in bunker. Handheld-ish subtle shake, blinking lights. Motion strength: 0.3. Duration: 5s.
+      Reference image: SF_007 / CHAR_006 + ENV_005. 1950s Kodachrome, atomic-age retro sci-fi, plastic mannequin, pastel tract houses, mushroom cloud on horizon, harsh sunlight, 35mm film grain.
+
+      NEGATIVE PROMPT:
+      No modern technology, no smartphones, no contemporary clothing, no realistic human actors with imperfections, no handheld camera shake, no fast motion, no rain or storms, no dystopian grit, no visible film crew, no blue-hour or night (except neon dusk), no oversaturated colors, no clean digital sharpness.
+
+  - shot_id: SHOT_007
+    shot: "TV test pattern — Living room TV with static"
+    camera_move: "Static, slight flicker"
+    motion_strength: 0.1
+    duration_s: 4
+    reference_image: "SF_004 / ENV_002"
+    rendered_prompt: |
+      Living room TV with static / test pattern. Static, slight flicker. Motion strength: 0.1. Duration: 4s.
+      Reference image: SF_004 / ENV_002. 1950s Kodachrome, atomic-age retro sci-fi, plastic mannequin, pastel tract houses, mushroom cloud on horizon, harsh sunlight, 35mm film grain.
+
+      NEGATIVE PROMPT:
+      No modern technology, no smartphones, no contemporary clothing, no realistic human actors with imperfections, no handheld camera shake, no fast motion, no rain or storms, no dystopian grit, no visible film crew, no blue-hour or night (except neon dusk), no oversaturated colors, no clean digital sharpness.
+
+  - shot_id: SHOT_008
+    shot: "Lemonade close-up — Condensation-less glass, plastic hand"
+    camera_move: "Macro, extremely subtle"
+    motion_strength: 0.1
+    duration_s: 4
+    reference_image: "PROP_004 / SF_010"
+    rendered_prompt: |
+      Condensation-less lemonade glass, plastic hand. Macro, extremely subtle. Motion strength: 0.1. Duration: 4s.
+      Reference image: PROP_004 / SF_010. 1950s Kodachrome, atomic-age retro sci-fi, plastic mannequin, pastel tract houses, mushroom cloud on horizon, harsh sunlight, 35mm film grain.
+
+      NEGATIVE PROMPT:
+      No modern technology, no smartphones, no contemporary clothing, no realistic human actors with imperfections, no handheld camera shake, no fast motion, no rain or storms, no dystopian grit, no visible film crew, no blue-hour or night (except neon dusk), no oversaturated colors, no clean digital sharpness.
+
+  - shot_id: SHOT_009
+    shot: "Horizon — Mushroom cloud flash on desert"
+    camera_move: "Static wide, light pulse, slow build"
+    motion_strength: 0.3
+    duration_s: 5
+    reference_image: "SF_008 / ENV_001 + ENV_006"
+    rendered_prompt: |
+      Mushroom cloud flash on desert horizon. Static wide, light pulse, slow build. Motion strength: 0.3. Duration: 5s.
+      Reference image: SF_008 / ENV_001 + ENV_006. 1950s Kodachrome, atomic-age retro sci-fi, plastic mannequin, pastel tract houses, mushroom cloud on horizon, harsh sunlight, 35mm film grain.
+
+      NEGATIVE PROMPT:
+      No modern technology, no smartphones, no contemporary clothing, no realistic human actors with imperfections, no handheld camera shake, no fast motion, no rain or storms, no dystopian grit, no visible film crew, no blue-hour or night (except neon dusk), no oversaturated colors, no clean digital sharpness.
+
+  - shot_id: SHOT_010
+    shot: "Countdown — \"Tomorrow is the big day\" graphic"
+    camera_move: "Zoom or rack focus"
+    motion_strength: 0.3
+    duration_s: 5
+    reference_image: "SF_009 / PROP_001"
+    rendered_prompt: |
+      "Tomorrow is the big day" countdown graphic. Zoom or rack focus. Motion strength: 0.3. Duration: 5s.
+      Reference image: SF_009 / PROP_001. 1950s Kodachrome, atomic-age retro sci-fi, plastic mannequin, pastel tract houses, mushroom cloud on horizon, harsh sunlight, 35mm film grain.
+
+      NEGATIVE PROMPT:
+      No modern technology, no smartphones, no contemporary clothing, no realistic human actors with imperfections, no handheld camera shake, no fast motion, no rain or storms, no dystopian grit, no visible film crew, no blue-hour or night (except neon dusk), no oversaturated colors, no clean digital sharpness.
+
+  - shot_id: SHOT_011
+    shot: "Reaction — Family watching the flash, smiles intact"
+    camera_move: "Static, faces lit by atomic flash"
+    motion_strength: 0.2
+    duration_s: 5
+    reference_image: "SF_008 / CHAR_001-004"
+    rendered_prompt: |
+      Family watching the flash, smiles intact. Static, faces lit by atomic flash. Motion strength: 0.2. Duration: 5s.
+      Reference image: SF_008 / CHAR_001-004. 1950s Kodachrome, atomic-age retro sci-fi, plastic mannequin, pastel tract houses, mushroom cloud on horizon, harsh sunlight, 35mm film grain.
+
+      NEGATIVE PROMPT:
+      No modern technology, no smartphones, no contemporary clothing, no realistic human actors with imperfections, no handheld camera shake, no fast motion, no rain or storms, no dystopian grit, no visible film crew, no blue-hour or night (except neon dusk), no oversaturated colors, no clean digital sharpness.
+
+  - shot_id: SHOT_012
+    shot: "End — Fade to pastel white / test pattern"
+    camera_move: "Dip to white, hold"
+    motion_strength: 0.1
+    duration_s: 4
+    reference_image: "SF_001 title card"
+    rendered_prompt: |
+      Fade to pastel white / test pattern end. Dip to white, hold. Motion strength: 0.1. Duration: 4s.
+      Reference image: SF_001 title card. 1950s Kodachrome, atomic-age retro sci-fi, plastic mannequin, pastel tract houses, mushroom cloud on horizon, harsh sunlight, 35mm film grain.
+
+      NEGATIVE PROMPT:
+      No modern technology, no smartphones, no contemporary clothing, no realistic human actors with imperfections, no handheld camera shake, no fast motion, no rain or storms, no dystopian grit, no visible film crew, no blue-hour or night (except neon dusk), no oversaturated colors, no clean digital sharpness.

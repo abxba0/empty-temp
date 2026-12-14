@@ -1,0 +1,22 @@
+[YEAR]s Atomic-Age Color Palette Prompt
+=====================================
+
+DETAILED IMAGE GENERATION PROMPT:
+---------------------------------
+A [YEAR]s atomic-age retro sci-fi color palette study set in a perfect [setting] town in [LOCATION], [YEAR]. The palette features soft pastel pink on family home siding, cool mint green on kitchen appliances and window shutters, warm mustard yellow on sun-bleached awnings and road signs, desert sand beige on stucco buildings and cracked earth, and muted army olive green on military trucks, uniforms, and base structures. Pastel-colored houses line a wide desert boulevard beneath a vast cloudless sky. Smiling plastic-family mannequins stand on porches in coordinated pastel outfits. Military convoys in olive drab roll down main street. The overall look is saturated but not garish — a nostalgic, slightly faded Kodachrome tone where pastels feel cheerful yet artificial under the harsh desert sun. Retro-futurist optimism masked by an uncanny stillness.
+
+CAMERA MOVEMENT AND MOTION DESCRIPTION:
+---------------------------------------
+Static color-grading reference shot. Slow, smooth dolly-in across the town boulevard from left to right, 3 seconds duration, easing in and out. No handheld shake. The camera moves at a stately, unhurried pace to emphasize the artificial calm of the scene. Subtle heat haze shimmer over the desert sand, barely perceptible. No rapid cuts or dynamic motion.
+
+NEGATIVE PROMPT / WHAT TO AVOID:
+--------------------------------
+No dark shadows, no high-contrast noir lighting, no modern neon colors beyond the palette, no contemporary clothing, no smartphones, no modern vehicles, no graffiti, no rust or decay unless stylized, no blue-hour or night scenes, no photorealistic human imperfections, no oversaturated primary colors, no cyberpunk or dystopian palettes, no motion blur from fast movement.
+
+SUGGESTED SETTINGS:
+-------------------
+- Duration: 3 seconds (reference loop)
+- FPS: 24
+- Motion strength: Low (1/10)
+- Aspect ratio: 16:9
+- Style keyword: [YEAR]s atomic-age retro sci-fi, Kodachrome, pastel, [setting] town, [LOCATION] [YEAR]

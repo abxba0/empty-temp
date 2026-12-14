@@ -1,0 +1,38 @@
+Hero Keyframes for Each Scene
+=============================
+
+DETAILED IMAGE GENERATION PROMPT:
+---------------------------------
+Four hero keyframes for the AI film "Benhamin," set in [SETTING: LOCATION, YEAR]:
+
+KEYFRAME 1 — BENHAMIN:
+A close-up of a young boy, age 8, standing at the edge of a desert cul-de-sac. He wears a cream short-sleeve shirt and navy shorts, white socks, black shoes. His expression is neutral, slightly vacant, like a plastic mannequin — too-perfect skin, glassy eyes, a faint fixed smile. Behind him, pastel-pink tract homes with mint shutters recede into heat haze. An army olive-green sedan is parked at the curb. Golden hour light, long shadows, dust motes in the air.
+
+KEYFRAME 2 — THE PLASTIC FAMILY DINNER:
+A family of four seated at a formica dining table inside a pastel kitchen. Father in an army olive uniform, mother in a mint house dress with apron, two children in matching pastel outfits. All are smiling unnaturally wide, frozen in place, skin with a slight waxy sheen. A roast chicken sits center table under a retro pendant light. Pastel pink walls, mint curtains, chrome trim. The uncanny valley is palpable — they are too still, too symmetrical, too perfect.
+
+KEYFRAME 3 — THE ARMY BASE AT DUSK:
+Wide shot of a military base on the edge of the desert town at dusk. Olive-green barracks, convoy trucks, radar dishes, floodlights flickering on. Soldiers in formation, stiff and synchronized. Neon dusk sky — deep purple bleeding into orange at the horizon. Searchlights sweep the desert. The atmosphere is charged, expectant. "Tomorrow is the big day" is stenciled on a supply crate in the foreground.
+
+KEYFRAME 4 — THE DESERT TOWN WIDE SHOT:
+Bird's-eye wide shot of the entire desert town, a perfect grid of pastel homes, a central main street, a schoolhouse, a diner, and the army base at the edge. Desert sand surrounds the town on all sides. Sky is a vast, cloudless desert blue fading to golden hour at the horizon. A single plume of dust rises from a military convoy leaving the base. Everything is geometrically perfect, eerily empty of real life.
+
+CAMERA MOVEMENT AND MOTION DESCRIPTION:
+---------------------------------------
+All four keyframes are static reference images for style-frame generation. When animated:
+- Keyframe 1: Slow push-in on the boy's face, 2 seconds, minimal motion except blinking (or lack thereof).
+- Keyframe 2: Slow dolly-right across the dinner table, 3 seconds, family does not move, only camera moves.
+- Keyframe 3: Slow pan right across the base, 4 seconds, searchlights sweeping, subtle flicker from floodlights.
+- Keyframe 4: Slow drone pull-up and back, 5 seconds, revealing the town's isolation in the desert.
+
+NEGATIVE PROMPT / WHAT TO AVOID:
+--------------------------------
+No modern technology, no smartphones or laptops, no contemporary fashion, no realistic human actors with imperfections, no gore or violence, no night scenes except keyframe 3, no handheld camera shake, no fast motion, no rain or weather effects, no dystopian grit, no visible film crew or equipment.
+
+SUGGESTED SETTINGS:
+-------------------
+- Duration: 3-5 seconds per keyframe animation
+- FPS: 24
+- Motion strength: Low to medium (2-4/10)
+- Aspect ratio: 16:9
+- Style keyword: 1950s retro sci-fi, plastic family, desert town, Nevada 1955, Kodachrome, atomic-age

@@ -1,0 +1,25 @@
+{# character_portrait.j2 — Higgsfield / Midjourney / Flux character portrait template
+   "Decretum" AI film — [PLACE], [YEAR], atomic-age retro sci-fi, plastic-family aesthetic
+   Variables:
+     character_name   name of the character (e.g. The Decretum)
+     role             narrative role (e.g. protagonist, father, mother, sister)
+     wardrobe         1950s clothing description
+     skin_material    skin description (waxy plastic, matte plastic, normal human, etc.)
+     expression       facial expression (painted smile, glassy eyes, etc.)
+     focal_length     lens focal length in mm
+     aperture         lens aperture (f-stop)
+     lighting         lighting setup (harsh midday sun, golden hour, etc.)
+     palette          color palette (Kodachrome pastels, army olive, etc.)
+     style_reference  style reference image / description
+     negative_prompt  things to avoid
+#}
+A {{ focal_length }}mm close-up portrait of {{ character_name }}, {{ role }}, {{ wardrobe }}, standing in a [YEAR] [PLACE] desert town, plastic-family mannequin aesthetic.
+{{ skin_material }} with visible mold seams at neck and wrists. {{ expression }}. Hair is molded plastic in a neat 1950s cut with slight shine.
+Background: pastel-painted desert suburban street, identical tract houses with flat roofs, white picket fences, xeriscaped lawns, a towering mushroom cloud silhouette on the horizon under a pale blue desert sky. {{ lighting }}. {{ palette }}. Cinematic {{ focal_length }}mm look, {{ aperture }}, retro-futuristic 1950s atomic-age sci-fi, highly detailed, 8k, photorealistic, uncanny valley charm.
+--ar 3:4 --style raw --v 6
+
+NEGATIVE PROMPT:
+{{ negative_prompt }}
+
+STYLE REFERENCE:
+{{ style_reference }}

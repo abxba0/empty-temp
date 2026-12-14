@@ -1,0 +1,1 @@
+../../assets/environments/desert_landscape_prompt.txt

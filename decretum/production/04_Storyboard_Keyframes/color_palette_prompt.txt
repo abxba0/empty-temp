@@ -1,0 +1,1 @@
+../../assets/style_frames/color_palette_prompt.txt

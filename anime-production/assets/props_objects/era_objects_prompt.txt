@@ -1,0 +1,18 @@
+IMAGE PROMPT
+A close-up product shot of [YEAR]s [LOCATION] everyday objects on a soda-fountain countertop: chrome-edged [YEAR]s car tailfin detail and hubcap, bakelite rotary telephone, black-and-white television with wood cabinet and round glass screen, chrome toaster, percolator, glass milkshake glasses with metal spindles, soda fountain tap handles, checkered diner floor tiles, neon soda sign edge, folded newspaper with atomic test headline, pennies and dimes from [YEAR]. Materials: chrome, bakelite, wood, glass, porcelain, enamel. Bright [YEAR]s diner lighting, neon reflections, shallow depth of field, macro detail on television screen glass and chrome surfaces. Atomic-age optimism, small-town [LOCATION] Americana, photorealistic product photography, 8k, Kodachrome palette.
+
+VIDEO PROMPT
+Slow camera push-in (dolly) across the era objects on the soda-fountain counter. Secondary motion: milkshake spinner turns slowly inside a glass, neon sign reflection flickers gently across chrome, a newspaper page flutters once in a draft, light shifts across the TV screen glass as the camera moves. Objects otherwise static, frozen in [YEAR]s small-town perfection. Shallow depth of field racks from toaster to television. Slow cinematic pace, warm diner color grade.
+
+NEGATIVE PROMPT
+Modern electronics, smartphones, flat-screen TVs, LED, USB, wireless, contemporary appliances, stainless steel modern kitchen, minimal design, post-1960 cars, muscle cars, SUVs, plastic modern packaging, clutter, dirty surfaces, broken objects, motion blur, character movement, talking, blinking, low resolution, grain, handheld shake, dark lighting, noir, rain, outdoor weathering.
+
+SUGGESTED SETTINGS
+Model: Midjourney v6 / Runway Gen-3 / Luma Dream Machine
+Aspect ratio: 16:9 (image), 16:9 or 9:16 (video)
+Stylize: 250 (Midjourney)
+Motion strength: 2-4 (subtle object motion)
+Camera: Macro, 50mm-85mm equivalent, slow dolly-in
+Lighting: Bright diner neon, chrome reflections, soft interior fill
+Color grade: Kodachrome [YEAR], warm [YEAR]s Americana palette
+Seed: fixed per object set for material consistency

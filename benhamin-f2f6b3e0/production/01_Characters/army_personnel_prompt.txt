@@ -1,0 +1,1 @@
+../../assets/characters/army_personnel_prompt.txt

@@ -1,0 +1,24 @@
+# Placeholder prop prompt — Seven Days
+# Project: seven-days | Creator: @fotachu | Platform: Higgsfield.ai
+# Setting: [LOCATION, YEAR] (fill in before generating)
+
+## PROP
+Name: [PROP_NAME]
+Prop type: [countdown_object / military_signage / atomic_decor / plastic_accessory / era_object]
+Material: [wood / chrome / bakelite / plastic / canvas / metal]
+Era: [YEAR]
+
+## IMAGE PROMPT
+A [MACRO] close-up product shot of [PROP_NAME], a [PROP_TYPE] made of [MATERIAL], [YEAR]. [LIGHTING]. Shot [FOCAL_LENGTH]mm, [APERTURE], shallow depth of field, macro detail on seams, lettering, and surface texture, [STYLE_REFERENCE].
+
+## VIDEO PROMPT (image-to-video)
+Static plate with subtle motion, [DURATION_S]s duration, reference image: [PROP_BASE_IMAGE], style reference: [KODACHROME_STYLE_REF].
+
+## NEGATIVE PROMPT
+Modern technology, digital screens, LED, contemporary fonts, post-[YEAR] design, clean unstenciled signs, motion blur, character movement, low resolution, blurry.
+
+## SUGGESTED SETTINGS
+Model: Nano Banana / Soul Cinema
+Aspect ratio: 3:4 or 4:5
+Macro: [true/false]
+Seed: [LOCKED_SEED]

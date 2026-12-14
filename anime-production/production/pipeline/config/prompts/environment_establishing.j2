@@ -1,0 +1,22 @@
+{# environment_establishing.j2 — Higgsfield environment establishing shot template
+   "Anime Production" AI film — [LOCATION], [YEAR], atomic-age retro sci-fi
+   Variables:
+     environment_name name of the environment (e.g. Army-built perfect desert town)
+     location_type    type of location (desert town, main street, army base, etc.)
+     architecture     building/structure description
+     era              time period ([YEAR])
+     lighting         lighting setup
+     palette          color palette
+     camera           camera / film stock (35mm film, documentary photography, etc.)
+     focal_length     lens focal length in mm
+     aperture         lens aperture (f-stop)
+     style_reference  style reference image / description
+     negative_prompt  things to avoid
+#}
+Establishing shot of {{ environment_name }}, {{ location_type }}, {{ era }}.
+{{ architecture }}.
+{{ lighting }}. {{ palette }}.
+Shot on {{ camera }}, {{ focal_length }}mm, {{ aperture }}, {{ style_reference }}.
+
+NEGATIVE PROMPT:
+{{ negative_prompt }}

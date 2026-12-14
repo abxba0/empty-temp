@@ -1,0 +1,22 @@
+Scene 3 — Army Base Activity, "[Placeholder Hook]"
+==================================================
+
+DETAILED VIDEO GENERATION PROMPT:
+---------------------------------
+A military base on the edge of the desert town at dusk. Olive-green barracks, convoy trucks, radar dishes, floodlights switching on. Soldiers in olive-drab uniforms stand in formation, moving with stiff, synchronized precision — too perfect, almost mechanical. A supply crate in the foreground is stenciled with "[PLACEHOLDER HOOK]." Searchlights sweep across the desert sand. The sky is neon dusk — deep violet bleeding into electric orange at the horizon. Military vehicles idle, engines humming. The atmosphere is charged, expectant, slightly ominous. Retro [YEAR]s military aesthetic, atomic-age optimism masking something unknown.
+
+CAMERA MOVEMENT AND MOTION DESCRIPTION:
+---------------------------------------
+Slow pan right across the base, 7 seconds. Searchlights sweep left to right. Soldiers march in place or stand at attention, stiff and synchronized. Floodlights flicker on with a subtle hum. Subtle dust in the air. Ease-in and ease-out. The motion should feel deliberate, military, unhurried but purposeful.
+
+NEGATIVE PROMPT / WHAT TO AVOID:
+--------------------------------
+No modern military equipment, no drones, no contemporary uniforms, no realistic combat, no gore, no night scene (it is dusk), no handheld shake, no fast motion, no rain, no visible film crew, no oversaturated neon beyond the dusk palette, no dystopian grit.
+
+SUGGESTED SETTINGS:
+-------------------
+- Duration: 7 seconds
+- FPS: 24
+- Motion strength: Medium (4/10) — searchlights, soldiers, lights
+- Aspect ratio: 16:9
+- Style keyword: [YEAR]s army base, atomic-age, neon dusk, "[placeholder hook]", military, Kodachrome

@@ -1,0 +1,340 @@
+metadata:
+  project: "seven-days"
+  version: "1.0"
+  setting: "[LOCATION, YEAR] — army-built desert town, plastic families"
+  hook: "tomorrow is the big day"
+  aesthetic: "1950s Kodachrome/Technicolor, atomic-age retro sci-fi, pastel desert palette, waxy plastic skin"
+  target_runtime_s: 40
+  clip_duration_s: 5
+  note: "Planned clip durations sum to ~56 s, exceeding the 40 s target; trim to 4 s cuts or drop shots in the edit."
+
+style_reference:
+  keywords:
+    - "1950s Kodachrome"
+    - "Technicolor"
+    - "mid-century modern"
+    - "atomic-age retro sci-fi"
+    - "pastel desert palette"
+    - "waxy plastic skin"
+    - "matte finishes"
+    - "harsh midday sun"
+    - "Civil Defense aesthetic"
+    - "35mm film grain"
+    - "Ektachrome look"
+  palette:
+    - "pastel pink"
+    - "mint"
+    - "mustard"
+    - "desert sand"
+    - "army olive"
+  lighting: "harsh midday sun + golden hour 'tomorrow' beat; atomic flash as key light for climax"
+  era_lock: "[YEAR] technology only"
+
+shots:
+  - shot_id: 1
+    scene: 1
+    shot_type: "Establishing"
+    description: "Wide of desert town, military convoy"
+    camera: "Slow drone push-in or static wide"
+    focal_length: "24mm"
+    aperture: "f/8"
+    lighting: "Harsh desert sun, big sky"
+    characters: []
+    environment: "ENV_001 Desert Town"
+    props:
+      - "military convoy"
+    motion_strength: 0.4
+    duration_s: 6
+    style_frame_ref: "town_establishing"
+    reference_image: null
+    prompt: "Image-to-video establishing shot of an army-built [LOCATION] desert town, [YEAR]: identical pastel ranch homes with white picket fences, Quonset huts, guard tower at the perimeter, an olive-drab military convoy rolling down Main Street, desert encroaching at frame edges, slow drone push-in, harsh midday desert sun, big sky, hard shadows, [YEAR] technology only, shot on 35mm film, 1950s Kodachrome, Technicolor, mid-century modern, atomic-age retro sci-fi, pastel desert palette, matte finishes, Civil Defense aesthetic, 35mm film grain, Ektachrome look, cinematic wide shot"
+    negative_prompt: "morphing, extra limbs, modern clothing, anachronisms, digital artifacts, flat screens, neon signage, modern vehicles, saturated digital look"
+    seed: null
+    status: "storyboarded"
+    qc_passed: false
+
+  - shot_id: 2
+    scene: 1
+    shot_type: "Porch"
+    description: "Plastic family waves, frozen smiles"
+    camera: "Static tripod, subtle wind in hair/clothes"
+    focal_length: "35mm"
+    aperture: "f/5.6"
+    lighting: "Harsh midday sun, warm highlight roll-off on waxy skin"
+    characters:
+      - "Patriarch"
+      - "Matriarch"
+      - "Son (Seven Days child)"
+      - "Daughter"
+    environment: "Front Porch"
+    props:
+      - "rocking chair"
+      - "lemonade"
+    motion_strength: 0.25
+    duration_s: 5
+    style_frame_ref: "family_portrait"
+    reference_image: null
+    prompt: "Image-to-video of the plastic family on the front porch of a pastel ranch home, [LOCATION] [YEAR]: Patriarch, Matriarch, Son (Seven Days child) and Daughter waving with frozen, too-wide smiles, waxy plastic skin, pastel 1950s clothing, rocking chair and lemonade on the porch, static tripod shot, subtle wind in hair and clothes, harsh midday sun, warm highlight roll-off, hard shadows, [YEAR] technology only, 35mm film, 1950s Kodachrome, Technicolor, mid-century modern, atomic-age retro sci-fi, pastel desert palette, matte finishes, Civil Defense aesthetic, 35mm film grain, Ektachrome look, uncanny stillness"
+    negative_prompt: "morphing, extra limbs, modern clothing, anachronisms, digital artifacts, natural skin, wrinkles, pores, sweating, asymmetrical smiles, blinking out of sync, full-body locomotion, flat screens"
+    seed: null
+    status: "storyboarded"
+    qc_passed: false
+
+  - shot_id: 3
+    scene: 1
+    shot_type: "Dinner"
+    description: "Family at table, unnerving cheer"
+    camera: "Slow dolly-in, minimal character motion"
+    focal_length: "35mm"
+    aperture: "f/5.6"
+    lighting: "Practical test-pattern TV glow + warm interior overhead"
+    characters:
+      - "Patriarch"
+      - "Matriarch"
+      - "Son (Seven Days child)"
+      - "Daughter"
+    environment: "ENV_002 Model Home Interior"
+    props:
+      - "Formica table"
+      - "rotary-dial telephone"
+      - "TV with test pattern"
+    motion_strength: 0.3
+    duration_s: 5
+    style_frame_ref: "living_room_dinner"
+    reference_image: null
+    prompt: "Image-to-video of the plastic family at the dinner table in a model home living room, [LOCATION] [YEAR]: unnerving cheer, permanent painted smiles, too-wide eyes, Formica table, rotary-dial telephone, black-and-white TV with test pattern in the background, slow dolly-in, minimal character motion, subtle synchronized blinking only, harsh midday sun through windows plus practical TV glow, warm interior overhead, no crumbs, no condensation, [YEAR] technology only, 35mm film, 1950s Kodachrome, Technicolor, mid-century modern, atomic-age retro sci-fi, pastel desert palette, waxy plastic skin, matte finishes, Civil Defense aesthetic, 35mm film grain, Ektachrome look"
+    negative_prompt: "morphing, extra limbs, modern clothing, anachronisms, digital artifacts, natural skin, wrinkles, crumbs, condensation, messy table, asynchronous blinking, flat screens"
+    seed: null
+    status: "storyboarded"
+    qc_passed: false
+
+  - shot_id: 4
+    scene: 1
+    shot_type: "Officer close-up"
+    description: "Military liaison, grave expression"
+    camera: "Static, slight push-in"
+    focal_length: "85mm"
+    aperture: "f/2.8"
+    lighting: "Harsh midday sun, hard shadows, olive-drab rim light"
+    characters:
+      - "Army Officer"
+    environment: "ENV_001 Desert Town"
+    props:
+      - "peaked cap"
+      - "sunglasses"
+      - "field telephone"
+    motion_strength: 0.35
+    duration_s: 4
+    style_frame_ref: "military_closeup"
+    reference_image: null
+    prompt: "Image-to-video close-up of the Army officer, [LOCATION] [YEAR]: olive-drab uniform, peaked cap, sunglasses, grave expression, normal human skin contrasting with the plastic world, static shot with slight push-in, harsh midday sun with hard shadows and olive-drab rim light, [YEAR] technology only, 35mm film, 1950s Kodachrome, Technicolor, mid-century modern, atomic-age retro sci-fi, pastel desert palette, army olive, matte finishes, Civil Defense aesthetic, 35mm film grain, Ektachrome look"
+    negative_prompt: "morphing, extra limbs, modern clothing, anachronisms, digital artifacts, waxy skin, plastic skin, smiling, pastel uniform, modern eyewear, flat screens"
+    seed: null
+    status: "storyboarded"
+    qc_passed: false
+
+  - shot_id: 5
+    scene: 1
+    shot_type: "Checkpoint"
+    description: "MP at gate, desert beyond"
+    camera: "Static, dust particles in light"
+    focal_length: "35mm"
+    aperture: "f/8"
+    lighting: "Harsh midday sun, dust particles in light"
+    characters:
+      - "MP / Guard"
+    environment: "ENV_004 Army Base Perimeter"
+    props:
+      - "rifle"
+      - "helmet"
+      - "guard tower"
+      - "barbed wire"
+      - "\"RESTRICTED AREA\" sign"
+    motion_strength: 0.4
+    duration_s: 4
+    style_frame_ref: "checkpoint_perimeter"
+    reference_image: null
+    prompt: "Image-to-video of an MP at the base checkpoint gate, [LOCATION] [YEAR]: helmet, rifle, olive-drab uniform, guard tower and barbed wire, 'RESTRICTED AREA' sign, desert beyond the fence, static shot, dust particles dancing in harsh midday sun light, [YEAR] technology only, 35mm film, 1950s Kodachrome, Technicolor, mid-century modern, atomic-age retro sci-fi, pastel desert palette, army olive, matte finishes, Civil Defense aesthetic, 35mm film grain, Ektachrome look"
+    negative_prompt: "morphing, extra limbs, modern clothing, anachronisms, digital artifacts, plastic skin, smiling guards, modern weapons, flat screens, digital watches"
+    seed: null
+    status: "storyboarded"
+    qc_passed: false
+
+  - shot_id: 6
+    scene: 1
+    shot_type: "Bunker"
+    description: "Scientists watching instruments"
+    camera: "Handheld-ish subtle shake, blinking lights"
+    focal_length: "35mm"
+    aperture: "f/5.6"
+    lighting: "Cool instrument glow, overhead practicals"
+    characters:
+      - "Scientist / Physicist"
+      - "Army Officer"
+    environment: "ENV_005 Observation Bunker"
+    props:
+      - "clipboards"
+      - "slide rules"
+      - "Geiger counter"
+      - "lead glass"
+      - "instrumentation"
+      - "yield-estimate chalkboard"
+    motion_strength: 0.45
+    duration_s: 5
+    style_frame_ref: "observation_bunker"
+    reference_image: null
+    prompt: "Image-to-video inside the observation bunker, [LOCATION] [YEAR]: scientists and officers watching instruments, clipboards, slide rules, Geiger counters, lead glass, chalkboards with yield estimates, concrete and sandbags, handheld-ish subtle camera shake, blinking instrument lights, cool interior practical lighting, [YEAR] technology only, 35mm film, 1950s Kodachrome, Technicolor, mid-century modern, atomic-age retro sci-fi, matte finishes, Civil Defense aesthetic, 35mm film grain, Ektachrome look"
+    negative_prompt: "morphing, extra limbs, modern clothing, anachronisms, digital artifacts, flat screens, modern computers, digital displays, plastic skin, smiling scientists"
+    seed: null
+    status: "storyboarded"
+    qc_passed: false
+
+  - shot_id: 7
+    scene: 1
+    shot_type: "TV test pattern"
+    description: "Living room TV with static"
+    camera: "Static, slight flicker"
+    focal_length: "50mm"
+    aperture: "f/5.6"
+    lighting: "TV glow, slight flicker"
+    characters: []
+    environment: "ENV_002 Model Home Interior"
+    props:
+      - "TV with test pattern"
+    motion_strength: 0.2
+    duration_s: 4
+    style_frame_ref: "living_room_dinner"
+    reference_image: null
+    prompt: "Image-to-video of the living room television, [LOCATION] [YEAR]: black-and-white TV with test pattern and static, slight flicker, static shot, Formica table and rotary phone in the background, harsh midday sun outside windows with TV glow as practical light, [YEAR] technology only, 35mm film, 1950s Kodachrome, Technicolor, mid-century modern, atomic-age retro sci-fi, pastel desert palette, matte finishes, Civil Defense aesthetic, 35mm film grain, Ektachrome look"
+    negative_prompt: "morphing, extra limbs, modern clothing, anachronisms, digital artifacts, modern TV, flat screen, color broadcast, streaming interface, plastic skin"
+    seed: null
+    status: "storyboarded"
+    qc_passed: false
+
+  - shot_id: 8
+    scene: 1
+    shot_type: "Lemonade close-up"
+    description: "Condensation-less glass, plastic hand"
+    camera: "Macro, extremely subtle"
+    focal_length: "100mm"
+    aperture: "f/11"
+    lighting: "Harsh midday sun macro highlight"
+    characters:
+      - "Plastic Family"
+    environment: "ENV_002 Model Home Interior"
+    props:
+      - "tall lemonade glass"
+      - "straw"
+    motion_strength: 0.15
+    duration_s: 4
+    style_frame_ref: "material_closeup"
+    reference_image: null
+    prompt: "Image-to-video macro close-up, [LOCATION] [YEAR]: condensation-less tall lemonade glass with straw, plastic hand holding it, waxy molded plastic skin and smile seam detail, extremely subtle motion, harsh midday sun macro highlight, [YEAR] technology only, 35mm film, 1950s Kodachrome, Technicolor, mid-century modern, atomic-age retro sci-fi, pastel desert palette, waxy plastic skin, matte finishes, Civil Defense aesthetic, 35mm film grain, Ektachrome look"
+    negative_prompt: "morphing, extra limbs, modern clothing, anachronisms, digital artifacts, condensation, wet glass, natural skin, crumbs, modern straws, plastic-wrap reflections"
+    seed: null
+    status: "storyboarded"
+    qc_passed: false
+
+  - shot_id: 9
+    scene: 1
+    shot_type: "Horizon"
+    description: "Mushroom cloud flash on desert"
+    camera: "Static wide, light pulse, slow build"
+    focal_length: "24mm"
+    aperture: "f/8"
+    lighting: "Atomic flash key light, light pulse"
+    characters: []
+    environment: "Atomic Test Site (Distant)"
+    props:
+      - "mushroom cloud silhouette"
+    motion_strength: 0.6
+    duration_s: 6
+    style_frame_ref: "distant_atomic_test"
+    reference_image: null
+    prompt: "Image-to-video wide of the desert horizon, [LOCATION] [YEAR]: mushroom cloud flash on the distant atomic test site, light pulse across the desert floor, slow build, static wide shot, families frozen watching in the distance, harsh midday sun re-lit by atomic flash as key light, blown-out highlights, [YEAR] technology only, 35mm film, 1950s Kodachrome, Technicolor, mid-century modern, atomic-age retro sci-fi, pastel desert palette, matte finishes, Civil Defense aesthetic, 35mm film grain, Ektachrome look"
+    negative_prompt: "morphing, extra limbs, modern clothing, anachronisms, digital artifacts, modern structures, digital compositing look, CGI mushroom cloud, flat screens"
+    seed: null
+    status: "storyboarded"
+    qc_passed: false
+
+  - shot_id: 10
+    scene: 1
+    shot_type: "Countdown"
+    description: "\"Tomorrow is the big day\" graphic"
+    camera: "Zoom or rack focus"
+    focal_length: null
+    aperture: null
+    lighting: "Bright even title-card lighting"
+    characters: []
+    environment: null
+    props:
+      - "\"TOMORROW IS THE BIG DAY\" graphic"
+      - "atomic countdown ticker"
+    motion_strength: 0.5
+    duration_s: 4
+    style_frame_ref: "countdown_graphic"
+    reference_image: null
+    prompt: "Image-to-video of the countdown graphic, [LOCATION] [YEAR]: 'TOMORROW IS THE BIG DAY' in 1950s atomic typography with a bomb-style countdown ticker, desert background, mushroom cloud silhouette, atom motifs on bunting, zoom or rack focus, bright even title-card lighting, [YEAR] technology only, 35mm film, 1950s Kodachrome, Technicolor, mid-century modern, atomic-age retro sci-fi, pastel desert palette, matte finishes, Civil Defense aesthetic, 35mm film grain, Ektachrome look"
+    negative_prompt: "morphing, extra limbs, modern clothing, anachronisms, digital artifacts, modern typography, flat design, 3D render, digital countdown, LCD, LED"
+    seed: null
+    status: "storyboarded"
+    qc_passed: false
+
+  - shot_id: 11
+    scene: 1
+    shot_type: "Reaction"
+    description: "Family watching the flash, smiles intact"
+    camera: "Static, faces lit by atomic flash"
+    focal_length: "50mm"
+    aperture: "f/4"
+    lighting: "Atomic flash key light on faces"
+    characters:
+      - "Patriarch"
+      - "Matriarch"
+      - "Son (Seven Days child)"
+      - "Daughter"
+    environment: "ENV_001 Desert Town"
+    props: []
+    motion_strength: 0.3
+    duration_s: 5
+    style_frame_ref: "distant_atomic_test"
+    reference_image: null
+    prompt: "Image-to-video of the plastic family watching the atomic flash, [LOCATION] [YEAR]: Patriarch, Matriarch, Son (Seven Days child) and Daughter faces lit by the flash as key light, permanent smiles intact, too-wide eyes, waxy plastic skin, static shot, harsh atomic flash light, pastel desert, [YEAR] technology only, 35mm film, 1950s Kodachrome, Technicolor, mid-century modern, atomic-age retro sci-fi, pastel desert palette, waxy plastic skin, matte finishes, Civil Defense aesthetic, 35mm film grain, Ektachrome look"
+    negative_prompt: "morphing, extra limbs, modern clothing, anachronisms, digital artifacts, natural skin, wrinkles, frowning, smiles reaching eyes, blinking, flat screens"
+    seed: null
+    status: "storyboarded"
+    qc_passed: false
+
+  - shot_id: 12
+    scene: 1
+    shot_type: "End"
+    description: "Fade to pastel white / test pattern"
+    camera: "Dip to white, hold"
+    focal_length: null
+    aperture: null
+    lighting: "Dip to pastel white"
+    characters: []
+    environment: null
+    props:
+      - "TV test pattern"
+    motion_strength: 0.2
+    duration_s: 4
+    style_frame_ref: "title_card"
+    reference_image: null
+    prompt: "Image-to-video end card, [LOCATION] [YEAR]: fade to pastel white, TV test pattern holds, [YEAR] technology only, 35mm film, 1950s Kodachrome, Technicolor, mid-century modern, atomic-age retro sci-fi, pastel desert palette, matte finishes, Civil Defense aesthetic, 35mm film grain, Ektachrome look"
+    negative_prompt: "morphing, extra limbs, modern clothing, anachronisms, digital artifacts, modern graphics, digital glitch, chromatic aberration artifacts, flat screens"
+    seed: null
+    status: "storyboarded"
+    qc_passed: false
+
+consistency_rules:
+  - element: "skin material"
+    rule: "waxy/plastic for family; normal human for military/scientists"
+  - element: "color palette"
+    rule: "Pastel desert for town/family; olive drab for military"
+  - element: "lighting"
+    rule: "Harsh midday sun + golden hour 'tomorrow' beat; atomic flash as key light for climax"
+  - element: "smile logic"
+    rule: "Permanent, too-wide, doesn't reach eyes (family only)"
+  - element: "era lock"
+    rule: "[YEAR] technology only (no flat screens, no modern clothing)"

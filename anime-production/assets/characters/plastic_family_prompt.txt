@@ -1,0 +1,75 @@
+================================================================================
+  CHARACTER PROMPT: PLASTIC FAMILY — "Anime Production" (Phase 1, Higgsfield.ai)
+================================================================================
+
+CHARACTERS: Plastic family — mother, father, sister (mannequins)
+SETTING: [LOCATION] [YEAR] [setting] town, retro suburban living room / front porch
+AESTHETIC: Smiling plastic/mother-father-sister family mannequins, [YEAR]s suburban look
+
+-------------------------------------------------------------------------------
+IMAGE GENERATION PROMPT (Midjourney / Flux / Higgsfield image)
+-------------------------------------------------------------------------------
+
+A family portrait of a smiling plastic family — father, mother, and sister —
+posed together on a [YEAR]s suburban front porch in a [LOCATION] [YEAR] [setting] town.
+All three are mannequins with smooth glossy plastic skin, visible mold seams at
+neck, wrists, and waist, wide fixed cheerful painted smiles, bright glassy
+plastic eyes, rosy painted cheeks. Father: [YEAR]s gray fedora, white short-sleeve
+shirt with narrow tie, khaki trousers, black dress shoes, crew-cut molded
+plastic hair. Mother: [YEAR]s pastel pink dress with cinched waist, white gloves,
+pearl necklace, molded curled blonde plastic hair, white heels. Sister (age 6):
+matching pastel pink party dress, white socks, Mary Jane shoes, pigtails in
+molded plastic, holding a plastic teddy bear. They stand in a row, arms around
+each other, identical frozen smiles. Background: identical pastel tract house,
+white picket fence, manicured [setting] lawn, atomic-age motif (starburst clock,
+Sputnik-style lawn ornaments), harsh [setting] sunlight, long shadows, saturated
+Kodachrome colors, 35mm film grain, retro-futuristic atomic-age aesthetic,
+highly detailed, 8k, photorealistic, uncanny valley charm.
+
+--ar 3:2 --style raw --v 6
+
+-------------------------------------------------------------------------------
+VIDEO GENERATION PROMPT (Higgsfield text-to-video / image-to-video)
+-------------------------------------------------------------------------------
+
+The plastic family stands frozen on the front porch in a synchronized pose,
+smiling at the camera. The camera performs a slow lateral tracking shot (truck
+left to right) across the family, revealing father, mother, then sister. Each
+figure makes only subtle mannequin movements: slight head turns, slow blinks of
+glassy plastic eyes, gentle breathing-still chest movement. A [setting] breeze
+rustles the mother's dress hem and the sister's pigtails slightly. In the
+background, tumbleweeds roll past the white picket fence; a distant mushroom
+cloud glows faintly on the horizon. Lighting is harsh midday sun with a slow
+warm shift toward golden hour. Smooth, dreamy, slightly uncanny family motion at
+24fps.
+
+Mode: image-to-video (animate the family portrait)
+Motion strength: low-medium (0.4–0.5) — figures remain largely static
+Camera: slow truck left-to-right, locked tripod height
+
+-------------------------------------------------------------------------------
+NEGATIVE PROMPT / WHAT TO AVOID
+-------------------------------------------------------------------------------
+
+Real human skin, pores, sweat, natural hair, realistic fabric texture, torn or
+dirty clothing, modern clothing, zippers, logos, contemporary branding,
+weapons, sad or frowning expressions, open mouths, realistic eyes with irises
+and pupils, realistic proportions, asymmetry, extra fingers, merged limbs,
+distorted faces, rain, snow, nighttime, neon signs, cyberpunk, futuristic tech
+beyond [YEAR], low resolution, blurry, horror aesthetic, blood, violence,
+live-action drama tone.
+
+-------------------------------------------------------------------------------
+SUGGESTED SETTINGS
+-------------------------------------------------------------------------------
+
+Aspect ratio: 3:2 (portrait group) or 16:9 (cinematic)
+Model: Higgsfield image model / Flux.1 [pro] / Midjourney v6
+Video model: Higgsfield text-to-video or image-to-video
+Motion strength: 0.4–0.5 (low-medium, largely static mannequins)
+Seed: fixed per family member (see character_consistency_notes.txt)
+Style reference: [YEAR]s Kodachrome, atomic-age retro sci-fi, plastic mannequin
+Character reference: use plastic_family base image as ref; keep mother/father/sister
+seeds consistent across shots
+
+================================================================================

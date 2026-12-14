@@ -1,0 +1,22 @@
+Scene 2 — Plastic Family at Home, Smiling, Uncanny
+===================================================
+
+DETAILED VIDEO GENERATION PROMPT:
+---------------------------------
+A family of four — father, mother, son, daughter — seated at a formica dining table in a pastel kitchen. Father wears an army olive-green uniform; mother wears a mint house dress with apron; children wear matching pastel outfits. All four are smiling unnaturally wide, frozen in place, their skin with a slight waxy, plastic sheen. Their eyes are glassy, unblinking. A roast chicken sits center table under a retro chrome pendant light. Pastel pink walls, mint curtains, chrome trim, atomic-age wallpaper pattern. The family does not move, breathe, or blink — they are mannequins posing as a family. The uncanny valley is palpable. Outside the window, desert sand and heat haze.
+
+CAMERA MOVEMENT AND MOTION DESCRIPTION:
+---------------------------------------
+Slow dolly-right across the dining table, 6 seconds. The family remains completely static — no blinking, no breathing, no shifting. Only the camera moves. Subtle film grain flicker. A slight flicker from the pendant light. Ease-in and ease-out. The motion emphasizes the family's stillness by contrasting it with camera movement.
+
+NEGATIVE PROMPT / WHAT TO AVOID:
+--------------------------------
+No realistic human actors, no blinking, no breathing, no natural facial expressions, no modern clothing, no smartphones, no contemporary furniture, no gore or violence, no handheld shake, no fast motion, no rain, no night scene, no visible crew or equipment, no oversaturated colors.
+
+SUGGESTED SETTINGS:
+-------------------
+- Duration: 6 seconds
+- FPS: 24
+- Motion strength: Low (1/10) — family static, camera only
+- Aspect ratio: 16:9
+- Style keyword: plastic family, uncanny valley, [YEAR]s retro sci-fi, formica kitchen, Kodachrome, mannequin

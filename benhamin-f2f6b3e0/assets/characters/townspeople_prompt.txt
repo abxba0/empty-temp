@@ -1,0 +1,73 @@
+================================================================================
+  CHARACTER PROMPT: TOWNSPEOPLE — "Benhamin" (Phase 1, Higgsfield.ai)
+================================================================================
+
+CHARACTERS: Background desert town residents
+SETTING: Nevada desert town, 1955, suburban streets and storefronts
+AESTHETIC: Plastic-family aesthetic, smiling mannequin residents, 1950s suburban look
+
+--------------------------------------------------------------------------------
+IMAGE GENERATION PROMPT (Midjourney / Flux / Higgsfield image)
+--------------------------------------------------------------------------------
+
+Background townspeople of a 1955 Nevada desert town, plastic-family mannequin
+aesthetic. A diverse group of smiling residents — a mail carrier, a housewife,
+a teenager, a grocer — standing on a suburban sidewalk in front of pastel
+tract houses and a corner store. All have smooth glossy plastic skin with
+visible mold seams at neck and wrists, wide fixed cheerful painted smiles,
+bright glassy plastic eyes, rosy painted cheeks. Clothing is 1950s suburban
+retro: pastel dresses, cardigans, collared shirts, trousers, dresses with
+cinched waists, hats and gloves, all in saturated 1950s colors (mint, pink,
+turquoise, yellow). Hair is molded plastic in neat 1950s styles — victory rolls,
+ducktails, pompadours, beehives. Background: identical pastel houses, white
+picket fences, manicured desert lawns, a soda fountain sign, atomic-age
+starburst motifs, harsh desert sunlight, long shadows, saturated Kodachrome
+colors, 35mm film grain, retro-futuristic atomic-age sci-fi, highly detailed,
+8k, photorealistic, uncanny valley charm.
+
+--ar 16:9 --style raw --v 6
+
+--------------------------------------------------------------------------------
+VIDEO GENERATION PROMPT (Higgsfield text-to-video / image-to-video)
+--------------------------------------------------------------------------------
+
+Townspeople stand on a suburban sidewalk in small groups, smiling at the
+camera. The camera performs a slow lateral tracking shot (truck left to right)
+across the line of residents. Each figure makes only subtle mannequin movements:
+slight head turns, slow blinks of glassy plastic eyes, frozen smiles held
+steady. A desert breeze lifts skirts and shirt hems slightly; tumbleweeds roll
+across the sidewalk. In the background, pastel tract houses, a distant mushroom
+cloud glows faintly on the horizon. Lighting is harsh midday sun shifting
+slowly toward golden hour. Smooth, dreamy, slightly uncanny crowd motion at
+24fps.
+
+Mode: image-to-video (animate the townspeople group shot)
+Motion strength: low-medium (0.4–0.5) — figures largely static
+Camera: slow truck left-to-right, locked tripod height
+
+--------------------------------------------------------------------------------
+NEGATIVE PROMPT / WHAT TO AVOID
+--------------------------------------------------------------------------------
+
+Real human skin, pores, sweat, natural hair, realistic fabric texture, torn or
+dirty clothing, modern clothing, zippers, logos, contemporary branding,
+weapons, sad or frowning expressions, open mouths, realistic eyes with irises
+and pupils, realistic proportions, asymmetry, extra fingers, merged limbs,
+distorted faces, rain, snow, nighttime, neon signs, cyberpunk, futuristic tech
+beyond 1955, low resolution, blurry, horror aesthetic, blood, violence,
+live-action drama tone.
+
+--------------------------------------------------------------------------------
+SUGGESTED SETTINGS
+--------------------------------------------------------------------------------
+
+Aspect ratio: 16:9 (cinematic group shot)
+Model: Higgsfield image model / Flux.1 [pro] / Midjourney v6
+Video model: Higgsfield text-to-video or image-to-video
+Motion strength: 0.4–0.5 (low-medium, largely static mannequins)
+Seed: fixed per townspeople archetype (see character_consistency_notes.txt)
+Style reference: 1950s Kodachrome, atomic-age retro sci-fi, plastic mannequin
+Character reference: use townspeople base image as ref; keep archetypes
+consistent across background shots
+
+================================================================================

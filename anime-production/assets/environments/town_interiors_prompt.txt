@@ -1,0 +1,15 @@
+IMAGE PROMPT
+Interior of a plastic family home, [YEAR]s suburban [LOCATION]. Atomic-age kitchen and living room: Formica countertops in cherry red and turquoise, chrome-edged dinette set, retro refrigerator with rounded corners, linoleum floors with geometric patterns, Eames-style lounge chair, sunburst clock on the wall, starburst mirror, atomic-age decor with boomerang and orbit motifs, pastel upholstery, wood-paneled walls, shag rug, rotary telephone, black-and-white television in a wood console. Plastic family mannequins seated at the table, smiling, frozen in place. Uncanny stillness, Stepford-like perfection. Bright, even lighting, [YEAR]s catalog photography aesthetic, Kodachrome color, highly detailed, cinematic depth of field.
+
+VIDEO PROMPT
+Slow push-in through the living room toward the kitchen. Camera glides forward on a dolly, capturing retro furniture and atomic-age decor. Hazy atmosphere with floating dust motes in the sunlight streaming through picture windows. Slight sway of curtains in an unseen breeze. Plastic family figures remain perfectly still, frozen smiles, unblinking. Warm, slightly faded [YEAR]s home-movie color grade, soft focus at edges, cinematic motion, 24 fps, gentle push creating an uneasy, surreal feeling.
+
+NEGATIVE PROMPT
+Modern furniture, smart devices, flat-screen TVs, computers, contemporary electronics, messy rooms, clutter, dirty dishes, people with realistic skin, realistic movement, blinking, breathing, night, dark lighting, horror, gore, blood, broken items, peeling paint, water damage, low resolution, blur, artifacts, extra limbs, deformed faces.
+
+SUGGESTED SETTINGS
+Aspect ratio: 16:9 (cinematic) or 4:3 (vintage home movie)
+Model: Higgsfield.ai video model (motion-optimized)
+Motion strength: low (1-2/5)
+Camera: slow dolly push-in, 24 fps
+Lighting: bright even indoor light, soft window light

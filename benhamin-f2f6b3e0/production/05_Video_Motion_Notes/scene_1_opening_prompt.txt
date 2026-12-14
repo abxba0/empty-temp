@@ -1,0 +1,1 @@
+../../assets/video_clips/scene_1_opening_prompt.txt

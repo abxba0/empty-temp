@@ -1,0 +1,25 @@
+# Placeholder environment prompt — Seven Days
+# Project: seven-days | Creator: @fotachu | Platform: Higgsfield.ai
+# Setting: [LOCATION, YEAR] (fill in before generating)
+
+## ENVIRONMENT
+Name: [ENVIRONMENT_NAME]
+Location type: [desert town / model home interior / Main Street / army base / observation bunker / open desert]
+Setting: [LOCATION, YEAR] — army-built desert town
+Era: [YEAR]
+
+## IMAGE PROMPT
+[DESCRIBE ENVIRONMENT], [ARCHITECTURE], [LOCATION], [YEAR], [LIGHTING], [PALETTE — pastel pink/mint/mustard/sand/army olive], shot on 35mm film, [FOCAL_LENGTH]mm, [APERTURE], 1950s atomic-age retro sci-fi, Kodachrome/Technicolor, cinematic establishing shot.
+
+## VIDEO PROMPT (image-to-video)
+Static or slow camera move (drone push-in / pan / dolly), subtle environmental motion (dust, flags, smoke), [DURATION_S]s duration, reference image: [ENVIRONMENT_BASE_IMAGE], style reference: [KODACHROME_STYLE_REF].
+
+## NEGATIVE PROMPT
+Modern buildings, skyscrapers, contemporary vehicles, smartphones, realistic pedestrians, handheld camera shake, fast cuts, rain, storms, night scene, dystopian decay, graffiti, visible film crew.
+
+## SUGGESTED SETTINGS
+Model: FLUX.2 Pro / Soul Cinema
+Aspect ratio: 16:9
+Focal length: [24-28mm wide / 35-50mm medium]
+Aperture: f/8
+Seed: [LOCKED_SEED]

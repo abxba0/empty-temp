@@ -1,0 +1,125 @@
+================================================================================
+  CHARACTER CONSISTENCY NOTES — "Decretum" (Phase 1, Higgsfield.ai)
+================================================================================
+
+Purpose: Keep the Decretum, the plastic family, army personnel, and
+townspeople visually consistent across every image and video generation in
+Higgsfield.ai, Midjourney, and Flux.
+
+--------------------------------------------------------------------------------
+1. CHARACTER REFERENCE (image-to-image / image-to-video)
+--------------------------------------------------------------------------------
+
+Generate ONE canonical base image per character first:
+- the_decretum_prompt.txt   -> base image: the_decretum_base.png
+- plastic_family_prompt.txt   -> base image: plastic_family_base.png
+- army_personnel_prompt.txt   -> base image: army_personnel_base.png
+- townspeople_prompt.txt      -> base image: townspeople_base.png
+
+Use each base image as a character reference (--cref / image reference) in all
+subsequent generations of that character. This locks in face, hair, clothing,
+and plastic-mannequin texture so the character looks the same in close-ups,
+wide shots, and different poses.
+
+In Higgsfield: upload the base image as the style/character reference when
+generating new shots, or use it as the input frame for image-to-video.
+
+--------------------------------------------------------------------------------
+2. SEED LOCKING
+--------------------------------------------------------------------------------
+
+Record and reuse the same seed for each character across all generations so
+noise, lighting, and plastic texture remain stable:
+
+- the_decretum:    SEED_DECRETUM   (e.g., 4211)
+- plastic family:    SEED_FAMILY      (e.g., 8832) — one seed for the group;
+                     use per-member seeds for solo shots (mother, father,
+                     sister)
+- army personnel:    SEED_ARMY        (e.g., 1776) — per soldier/officer
+- townspeople:       SEED_TOWNS       (e.g., 5550) — per archetype
+
+Always pass the seed explicitly (--seed in Midjourney; seed parameter in
+Higgsfield/Flux). Do not randomize seeds for character shots.
+
+--------------------------------------------------------------------------------
+3. STYLE REFERENCE
+--------------------------------------------------------------------------------
+
+Use a single style reference for every character to keep the atomic-age look
+unified:
+
+Style reference image: 1950s Kodachrome desert town, pastel tract houses,
+mushroom cloud on horizon, harsh sunlight, saturated colors, 35mm film grain.
+
+Apply as --sref (Midjourney) or style reference in Higgsfield/Flux on every
+generation. Keep the style reference identical across all character files so
+the Decretum, family, soldiers, and townspeople look like they inhabit the
+same film.
+
+--------------------------------------------------------------------------------
+4. PROMPT CONSISTENCY RULES
+--------------------------------------------------------------------------------
+
+- Always include these anchors in every character prompt:
+    * "plastic-family mannequin aesthetic"
+    * "smooth glossy plastic skin, visible mold seams at neck and wrists"
+    * "wide cheerful painted smile, bright glassy plastic eyes, rosy painted
+      cheeks"
+    * "[YEAR] [PLACE] desert town, atomic-age retro sci-fi"
+    * "harsh midday sunlight, long shadows, saturated Kodachrome colors,
+      35mm film grain"
+- Never change clothing, hair color, or face shape between generations unless
+  the story requires it (e.g., the boy changes into pajamas — note it as a
+  deliberate costume change and regenerate the base image for that look).
+- Keep aspect ratio consistent per character type (portrait 3:4 for the boy,
+  3:2 for family/soldiers, 16:9 for townspeople groups) unless a shot demands
+  otherwise.
+
+--------------------------------------------------------------------------------
+5. VIDEO CONSISTENCY (Higgsfield text-to-video / image-to-video)
+--------------------------------------------------------------------------------
+
+- Use image-to-video with the character base image as the input frame whenever
+  possible; this preserves the exact face and plastic texture in motion.
+- Keep motion strength low-medium (0.4–0.6) so mannequins stay largely static
+  with subtle movement (blinks, head turns, breeze in clothing).
+- Use the same seed for text-to-video generations of the same character.
+- Lock camera moves per character type: slow dolly-in for portraits, slow
+  truck for groups/families, slow push-in for soldiers saluting.
+- Match lighting progression across shots: harsh midday sun -> warm golden hour
+  -> dusk, so the film feels like one continuous day ("Tomorrow is the big
+  day").
+
+--------------------------------------------------------------------------------
+6. FILE NAMING CONVENTION
+--------------------------------------------------------------------------------
+
+Store generated assets under assets/characters/generated/:
+
+- the_decretum_base.png
+- the_decretum_closeup_seed4211.png
+- the_decretum_video_seed4211.mp4
+- plastic_family_base.png
+- plastic_family_father_seed8832.png
+- plastic_family_mother_seed8833.png
+- plastic_family_sister_seed8834.png
+- army_personnel_base.png
+- army_soldier_seed1776.png
+- army_officer_seed1777.png
+- townspeople_base.png
+- townspeople_mailcarrier_seed5550.png
+- ...
+
+--------------------------------------------------------------------------------
+7. QUALITY CHECK BEFORE LOCKING A SHOT
+--------------------------------------------------------------------------------
+
+[ ] Face matches base character reference
+[ ] Plastic skin texture and mold seams present
+[ ] Painted smile and glassy plastic eyes intact
+[ ] Clothing matches [YEAR] atomic-age wardrobe
+[ ] Seed recorded
+[ ] Style reference applied (Kodachrome desert town)
+[ ] Negative prompt excludes real skin, modern clothing, weapons, etc.
+
+================================================================================

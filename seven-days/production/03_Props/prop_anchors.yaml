@@ -1,0 +1,82 @@
+metadata:
+  project: "seven-days"
+  version: "1.0"
+  setting: "[LOCATION, YEAR] — army-built desert town, plastic families"
+  phase: "Wave 2 Sub-task 2 — prop anchor still definitions"
+  scope: "Stills only — zero video credits spent in this phase"
+  sources:
+    - "research/film_analysis.md §3 Props / Objects (§3.1 Period-accurate [YEAR] props, §3.2 Plastic props, §3.3 Military props, §3.4 Atomic-age props)"
+    - "production/04_Storyboard_Keyframes/storyboard_matrix.md PART A (base elements PROP_001–PROP_005)"
+    - "production/03_Props/README.md and PROP_MAPPING.md"
+  status_note: "All prop anchors are draft definitions; no images generated in this phase."
+
+props:
+  - id: PROP_001
+    name: "Countdown Object"
+    prop_type: "countdown_object"
+    material: "Printed atomic-age graphic card / bomb-style countdown ticker"
+    era: "[YEAR]"
+    lighting: "Neutral studio pastel"
+    focal_length: "100mm"
+    aperture: "f/11"
+    macro: true
+    dread_signal: true
+    status: "draft"
+    soul_id: null
+    credit_tier: "Low"
+
+  - id: PROP_002
+    name: "Military Signage"
+    prop_type: "military_signage"
+    material: "Olive-drab stencil on metal/wood signage"
+    era: "[YEAR]"
+    lighting: "Harsh midday sun / dusk; army olive rim light"
+    focal_length: "35mm"
+    aperture: "f/5.6"
+    macro: false
+    dread_signal: false
+    status: "draft"
+    soul_id: null
+    credit_tier: "Low"
+
+  - id: PROP_003
+    name: "Starburst Clock"
+    prop_type: "atomic_decor"
+    material: "Molded plastic/metal mid-century starburst wall clock"
+    era: "[YEAR]"
+    lighting: "Warm interior practical pastel light"
+    focal_length: "50mm"
+    aperture: "f/5.6"
+    macro: false
+    dread_signal: false
+    status: "draft"
+    soul_id: null
+    credit_tier: "Low"
+
+  - id: PROP_004
+    name: "Plastic Accessory"
+    prop_type: "plastic_accessory"
+    material: "Molded waxy plastic (doll, toy truck, lemonade glass, picnic basket, checkered tablecloth)"
+    era: "[YEAR]"
+    lighting: "Warm interior pastel / harsh midday sun macro highlight"
+    focal_length: "85mm"
+    aperture: "f/5.6"
+    macro: true
+    dread_signal: false
+    status: "draft"
+    soul_id: null
+    credit_tier: "Low"
+
+  - id: PROP_005
+    name: "Era Objects"
+    prop_type: "era_object"
+    material: "[YEAR] era tech — bakelite rotary phone, B&W TV cabinet, paper, metal, glass"
+    era: "[YEAR]"
+    lighting: "Practical TV glow / harsh midday sun"
+    focal_length: "35mm"
+    aperture: "f/5.6"
+    macro: false
+    dread_signal: false
+    status: "draft"
+    soul_id: null
+    credit_tier: "Low"

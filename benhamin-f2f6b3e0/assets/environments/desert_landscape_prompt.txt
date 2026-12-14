@@ -1,0 +1,15 @@
+IMAGE PROMPT
+Establishing shot of the open Nevada desert, 1955. Vast, empty desert landscape stretching to the horizon. Dusty desert roads cutting through sand and sagebrush. Distant mountain ranges rising against the sky, layered ridgelines fading into atmospheric perspective. Big sky, expansive clouds, pale blue overhead, harsh desert sun. Scattered Joshua trees, dry scrub, rocky outcrops, sand dunes. Retro 1950s American West, mid-century road trip aesthetic. Color palette: dusty ochre, tan, sage green, pale blue, burnt orange. Shot on 35mm film, wide-angle lens, cinematic composition, highly detailed, sharp focus.
+
+VIDEO PROMPT
+Slow aerial-style drone move forward over the desert landscape. Camera travels low over dusty roads, approaching distant mountains on the horizon. Fine dust kicking up from an unseen vehicle, swirling across the road. Heat shimmer distorting the horizon line. Big sky with slow-moving clouds casting soft shadows across the land. Bright midday sun, high contrast, warm vintage color grade. Cinematic motion, 24 fps, sense of isolation and vastness, slightly retro 1950s documentary feel.
+
+NEGATIVE PROMPT
+Cities, buildings, houses, roads with modern pavement, cars, people, power lines, cell towers, lush forests, rivers, lakes, oceans, rain, snow, fog, night, darkness, modern infrastructure, futuristic elements, low resolution, blur, artifacts, deformed terrain.
+
+SUGGESTED SETTINGS
+Aspect ratio: 16:9 (cinematic) or 2.39:1 (ultrawide)
+Model: Higgsfield.ai video model (motion-optimized)
+Motion strength: moderate (3/5)
+Camera: slow forward drone move, 24 fps
+Lighting: bright midday desert sun, high contrast

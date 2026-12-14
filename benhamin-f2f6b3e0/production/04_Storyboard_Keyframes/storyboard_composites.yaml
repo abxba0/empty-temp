@@ -1,0 +1,178 @@
+project: "Benhamin"
+phase: 3
+folder: "production/04_Storyboard_Keyframes/"
+source: "production/04_Storyboard_Keyframes/storyboard_matrix.md (Part B — Composite Storyboard Keyframes)"
+workflow: "BLUEPRINT.md Phase 3 Cinema Studio Image Mode — stills only, zero video credits"
+composite_workflow:
+  step_1: "Generate anchor stills on neutral backgrounds (Part A elements CHAR_001-006, ENV_001-005, PROP_001-004)"
+  step_2: "Save each anchor still as a Soul ID / Element in Higgsfield Cinema Studio"
+  step_3: "Composite locked Part A elements into storyboard scenes in Image Mode (frames 1-8)"
+  step_4: "Set focal length, aperture, and blocking per frame"
+  step_5: "Lock Kodachrome/Technicolor style reference + 1955 pastel palette across all frames"
+  step_6: "Export keyframes as PNG for the animatic"
+style_lock:
+  style_reference: "1950s Kodachrome/Technicolor emulation — saturated faded pastels, warm highlight roll-off, deep crunching shadows, 35mm grain, slight chromatic aberration, halation"
+  color_palette: "pastel pink / mint / mustard / sand for town & family; army olive for military; waxy skin tones for plastic family; flash white for atomic climax"
+  era_lock: "1955 technology only — rotary phone, test-pattern TV, slide rules; no flat screens or modern clothing"
+  focal_length_grammar: "24-28mm wide establishing, 35-50mm medium groups, 85mm+ close-ups, 100mm macro for props/details"
+  consistency_rule: "Same focal-length family per shot type across cuts; plastic families front-on/symmetrical; military off-center/observational"
+keyframes:
+  - keyframe_id: KF_001
+    shot_id: SH_001
+    scene: "Opening desert town establishing"
+    shot_type: WS
+    description: "Wide establishing of the army-built Nevada desert town at high noon; identical pastel tract homes, radial/grid plan, guard tower at left perimeter, military convoy rolling down Main Street, desert encroaching at frame edges."
+    blocking: "Town center wide; guard tower at left perimeter; military convoy down Main Street; desert framing at frame edges."
+    composited_elements:
+      - ENV_001
+      - PROP_002
+    lighting: "Harsh midday desert sun, hard shadows, warm highlight roll-off."
+    mood: "Eerie perfection, isolation."
+    composition_notes: "Wide angle exaggerates flatness and uniformity (Phase 1 §2.2). Identical pastel tract homes, radial plan, 'Welcome' sign. Style frame SF_002 Town establishing."
+    focal_length: "24mm"
+    aperture: "f/8"
+    style_frame_ref: SF_002
+    reference_image_ids: null
+    status: composited
+    export_format: "PNG keyframe"
+    zero_video_credits: true
+  - keyframe_id: KF_002
+    shot_id: SH_002
+    scene: "Benhamin protagonist portrait"
+    shot_type: ECU
+    description: "Centered front-on extreme close-up of the Benhamin; slight 3/4 turn, cowlick visible, oversized painted smile filling lower frame, waxy plastic skin."
+    blocking: "Centered front-on, slight 3/4 turn; cowlick visible; painted smile fills lower frame."
+    composited_elements:
+      - CHAR_001
+    lighting: "Hard desert sunlight, warm highlights on waxy skin, deep shadow under brow."
+    mood: "Innocent but uncanny."
+    composition_notes: "Smile seam legible, Kodachrome grain, eyes don't smile; front-on symmetrical family-portrait framing (Phase 1 §2.5). Style frame SF_003 Family portrait."
+    focal_length: "85mm"
+    aperture: "f/2.8"
+    style_frame_ref: SF_003
+    reference_image_ids: null
+    status: composited
+    export_format: "PNG keyframe"
+    zero_video_credits: true
+  - keyframe_id: KF_003
+    shot_id: SH_003
+    scene: "Plastic family dinner table"
+    shot_type: MS
+    description: "Plastic family seated around the Formica table: father at head, mother left, boy right, sister foreground holding lemonade; symmetrical, centered, frozen broadcast-cheerful smiles."
+    blocking: "Father at head of table, mother left, boy right, sister foreground holding lemonade; symmetrical, centered."
+    composited_elements:
+      - CHAR_001
+      - CHAR_002
+      - CHAR_003
+      - CHAR_004
+      - ENV_002
+      - PROP_004
+    lighting: "Practical test-pattern TV glow + warm overhead interior light, no fill."
+    mood: "Broadcast-cheerful, frozen."
+    composition_notes: "Formica table, rotary phone, test-pattern TV in background; no crumbs/condensation; plastic smiles permanent (Phase 1 §3.4). Style frame SF_004 Living room dinner."
+    focal_length: "35mm"
+    aperture: "f/5.6"
+    style_frame_ref: SF_004
+    reference_image_ids: null
+    status: composited
+    export_format: "PNG keyframe"
+    zero_video_credits: true
+  - keyframe_id: KF_004
+    shot_id: SH_004
+    scene: "Army officer close-up"
+    shot_type: ECU
+    description: "Army officer off-center in profile/3/4, sunglasses, grave expression, normal human skin contrasting with the plastic world."
+    blocking: "Off-center observational framing, profile/3/4 turn; lower in frame."
+    composited_elements:
+      - CHAR_005
+      - ENV_004
+    lighting: "Harsh olive-drab rim light, high contrast, cool military tone vs warm desert."
+    mood: "Dread, real-human contrast."
+    composition_notes: "Only 'real' human in a fake world; lower off-center observational framing (Phase 1 §2.5). Style frame SF_005 Military close-up."
+    focal_length: "85mm"
+    aperture: "f/2.8"
+    style_frame_ref: SF_005
+    reference_image_ids: null
+    status: composited
+    export_format: "PNG keyframe"
+    zero_video_credits: true
+  - keyframe_id: KF_005
+    shot_id: SH_001
+    scene: "Main Street"
+    shot_type: WS
+    description: "Main Street wide down the road; plastic families waving from porches both sides, bunting overhead, empty sidewalks, military convoy."
+    blocking: "Street center down the road; plastic families waving from porches both sides; bunting overhead."
+    composited_elements:
+      - ENV_003
+      - CHAR_006
+      - PROP_002
+    lighting: "Golden-hour 'tomorrow' beat, long shadows stretching across Main Street, warm desert orange."
+    mood: "Surreal symmetry, ticking clock."
+    composition_notes: "Identical pastel homes repeating, military convoy, 'Welcome to [town]' sign; 28mm keeps group readable (Phase 1 §2.2). Style frame SF_002 Town establishing. Supports SH_001 Opening Establishing (Main Street angle)."
+    focal_length: "28mm"
+    aperture: "f/8"
+    style_frame_ref: SF_002
+    reference_image_ids: null
+    status: composited
+    export_format: "PNG keyframe"
+    zero_video_credits: true
+  - keyframe_id: KF_006
+    shot_id: SH_010
+    scene: "Countdown object on table"
+    shot_type: ECU
+    description: "Countdown ticker centered on the Formica table, plastic hand (gloved) resting beside it, shallow depth; macro detail on countdown digits."
+    blocking: "Countdown ticker centered on Formica table; plastic hand beside it; shallow depth of field."
+    composited_elements:
+      - PROP_001
+      - PROP_004
+    lighting: "Countdown-bulb practical light, hard directional shadow, warm interior."
+    mood: "Ticking dread, structural spine."
+    composition_notes: "Macro detail on countdown digits; graphic motion/zoom done in post (Phase 1 §2.6). Style frame SF_009 Countdown graphic."
+    focal_length: "100mm macro"
+    aperture: "f/11"
+    style_frame_ref: SF_009
+    reference_image_ids: null
+    status: composited
+    export_format: "PNG keyframe"
+    zero_video_credits: true
+  - keyframe_id: KF_007
+    shot_id: SH_005
+    scene: "Army base at dusk"
+    shot_type: WS
+    description: "Perimeter guard tower center, MPs at checkpoint left, barbed wire foreground, desert beyond fence right; army-built base boundary between fake town and real desert."
+    blocking: "Guard tower center; MPs at checkpoint left; barbed wire foreground; desert beyond fence right."
+    composited_elements:
+      - ENV_004
+      - CHAR_006
+    lighting: "Neon dusk cyan-blue vs warm desert orange, army olive uniforms."
+    mood: "Boundary, tension."
+    composition_notes: "Olive drab counterpoint to pastel town; checkpoint as threshold between fake town and real desert (Phase 1 §3.2). Style frame SF_006 Checkpoint."
+    focal_length: "35mm"
+    aperture: "f/5.6"
+    style_frame_ref: SF_006
+    reference_image_ids: null
+    status: composited
+    export_format: "PNG keyframe"
+    zero_video_credits: true
+  - keyframe_id: KF_008
+    shot_id: SH_009
+    scene: "Atomic flash hint / the big day"
+    shot_type: WS
+    description: "Horizon centered; mushroom-cloud silhouette or atomic flash over distant test site, town silhouetted in foreground, families frozen with smiles intact."
+    blocking: "Horizon centered; mushroom-cloud silhouette / flash over distant test site; town silhouetted foreground; families frozen."
+    composited_elements:
+      - ENV_001
+      - ENV_004
+    lighting: "Atomic flash white key light, blown-out desert highlights, re-lights every face."
+    mood: "Climax dread."
+    composition_notes: "Flash as key light (Phase 1 §2.3); smiles still intact; silence before flash; climax sound + light + unchanging expression. Also serves SH_011 Family Reaction (faces lit by atomic flash). Style frame SF_008 Distant atomic test."
+    focal_length: "24mm"
+    aperture: "f/8"
+    style_frame_ref: SF_008
+    reference_image_ids: null
+    status: composited
+    export_format: "PNG keyframe"
+    zero_video_credits: true
+keyframe_count: 8
+export_naming_convention: "LB_F01_<scene>_<shot type>_<focal>mm.png (e.g. LB_F01_OpeningTown_WS_24mm.png)"
+credit_note: "All keyframes are still composites — zero video credits spent. Soul IDs / reference_image_ids remain null until anchor stills are approved, upscaled to 2K, and registered as Elements in Higgsfield Cinema Studio."

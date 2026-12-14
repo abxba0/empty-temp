@@ -1,0 +1,18 @@
+IMAGE PROMPT
+A close-up product shot of objects hinting that "[placeholder hook]" at the [LOCATION] test site: wooden countdown calendar block flipped to T-minus one, "A-BOMB TEST TOMORROW" hand-painted sign, "GROUND ZERO" and "DANGER HIGH VOLTAGE" stenciled signage, Geiger counter with clicking dial, fallout shelter brochure, dosimeter badge, atomic-test viewing tickets, "PROGRESS IS OUR MOST IMPORTANT PRODUCT" bunting, plastic family watching a distant mushroom-cloud silhouette on a pocket radio, countdown chalkboard on an easel, coiled cable to a detonator box. Desert dust, harsh [LOCATION] sun, [YEAR]s military-civilian mix, uncanny optimism underlined by dread. Retro sci-fi atomic-age aesthetic, photorealistic product photography, 8k, Kodachrome palette with sickly yellow-green atomic accent.
+
+VIDEO PROMPT
+Slow camera push-in (dolly) across the big-day objects on a folding table. Secondary motion: Geiger counter needle twitches once, countdown calendar page flutters, bunting sways in a desert wind, light shifts across the dosimeter badge and signage as the camera moves, heat haze shimmers behind the mushroom-cloud silhouette. Objects otherwise static, frozen anticipation. Shallow depth of field, harsh desert light, deep shadows. Slow cinematic pace, growing unease, atomic-age color grade with yellow-green accent.
+
+NEGATIVE PROMPT
+Actual mushroom cloud, explosion, fire, radiation glow, nuclear blast imagery, modern Geiger counters with digital displays, modern signage, LED, screens, contemporary fonts, post-[YEAR] design, clean unstenciled signs, lack of dust, indoor soft lighting, overcast, rain, character movement, talking, blinking, motion blur, handheld shake, low resolution, grain, happy resolved ending, celebration, party atmosphere.
+
+SUGGESTED SETTINGS
+Model: Midjourney v6 / Runway Gen-3 / Luma Dream Machine
+Aspect ratio: 16:9 (image), 2.39:1 or 16:9 (video)
+Stylize: 250 (Midjourney)
+Motion strength: 3-5 (subtle tension motion)
+Camera: Macro, 50mm-100mm equivalent, slow dolly-in
+Lighting: Harsh desert sun, hard shadows, heat haze, sickly yellow-green atomic accent
+Color grade: Faded Kodachrome [YEAR] with yellow-green atomic accent
+Seed: fixed per signage set for lettering consistency

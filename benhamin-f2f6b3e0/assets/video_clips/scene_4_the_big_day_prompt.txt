@@ -1,0 +1,22 @@
+Scene 4 — Climax Hint, the Big Day Approaches
+==============================================
+
+DETAILED VIDEO GENERATION PROMPT:
+---------------------------------
+The climax hint for "Benhamin." The desert town at the moment before the big day. The sky is an unnatural neon dusk — electric purple, magenta, and orange — with searchlights from the army base cutting through. The little boy from Scene 1 stands alone at the center of main street, facing the army base, his expression vacant and plastic. Pastel homes line the street, their smiling plastic families frozen on porches. Army trucks idle with engines running, headlights on. Heat haze shimmers over the sand. A single piece of paper flutters down the empty street. The atmosphere is thick with anticipation — something is about to happen, but it is not yet revealed. Retro-futurist 1950s atomic-age surrealism, uncanny and expectant.
+
+CAMERA MOVEMENT AND MOTION DESCRIPTION:
+---------------------------------------
+Slow drone push-in toward the boy at the center of main street, 9 seconds. The boy does not move — no blinking, no breathing. Searchlights sweep across the scene. A piece of paper flutters down the street in the wind. Subtle flicker from headlights and floodlights. Ease-in at start, hold at the end. The motion builds tension by closing the distance to the still, unmoving boy.
+
+NEGATIVE PROMPT / WHAT TO AVOID:
+--------------------------------
+No revelation of the event, no explosion, no violence, no gore, no modern technology, no smartphones, no realistic human movement, no handheld shake, no fast cuts, no rain, no full night (neon dusk only), no visible crew or equipment, no oversaturated colors beyond the neon dusk palette.
+
+SUGGESTED SETTINGS:
+-------------------
+- Duration: 9 seconds
+- FPS: 24
+- Motion strength: Medium (4/10) — searchlights, fluttering paper, subtle light flicker
+- Aspect ratio: 16:9
+- Style keyword: climax hint, atomic-age retro sci-fi, neon dusk, plastic family, desert town, Kodachrome, anticipation

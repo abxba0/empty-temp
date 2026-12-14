@@ -1,0 +1,1 @@
+../../assets/environments/street_scene_prompt.txt

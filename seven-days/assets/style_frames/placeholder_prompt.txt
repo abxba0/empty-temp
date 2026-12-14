@@ -1,0 +1,24 @@
+# Placeholder style frame prompt — Seven Days
+# Project: seven-days | Creator: @fotachu | Platform: Higgsfield.ai
+# Setting: [LOCATION, YEAR] (fill in before generating)
+
+## STYLE FRAME
+Frame name: [FRAME_NAME — e.g. Title card, Town establishing, Family portrait]
+Subject: [SUBJECT_OF_FRAME]
+Era: [YEAR]
+Lighting: [harsh midday sun / golden hour / neon dusk / atomic flash]
+Palette: [pastel pink / mint / mustard / desert sand / army olive]
+Camera movement: [static / slow push-in / zoom / rack focus]
+Style keywords: 1950s Kodachrome, Technicolor, mid-century modern, atomic-age retro sci-fi, pastel desert palette, waxy plastic skin, 35mm film grain
+
+## IMAGE PROMPT
+Style frame: [FRAME_NAME]. [SUBJECT], [YEAR]. [LIGHTING]. [PALETTE]. [CAMERA_MOVEMENT]. [STYLE_KEYWORDS].
+
+## NEGATIVE PROMPT
+No modern technology, no smartphones or laptops, no contemporary fashion, no realistic human actors with imperfections, no gore or violence, no night scenes, no handheld camera shake, no fast motion, no rain or weather effects, no dystopian grit, no visible film crew or equipment.
+
+## SUGGESTED SETTINGS
+Model: Soul Cinema / FLUX.2 Pro
+Aspect ratio: 16:9 or 3:4
+Seed: [LOCKED_SEED]
+Style reference: 1950s Kodachrome, atomic-age retro sci-fi, plastic mannequin, pastel tract houses, [LOCATION] sky, mushroom cloud on horizon, 35mm film grain

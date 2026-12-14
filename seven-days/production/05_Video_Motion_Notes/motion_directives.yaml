@@ -1,0 +1,222 @@
+project: "Seven Days"
+phase: 5
+folder: "production/05_Video_Motion_Notes/"
+source: "research/film_analysis.md Section 5 (Video Clips + motion notes per category)"
+constraint: "Stills-first; zero video credits until all stills pass QC and the free animatic is approved; I2V from locked PNG keyframes in 04_Storyboard_Keyframes/"
+clip_rules:
+  duration_s: "4-6 seconds per clip"
+  fps: 24
+  aspect_ratio: "16:9"
+  credit_rule: "Video is generated LAST, one clip at a time, only after the animatic gate opens (credit_gate.md). Expect ~10:1 reject:keep ratio for hero shots."
+motion_categories:
+  plastic_family: "Low motion strength. Subtle blinking, head tilts, fabric flutter. Never full-body locomotion (breaks the plastic illusion)."
+  military: "Normal human motion, but restrained. Slow pushes for dread."
+  environmental: "Higher motion for dust, flags, smoke, atomic flash."
+  countdown_title: "Graphic motion, typographic animation (done in post rather than generated)."
+negative_prompt_default: "morphing, warping, shifting geometry, melting faces, changing proportions, extra limbs, flickering textures, expression changes, anatomy errors"
+motion_directives:
+  - shot_id: SH_001
+    scene: Opening Establishing
+    shot_type: WS
+    category: environmental
+    motion_directive: "Slow drone push-in over the desert town; military convoy rolls down Main Street; subtle dust particles and flag flutter at the perimeter."
+    motion_strength: 0.30
+    camera_move: dolly
+    subject_motion: dust_particles, flag_flutter, convoy_roll
+    duration_s: 6
+    motion_brush_regions:
+      - "sky: static"
+      - "town: static"
+      - "convoy: forward_drift"
+      - "perimeter_dust: slow_drift"
+    negative_prompt: "morphing, warping, shifting geometry, melting, flickering structures, changing proportions"
+    reference_image_id: null
+    expected_takes: "10:1 reject:keep (hero establishing shot)"
+    status: pending
+  - shot_id: SH_002
+    scene: Porch
+    shot_type: MS
+    category: plastic_family
+    motion_directive: "Static tripod; plastic family waves with frozen smiles; subtle wind in hair and clothes."
+    motion_strength: 0.25
+    camera_move: static
+    subject_motion: blinking, hair_flutter, fabric_flutter
+    duration_s: 5
+    motion_brush_regions:
+      - "face: static"
+      - "hair: upward_drift"
+      - "clothes: gentle_drift"
+      - "hands: static"
+    negative_prompt: "morphing, full-body locomotion, walking, expression changes, melting faces"
+    reference_image_id: null
+    expected_takes: "10:1 reject:keep (hero shot)"
+    status: pending
+  - shot_id: SH_003
+    scene: Dinner Table
+    shot_type: MS
+    category: plastic_family
+    motion_directive: "Slow dolly-in on the family at the table; minimal character motion, frozen broadcast-cheerful expressions."
+    motion_strength: 0.20
+    camera_move: dolly
+    subject_motion: subtle_blinking, minimal
+    duration_s: 5
+    motion_brush_regions:
+      - "faces: static / slight_blink"
+      - "table: static"
+      - "bodies: static"
+    negative_prompt: "morphing, locomotion, expression changes, melting faces, extra limbs"
+    reference_image_id: null
+    expected_takes: "10:1 reject:keep (hero shot)"
+    status: pending
+  - shot_id: SH_004
+    scene: Officer Close-up
+    shot_type: ECU
+    category: military
+    motion_directive: "Static with slight push-in; grave expression, restrained normal human motion, subtle blinking."
+    motion_strength: 0.35
+    camera_move: dolly
+    subject_motion: blinking, subtle_head
+    duration_s: 4
+    motion_brush_regions:
+      - "face: slight_push"
+      - "eyes: blink"
+      - "sunglasses: static"
+    negative_prompt: "morphing, melting, anatomy errors, expression shifts, warping"
+    reference_image_id: null
+    expected_takes: "10:1 reject:keep (hero shot)"
+    status: pending
+  - shot_id: SH_005
+    scene: Checkpoint
+    shot_type: WS
+    category: environmental
+    motion_directive: "Static; MP at the gate; dust particles in light; barbed wire and guard tower still."
+    motion_strength: 0.40
+    camera_move: static
+    subject_motion: dust_particles
+    duration_s: 5
+    motion_brush_regions:
+      - "light_shafts: drifting_dust"
+      - "gate: static"
+      - "tower: static"
+    negative_prompt: "morphing, geometry shifts, flickering, melting"
+    reference_image_id: null
+    expected_takes: "10:1 reject:keep"
+    status: pending
+  - shot_id: SH_006
+    scene: Observation Bunker
+    shot_type: MS
+    category: military
+    motion_directive: "Handheld-ish subtle shake; scientists watching instruments; blinking lights on panels."
+    motion_strength: 0.35
+    camera_move: static
+    subject_motion: blinking_lights, subtle_observer_movement
+    duration_s: 5
+    motion_brush_regions:
+      - "instrument_lights: blink"
+      - "faces: static"
+      - "instruments: static"
+    negative_prompt: "morphing, warping, flickering geometry, melting"
+    reference_image_id: null
+    expected_takes: "10:1 reject:keep"
+    status: pending
+  - shot_id: SH_007
+    scene: TV Test Pattern
+    shot_type: ECU
+    category: environmental
+    motion_directive: "Static; living-room TV test pattern with slight static flicker."
+    motion_strength: 0.15
+    camera_move: static
+    subject_motion: screen_flicker
+    duration_s: 3
+    motion_brush_regions:
+      - "screen: flicker"
+      - "frame: static"
+    negative_prompt: "morphing, shifting patterns, geometry changes, melting"
+    reference_image_id: null
+    expected_takes: "10:1 reject:keep"
+    status: pending
+  - shot_id: SH_008
+    scene: Lemonade Close-up
+    shot_type: ECU
+    category: plastic_family
+    motion_directive: "Macro close-up of plastic hand and condensation-less lemonade glass; extremely subtle motion."
+    motion_strength: 0.10
+    camera_move: static
+    subject_motion: extremely_subtle
+    duration_s: 4
+    motion_brush_regions:
+      - "glass: static"
+      - "hand: static"
+      - "liquid: static"
+    negative_prompt: "morphing, condensation appearing, melting, geometry shifts, warping"
+    reference_image_id: null
+    expected_takes: "10:1 reject:keep"
+    status: pending
+  - shot_id: SH_009
+    scene: Horizon Atomic Flash
+    shot_type: WS
+    category: environmental
+    motion_directive: "Static wide; light pulse and slow build of atomic flash on the horizon; mushroom-cloud silhouette."
+    motion_strength: 0.50
+    camera_move: static
+    subject_motion: light_pulse, slow_build, flash
+    duration_s: 3
+    motion_brush_regions:
+      - "horizon: light_pulse"
+      - "sky: flash_build"
+      - "town: static"
+    negative_prompt: "morphing, geometry shifts, melting, flickering structures"
+    reference_image_id: null
+    expected_takes: "10:1 reject:keep"
+    status: pending
+  - shot_id: SH_010
+    scene: Countdown Graphic
+    shot_type: ECU
+    category: countdown_title
+    motion_directive: "Zoom or rack focus on the countdown graphic; typographic animation done in post rather than generated."
+    motion_strength: 0.40
+    camera_move: zoom
+    subject_motion: countdown_digits, typographic
+    duration_s: 4
+    motion_brush_regions:
+      - "digits: zoom / rack_focus"
+      - "background: static"
+    negative_prompt: "morphing, shifting typography, melting digits, warping"
+    reference_image_id: null
+    expected_takes: "10:1 reject:keep"
+    status: pending
+    post_note: "Graphic motion and typographic animation handled in post; generation only needs the static countdown object plate."
+  - shot_id: SH_011
+    scene: Family Reaction
+    shot_type: MS
+    category: plastic_family
+    motion_directive: "Static; family faces lit by the atomic flash; smiles intact; subtle blinking."
+    motion_strength: 0.25
+    camera_move: static
+    subject_motion: blinking, flash_lighting
+    duration_s: 4
+    motion_brush_regions:
+      - "faces: flash_lit / static"
+      - "bodies: static"
+      - "hair: static"
+    negative_prompt: "morphing, expression changes, melting, geometry shifts, locomotion"
+    reference_image_id: null
+    expected_takes: "10:1 reject:keep"
+    status: pending
+  - shot_id: SH_012
+    scene: End Fade to White
+    shot_type: WS
+    category: countdown_title
+    motion_directive: "Dip to pastel white / test pattern hold; fade out."
+    motion_strength: 0.10
+    camera_move: static
+    subject_motion: fade_to_white
+    duration_s: 3
+    motion_brush_regions:
+      - "frame: fade_to_white"
+    negative_prompt: "morphing, shifting colors, geometry changes, melting"
+    reference_image_id: null
+    expected_takes: "10:1 reject:keep"
+    status: pending
+motion_directive_count: 12
+soul_id_note: "reference_image_id is null for all shots until the corresponding storyboard keyframe PNG is approved, upscaled to 2K, and registered as a Soul ID / Element in Higgsfield Cinema Studio."

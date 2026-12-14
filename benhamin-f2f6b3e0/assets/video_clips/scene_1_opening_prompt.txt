@@ -1,0 +1,22 @@
+Scene 1 — Opening Establishing Shot of the Desert Town
+======================================================
+
+DETAILED VIDEO GENERATION PROMPT:
+---------------------------------
+Opening establishing shot for "Benhamin." A perfect desert town in [SETTING: LOCATION, YEAR], built by the army. Pastel-pink and mint-green tract homes line a wide, empty boulevard of desert sand. Army olive-green trucks and sedans are parked at curbs. A military convoy moves slowly down main street in the distance. No people are visible on the sidewalks — only the occasional plastic-family mannequin standing perfectly still on a porch, smiling. The sky is vast, cloudless, desert blue. Golden hour light, long shadows, heat haze rising from the pavement. The town feels like a model set, too perfect to be real. Retro-futurist 1950s atomic-age optimism with an undercurrent of uncanny stillness.
+
+CAMERA MOVEMENT AND MOTION DESCRIPTION:
+---------------------------------------
+Slow drone push-in from high altitude, starting wide over the desert and moving toward the town center. 8 seconds duration. Smooth, steady, no handheld shake. The convoy advances imperceptibly. Heat haze shimmers. Subtle dust motes in the golden light. Ease-in at the start, ease-out at the end. The motion should feel dreamlike, unhurried, slightly surreal.
+
+NEGATIVE PROMPT / WHAT TO AVOID:
+--------------------------------
+No modern buildings, no skyscrapers, no contemporary vehicles, no smartphones, no realistic pedestrians with natural movement, no handheld camera shake, no fast cuts, no rain or storms, no night scene, no dystopian decay, no graffiti, no visible film crew, no blue-hour lighting, no oversaturated colors.
+
+SUGGESTED SETTINGS:
+-------------------
+- Duration: 8 seconds
+- FPS: 24
+- Motion strength: Low (2/10)
+- Aspect ratio: 16:9
+- Style keyword: 1950s atomic-age retro sci-fi, desert town, Nevada 1955, Kodachrome, establishing shot, golden hour

@@ -1,0 +1,1 @@
+../../assets/props_objects/era_objects_prompt.txt

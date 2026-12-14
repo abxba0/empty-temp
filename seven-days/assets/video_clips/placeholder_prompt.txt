@@ -1,0 +1,29 @@
+# Placeholder video clip prompt — Seven Days
+# Project: seven-days | Creator: @fotachu | Platform: Higgsfield.ai
+# Setting: [LOCATION, YEAR] (fill in before generating)
+
+## SCENE
+Scene: [SCENE_NAME — e.g. Opening establishing / Plastic family / Army base / The big day]
+Shot type: [establishing / medium / closeup / dolly / pan / drone / countdown_graphic]
+Category: [plastic_family / military / environmental / countdown_title]
+
+## VIDEO PROMPT (image-to-video)
+[SHOT_DESCRIPTION]. [CAMERA_MOVE]. Motion strength: [MOTION_STRENGTH]. Duration: [DURATION_S]s.
+Reference image: [STYLE_FRAME / KEYFRAME]. [STYLE_REFERENCE — 1950s Kodachrome, atomic-age retro sci-fi, plastic mannequin, pastel tract houses, mushroom cloud on horizon, harsh sunlight, 35mm film grain].
+
+NEGATIVE PROMPT:
+No modern technology, no smartphones, no contemporary clothing, no realistic human actors with imperfections, no handheld camera shake, no fast motion, no rain or storms, no dystopian grit, no visible film crew, no blue-hour or night (except neon dusk), no oversaturated colors, no clean digital sharpness.
+
+## SUGGESTED SETTINGS
+Duration: 4-6s
+FPS: 24
+Aspect ratio: 16:9
+Motion strength: 0.1-0.3 (plastic family), 0.3-0.5 (environmental), 0.0 (countdown title — post graphics)
+Seed: [LOCKED_SEED]
+
+## CONSISTENCY NOTES
+- 4-6 second clips; low motion strength for plastic figures (stillness = mannequin), higher motion only for environment (dust, flags, smoke, flash).
+- Slow push-ins and static tripod shots; no handheld shake, no fast cuts.
+- Use the same unified prompt prefix, seed, and motion settings for clips in the same sequence.
+- Generate style frames first, then use them as references for video clips.
+- Video is generated LAST, only after all stills are locked as _ANCHOR assets.

@@ -1,0 +1,18 @@
+IMAGE PROMPT
+A close-up product shot of [YEAR] U.S. Army equipment and props on a desert sand table: olive drab canvas field radio with vacuum tubes and dials, wooden ammo crates stenciled with black lettering, metal jerry can, folded canvas cot, coiled barbed wire, army duffel bag, "RESTRICTED AREA" and "AUTHORIZED PERSONNEL ONLY" wooden signage with stencil paint, military map on a clipboard, brass compass, canteen with canvas cover. Desert dust coating surfaces, scorched [PLACE] sand, harsh midday sun with deep shadows, flat [YEAR] military olive drab #34087, canvas webbing texture, riveted metal, stenciled lettering imperfections. Atomic test-site military presence, retro sci-fi, photorealistic product photography, 8k, cinematic lighting, shallow depth of field.
+
+VIDEO PROMPT
+Slow camera push-in (dolly) across the military props on the sand table. Secondary motion: desert wind shifts fine sand across crates and radio, a canvas duffel strap flutters once, light shifts across the radio dial and compass glass as the camera moves, heat haze shimmers in the background. Objects static otherwise, military stillness. Harsh desert sunlight, deep shadows, shallow depth of field. Slow cinematic pace, dusty atmospheric perspective.
+
+NEGATIVE PROMPT
+Modern military equipment, digital screens, GPS, radios with LCD displays, camouflage patterns post-1960, tactical gear, kevlar, night vision, modern vehicles, drones, clean unstenciled gear, new condition, lack of dust, indoor lighting, soft diffused light, overcast, rain, snow, lush vegetation, character movement, talking, blinking, motion blur, handheld shake, low resolution, grain.
+
+SUGGESTED SETTINGS
+Model: Midjourney v6 / Runway Gen-3 / Luma Dream Machine
+Aspect ratio: 16:9 (image), 16:9 or 2.39:1 (video)
+Stylize: 200 (Midjourney)
+Motion strength: 3-5 (wind-driven sand and light shifts)
+Camera: Macro, 50mm-100mm equivalent, slow dolly-in
+Lighting: Harsh midday desert sun, hard shadows, heat haze
+Color grade: [YEAR] military documentary, faded Kodachrome, olive drab and sand
+Seed: fixed per military crate/signage set for stencil consistency

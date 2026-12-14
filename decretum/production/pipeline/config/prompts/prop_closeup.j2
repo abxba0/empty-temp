@@ -1,0 +1,19 @@
+{# prop_closeup.j2 — Higgsfield / Midjourney prop close-up template
+   "Decretum" AI film — [PLACE], [YEAR], atomic-age retro sci-fi
+   Variables:
+     prop_name        name of the prop/object
+     prop_type        type of prop (countdown object, signage, decor, accessory, era object)
+     material         materials (chrome, bakelite, plastic, canvas, wood, etc.)
+     era              time period ([YEAR] / 1950s)
+     lighting         lighting setup
+     focal_length     lens focal length in mm
+     aperture         lens aperture (f-stop)
+     macro            macro flag (true/false or macro lens note)
+     style_reference  style reference image / description
+     negative_prompt  things to avoid
+#}
+A {% if macro %}{{ macro }} {% endif %}close-up product shot of {{ prop_name }}, a {{ prop_type }} made of {{ material }}, {{ era }}.
+{{ lighting }}. Shot {{ focal_length }}mm, {{ aperture }}, shallow depth of field, macro detail on seams, lettering, and surface texture, {{ style_reference }}.
+
+NEGATIVE PROMPT:
+{{ negative_prompt }}

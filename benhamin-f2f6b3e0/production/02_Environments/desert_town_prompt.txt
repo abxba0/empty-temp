@@ -1,0 +1,1 @@
+../../assets/environments/desert_town_prompt.txt

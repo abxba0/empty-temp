@@ -1,0 +1,34 @@
+Lighting and Mood Prompt
+========================
+
+DETAILED IMAGE GENERATION PROMPT:
+---------------------------------
+A lighting and mood study for "Benhamin," set in [SETTING: LOCATION, YEAR], atomic-age retro sci-fi. The scene blends four lighting states:
+
+GOLDEN HOUR: The desert town bathed in warm, honey-gold light. Long shadows stretch across pastel streets. Suns glare off chrome bumpers and formica tabletops. The light feels nostalgic, cinematic, slightly idealized — as if from an old home movie.
+
+HARSH DESERT SUN: Midday overhead sun, high contrast but still pastel. Deep indigo shadows under eaves and porches. Heat haze shimmers above the sand. The light is unforgiving, exposing the waxy, plastic texture of the families' skin.
+
+NEON DUSK: Twilight sky in gradients of violet, magenta, and electric orange. Army base floodlights switch on, casting pools of harsh white light. Neon sign on the town diner flickers faintly. Searchlights cut through the dusk. The mood shifts from cheerful to expectant, slightly ominous.
+
+FILM GRAIN / KODACHROME LOOK: A subtle, organic film grain overlay across the entire image. Slight halation around bright lights. Faded, slightly shifted colors characteristic of 1950s Kodachrome stock — rich reds, deep greens, yellows with a touch of orange. Vignetting at the corners. The image feels like a discovered home movie from 1955, not a clean digital render.
+
+CAMERA MOVEMENT AND MOTION DESCRIPTION:
+---------------------------------------
+Slow, graceful camera movement to emphasize the lighting transitions:
+- Golden hour: Static tripod shot, 4 seconds, only cloud drift and light shift.
+- Harsh desert sun: Slow pan across sun-baked streets, 3 seconds, heat shimmer in the air.
+- Neon dusk: Slow dolly-in toward the army base as lights come on, 5 seconds, searchlights sweeping.
+- Film grain: Static frame with subtle grain animation, 3 seconds, no camera move.
+
+NEGATIVE PROMPT / WHAT TO AVOID:
+--------------------------------
+No clean digital sharpness, no clinical LED lighting, no blue-hour cold tones, no modern CGI smoothness, no oversaturated neon beyond the dusk palette, no lens flares from modern coatings, no HDR look, no motion blur, no rain, no snow, no night-vision or thermal imaging.
+
+SUGGESTED SETTINGS:
+-------------------
+- Duration: 4-5 seconds per lighting state
+- FPS: 24
+- Motion strength: Low (1-3/10)
+- Aspect ratio: 16:9
+- Style keyword: Kodachrome, 1950s film stock, golden hour, atomic-age, desert dusk, film grain, halation
