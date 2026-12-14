@@ -1,4 +1,4 @@
-# empty-temp — Little Boy AI Video Production Pipeline
+# AI Video Production Pipeline
 
 A reusable AI video production template system adapted from the "Little Boy" ideology: an army-built desert town in Nevada, 1955, populated by smiling plastic families under the promise "tomorrow is the big day." The system is built for stills-first, low-credit production — character consistency, style lock, camera grammar, animatic validation, and sound treated as 50% of the emotional weight.
 
